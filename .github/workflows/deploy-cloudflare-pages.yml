@@ -39,9 +39,9 @@ jobs:
         with:
           # The FixIt theme is vendored under themes/, so no submodules.
           submodules: false
-          # On workflow_run, build the commit the digest just pushed; on push,
-          # the pushed commit itself.
-          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          # On workflow_run, checkout the latest main tip (including the commit
+          # the radar just pushed); on push, checkout the pushed commit itself.
+          ref: ${{ github.event_name == 'workflow_run' && 'main' || github.sha }}
 
       - name: Install Hugo (extended)
         env:
