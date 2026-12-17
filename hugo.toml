@@ -1,0 +1,161 @@
+# =====================================================================================
+# Hugo Configuration with FixIt Theme - HN 课程灵感与项目雷达
+# =====================================================================================
+
+# -------------------------------------------------------------------------------------
+# Site Configuration
+# -------------------------------------------------------------------------------------
+title = "HN 课程灵感与项目雷达"
+# 生产站点域名
+baseURL = "https://radar.huaqloud.com/"
+theme = "FixIt"
+languageCode = "zh-cn"
+defaultContentLanguage = "zh-cn"
+hasCJKLanguage = true
+mainSections = ["digests"]
+
+# Build settings
+enableRobotsTXT = true
+enableEmoji = true
+enableGitInfo = true
+
+# -------------------------------------------------------------------------------------
+# Markup Configuration
+# -------------------------------------------------------------------------------------
+[markup]
+  [markup.highlight]
+    lineNos = true
+    noClasses = false
+    style = "monokai"
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = false
+
+# -------------------------------------------------------------------------------------
+# Menu Configuration
+# -------------------------------------------------------------------------------------
+[menu]
+  [[menu.main]]
+    identifier = "home"
+    name = "首页"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    identifier = "projects"
+    name = "项目案例"
+    url = "/projects/"
+    weight = 2
+  [[menu.main]]
+    identifier = "collections"
+    name = "课程合集"
+    url = "/collections/"
+    weight = 3
+  [[menu.main]]
+    identifier = "digests"
+    name = "历史雷达"
+    url = "/digests/"
+    weight = 4
+  [[menu.main]]
+    identifier = "tags"
+    name = "标签"
+    url = "/tags/"
+    weight = 5
+  [[menu.main]]
+    identifier = "about"
+    name = "关于"
+    url = "/about/"
+    weight = 6
+
+# -------------------------------------------------------------------------------------
+# Outputs Configuration
+# -------------------------------------------------------------------------------------
+[outputs]
+  home = ["html", "rss", "archives", "search"]
+
+# -------------------------------------------------------------------------------------
+# Taxonomies Configuration
+# -------------------------------------------------------------------------------------
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+  collection = "collections"
+
+# -------------------------------------------------------------------------------------
+# FixIt Theme Configuration
+# -------------------------------------------------------------------------------------
+[params]
+  # FixIt theme version
+  version = "0.4.3"
+
+  # Site default theme ("light", "dark", "auto")
+  defaultTheme = "auto"
+
+  # Public git repo url (仅在 enableGitInfo 为 true 时填写你自己的仓库地址)
+  gitRepo = "https://github.com/cloudzun/hn-course-radar"
+
+  # 资源 SRI 哈希（启用后 JS/CSS 文件名带 hash，可安全设置 immutable 缓存）
+  fingerprint = "sha256"
+
+  # 关闭底部 Cookie 提示条
+  [params.cookieconsent]
+    enable = false
+
+  # Built-in Fuse search config
+  [params.search]
+    enable = true
+    type = "fuse"
+    contentLength = 4000
+    maxResultLength = 10
+    snippetLength = 30
+
+  # Header config
+  [params.header]
+    desktopMode = "fixed"
+    mobileMode = "auto"
+
+  # Footer config
+  [params.footer]
+    enable = true
+    custom = ""
+    hugo = false
+    copyright = true
+    author = true
+    since = 2026
+
+  # Home page config
+  [params.home]
+    [params.home.profile]
+      enable = true
+      social = false
+      title = "HN 课程灵感与项目雷达"
+      subtitle = "每天看首页雷达 → 点进项目案例拆解 → 按课程合集规划更新"
+    [params.home.posts]
+      enable = true
+      paginate = 12
+
+  # Page config
+  [params.page]
+    authorAvatar = false
+    lastMod = true
+    readingTime = true
+    wordCount = true
+    [params.page.toc]
+      enable = true
+      auto = true
+
+  # Social config (按需填写自己的社交链接)
+  [params.social]
+    # GitHub = "your-handle"
+    # Email = "you@example.com"
+
+# -------------------------------------------------------------------------------------
+# Mermaid Diagrams Configuration
+# -------------------------------------------------------------------------------------
+[params.page.mermaid]
+  enable = true
+  theme = "default"
+
+[params.mermaid]
+  # 自托管 mermaid ESM，避免依赖 jsdelivr CDN
+  cdn = "/lib/mermaid/mermaid.esm.min.mjs"
+  themes = ["default", "dark"]

@@ -1,0 +1,66 @@
+name: Deploy to Cloudflare Pages
+
+# Direct-upload Pages project: Cloudflare does not build this repo, so the
+# build runs here and wrangler uploads public/. Keeps the daily HN radar
+# workflow's push to main publishing the site.
+on:
+  push:
+    branches: [main]
+  # The HN Project Radar commits with its own GITHUB_TOKEN, and GitHub does not
+  # trigger `on: push` workflows for pushes made with GITHUB_TOKEN (an
+  # anti-recursion rule). So the radar's completion is the event that publishes
+  # the updated site here.
+  workflow_run:
+    workflows: ["HN Project Radar"]
+    types: [completed]
+  schedule:
+    # Safety net for silent drift: if the digest workflow is ever renamed, the
+    # workflow_run trigger above stops matching and the site would quietly stop
+    # updating. This redeploys main once a day regardless.
+    - cron: '0 2 * * *'  # 02:00 UTC — after the digest's 22:14 UTC run
+  workflow_dispatch:
+
+concurrency:
+  group: pages-main
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    # A digest run that failed published nothing (its push is the last step),
+    # so there is nothing new to deploy.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      deployments: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          # The FixIt theme is vendored under themes/, so no submodules.
+          submodules: false
+          # On workflow_run, build the commit the digest just pushed; on push,
+          # the pushed commit itself.
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+
+      - name: Install Hugo (extended)
+        env:
+          HUGO_VERSION: 0.156.0
+        run: |
+          set -euo pipefail
+          url="https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz"
+          mkdir -p "$HOME/.local/bin"
+          curl -sSL -o /tmp/hugo.tar.gz "$url"
+          tar -xzf /tmp/hugo.tar.gz -C "$HOME/.local/bin" hugo
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          "$HOME/.local/bin/hugo" version
+
+      - name: Build site
+        run: hugo --gc --minify
+
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy public --project-name=${{ vars.CF_PAGES_PROJECT || 'hn-course-radar' }} --branch=main

@@ -1,0 +1,5 @@
+// 左对齐中文大标题，避免长标题换行时孤字靠右
+.page.single .single-title,
+.page.archive .single-title {
+  text-align: left;
+}

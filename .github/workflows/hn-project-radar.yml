@@ -1,0 +1,59 @@
+name: HN Project Radar
+
+on:
+  schedule:
+    - cron: '14 22 * * *' # 北京时间每天 06:14 (UTC 22:14)
+  workflow_dispatch:
+    inputs:
+      min_score_show_hn:
+        description: "Show HN 最低点赞数阈值"
+        required: false
+        default: "25"
+      max_deep_projects:
+        description: "每次最多深度拆解入库的项目数量"
+        required: false
+        default: "5"
+      ignore_seen:
+        description: "忽略历史去重记录重新扫描"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+
+      - name: Run HN Project Radar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          GEMINI_SCREEN_MODEL: ${{ vars.GEMINI_SCREEN_MODEL || 'gemini-3.5-flash-lite' }}
+          GEMINI_DEEP_MODEL: ${{ vars.GEMINI_DEEP_MODEL || 'gemini-3.8-flash' }}
+          GEMINI_THINKING_LEVEL: ${{ vars.GEMINI_THINKING_LEVEL || 'LOW' }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL || 'https://generativelanguage.googleapis.com/v1beta/openai' }}
+          LLM_MODEL: ${{ vars.LLM_MODEL || '' }}
+          MIN_SCORE_SHOW_HN: ${{ inputs.min_score_show_hn || '25' }}
+          MAX_DEEP_PROJECTS: ${{ inputs.max_deep_projects || '5' }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_ACTIONS: true
+        run: |
+          if [ "${{ inputs.ignore_seen }}" = "true" ]; then
+            node .github/scripts/hn-project-radar.js --ignore-seen
+          else
+            node .github/scripts/hn-project-radar.js
+          fi

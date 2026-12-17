@@ -1,0 +1,14 @@
+# Hugo build outputs
+public/
+resources/
+.hugo_build.lock
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env*.local
+
+# HN radar & digest logs
+.github/hn-radar.log
+.github/hn-digest.log
