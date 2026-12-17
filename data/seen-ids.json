@@ -11,6 +11,10 @@
     "date": "2026-12-17",
     "shortlisted": false
   },
+  "50914919": {
+    "date": "2026-12-18",
+    "shortlisted": true
+  },
   "50914988": {
     "date": "2026-12-17",
     "shortlisted": true
@@ -27,8 +31,32 @@
     "date": "2026-12-17",
     "shortlisted": true
   },
+  "50924255": {
+    "date": "2026-12-18",
+    "shortlisted": true
+  },
   "50927560": {
     "date": "2026-12-17",
+    "shortlisted": false
+  },
+  "50935913": {
+    "date": "2026-12-18",
+    "shortlisted": true
+  },
+  "50936130": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "50936289": {
+    "date": "2026-12-18",
+    "shortlisted": true
+  },
+  "50937027": {
+    "date": "2026-12-18",
+    "shortlisted": true
+  },
+  "50941287": {
+    "date": "2026-12-18",
     "shortlisted": false
   }
 }

@@ -1,5 +1,227 @@
 [
   {
+    "hn_id": 50937027,
+    "date": "2026-12-18",
+    "slug": "2026-12-18-hn-50937027-usb-lidar",
+    "permalink": "/projects/2026-12-18-hn-50937027-usb-lidar/",
+    "title": "USB Lidar",
+    "title_cn": "USB-C 固态微型激光雷达传感器模块",
+    "one_liner": "基于 ST dToF 传感器与 6 轴 IMU 的即插即用型开源 USB-C 固态激光雷达节点",
+    "category": "系统与架构",
+    "collection": "全栈微工具",
+    "reproducibility": 4,
+    "teaching_value": 4,
+    "difficulty": "挑战",
+    "estimated_hours": "3-5 天",
+    "tech_stack": [
+      "C",
+      "KiCad",
+      "RP2040"
+    ],
+    "tags": [
+      "lidar",
+      "dtof",
+      "kicad",
+      "embedded",
+      "c",
+      "webgl"
+    ],
+    "remix_ideas": [
+      "**高校无人车与服务机器人避障避险套件**：替换传统超声波模块，结合树莓派或国产香橙派开发 ROS2 驱动节点，用于低成本室内配送机器人与微型无人机的即时避障与局部路径规划。",
+      "**非接触式手势与空间音乐合成器 (MIDI 控制器)**：参考社区创意，将 52x48 分辨率的深度矩阵切分为多区域交互面，通过手势三维坐标 (X/Y/Z) 映射为 MIDI 控制指令，构建免接触式电子乐器交互界面。",
+      "**智慧仓储轻量级货位盘点检测器**：利用其即插即用特性，集成到立库穿梭车或巡检小车前端，通过固态深度图检测货架储位是否占用、箱体是否对齐倾斜，替代复杂工业相机方案。"
+    ],
+    "learning_outcomes": [
+      "掌握 KiCad 高密度微型多层 PCB 的布局布线与元件选型规范",
+      "深入理解直接飞行时间 (dToF) 矩阵测距原理及 6 轴 IMU 姿态解算基础",
+      "掌握微控制器与专用传感器之间的总线通信驱动与 USB 协议栈数据打包",
+      "学习利用现代浏览器 Web 接口 (WebSerial/WebUSB + WebGL) 构建轻量级三维点云上位机"
+    ],
+    "hn_score": 174,
+    "hn_comments": 50,
+    "hn_url": "https://news.ycombinator.com/item?id=50937027",
+    "project_url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+    "github_repo": "RemiFM/USB-LiDAR-VL53L9",
+    "github_stars": 2021
+  },
+  {
+    "hn_id": 50924255,
+    "date": "2026-12-18",
+    "slug": "2026-12-18-hn-50924255-a-relief-map-you-can-pour-water-on",
+    "permalink": "/projects/2026-12-18-hn-50924255-a-relief-map-you-can-pour-water-on/",
+    "title": "Show HN: A relief map you can pour water on",
+    "title_cn": "Cloudburst：可交互降雨与水流冲刷的 3D 地形仿真地图",
+    "one_liner": "在真实地理高程地图上生成积雨云，实时模拟雨水顺着山川地表汇聚流淌的物理过程",
+    "category": "创意可视化",
+    "collection": "创意可视化与仿真",
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "3-5 天",
+    "tech_stack": [
+      "C++",
+      "Mapbox",
+      "OSM"
+    ],
+    "tags": [
+      "mapbox",
+      "webgl",
+      "fluid-simulation",
+      "gis",
+      "creative-coding",
+      "opengl"
+    ],
+    "remix_ideas": [
+      "**城市内涝与海绵城市推演沙盘**：接入天地图或开源高精 DEM 高程数据，结合国内特定城市（如武汉、郑州）暴雨积水历史数据，模拟地表雨水汇流与低洼路段淹没过程，用于高校地理信息或市政工程课程展示。",
+      "**流域水土流失与水利工程实训**：在 3D 三峡库区或黄土高原高程模型上，加入水力侵蚀算法（Hydraulic Erosion），直观展示暴雨冲刷地表土壤、泥沙搬运沉积的地貌演变，制作高校水利地质互动教学课件。",
+      "**山地景区暴雨山洪预警模拟**：针对九寨沟、张家界等山岳型景区，模拟局地短临强降水导致的沟谷山洪汇集路线与流速分布，打造数字防灾推演与游客疏散交互仿真系统。"
+    ],
+    "learning_outcomes": [
+      "掌握 3D 地形瓦片（DEM/RGB Terrain）在 WebGL 环境下的解析与渲染流程",
+      "理解基于欧拉网格（Grid-based）的浅水方程与高度场流体流动的数值离散求解方法",
+      "学会通过着色器（Fragment Shader / Compute Shader）实现实时的流体对流与边界物理迭代",
+      "掌握将真实世界 GIS 空间数据与实时物理模拟引擎相融合的工程化开发技巧"
+    ],
+    "hn_score": 94,
+    "hn_comments": 13,
+    "hn_url": "https://news.ycombinator.com/item?id=50924255",
+    "project_url": "https://tactile.earth/cloudburst/",
+    "github_repo": "karhu/terrain-erosion",
+    "github_stars": 77
+  },
+  {
+    "hn_id": 50935913,
+    "date": "2026-12-18",
+    "slug": "2026-12-18-hn-50935913-bx3d-engine-for-nes",
+    "permalink": "/projects/2026-12-18-hn-50935913-bx3d-engine-for-nes/",
+    "title": "BX3D Engine for NES",
+    "title_cn": "BX3D：在8位红白机上运行的原生3D场景编码引擎",
+    "one_liner": "利用8×8图块切片与预渲染技术，在无硬件加速的NES红白机上呈现流利3D场景。",
+    "category": "创意可视化",
+    "collection": "创意可视化与仿真",
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "3-5 天",
+    "tech_stack": [
+      "Assembly",
+      "NES"
+    ],
+    "tags": [
+      "nes",
+      "assembly",
+      "3d-engine",
+      "retrocomputing",
+      "tilemap"
+    ],
+    "remix_ideas": [
+      "**古建筑/文物红白机 3D 漫游系统**：将国内著名古建筑（如应县木塔、故宫角楼）通过 3D 扫描模型降采样切片，制作成可在红白机模拟器或实机卡带上运行的 8 位像素风文化漫游 DEMO。",
+      "**复古低功耗硬件数据大屏展示**：将该图块渐变切片渲染思路移植到国内常见的 ESP32/单色墨水屏或工控点阵屏上，用极低算力实时呈现工业设备或拓扑图的 3D 旋转态势。",
+      "**现代 Canvas/WebGL 复古着色器教学项目**：在前端复刻 BX3D 的 8×8 Tile 量化与色板限制算法，开发一款能将任意三维模型一键转化为 NES 兼容 ROM 资产的 Web 可视化工具。"
+    ],
+    "learning_outcomes": [
+      "掌握 NES 图形架构核心原理（PPU、8×8 Tile、Pattern Table 及颜色限制）",
+      "理解三维场景如何通过光照渐变与视差图块进行降维与无损压缩",
+      "学会结合现代脚本工具与大语言模型辅助产出受限平台的高效汇编逻辑"
+    ],
+    "hn_score": 82,
+    "hn_comments": 11,
+    "hn_url": "https://news.ycombinator.com/item?id=50935913",
+    "project_url": "https://www.bxfoundry.com/bx3d/",
+    "github_repo": null,
+    "github_stars": null
+  },
+  {
+    "hn_id": 50914919,
+    "date": "2026-12-18",
+    "slug": "2026-12-18-hn-50914919-localgpt-a-chatgpt-style-ios-android-app-for-you",
+    "permalink": "/projects/2026-12-18-hn-50914919-localgpt-a-chatgpt-style-ios-android-app-for-you/",
+    "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+    "title_cn": "LocalGPT：基于私有大模型服务的跨平台移动端客户端",
+    "one_liner": "用 React Native 与 Expo 打通手机端与本地大模型推理服务的极简 ChatGPT 式客户端",
+    "category": "Web交互应用",
+    "collection": "AI Agent 工程",
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "TypeScript",
+      "React Native",
+      "Expo",
+      "Ollama"
+    ],
+    "tags": [
+      "react native",
+      "expo",
+      "typescript",
+      "ollama",
+      "local-llm",
+      "ai agent"
+    ],
+    "remix_ideas": [
+      "**家庭私有 AI 助手改造**：集成国内家庭 NAS 环境（群晖、飞牛私有云等），打通家庭局域网照片识别与本地文档库检索，手机端一键唤起部署在家庭服务器上的 Qwen 系列视觉大模型。",
+      "**校园/工位算力共享小助手**：针对高校实验室或开发团队内部共享的 GPU 工作站，加入简单的多租户鉴权与模型负载状态展示，让学生或团队成员用手机扫码即可按需调用共享模型。",
+      "**离线移动巡检知识库**：结合本地嵌入模型与向量数据库，手机端在施工现场或保密机房无外网环境下，通过便携式边缘推理盒（如 Jetson 或迷你主机）直连检索离线设备维修手册。"
+    ],
+    "learning_outcomes": [
+      "掌握使用 Expo 和 React Native 快速构建跨平台流式对话界面的技巧",
+      "理解移动端与本地 OpenAI 兼容服务（Ollama/llama.cpp）的 API 代理与网关交互原理",
+      "熟悉终端字符二维码生成与移动端扫码快速配对（QR 握手）的全流程设计",
+      "掌握结合 Tailscale 等组网方案实现外网安全访问私有内网服务的实践方案"
+    ],
+    "hn_score": 41,
+    "hn_comments": 14,
+    "hn_url": "https://news.ycombinator.com/item?id=50914919",
+    "project_url": "https://github.com/yazinsai/localgpt",
+    "github_repo": "yazinsai/localgpt",
+    "github_stars": 46
+  },
+  {
+    "hn_id": 50936289,
+    "date": "2026-12-18",
+    "slug": "2026-12-18-hn-50936289-99-compatible-mit-licensed-cleanroom-implementat",
+    "permalink": "/projects/2026-12-18-hn-50936289-99-compatible-mit-licensed-cleanroom-implementat/",
+    "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+    "title_cn": "OpenII：基于净室工程与大模型的开源 Apple IIe 固件重构",
+    "one_liner": "使用 MIT 协议重写的 Apple IIe 16 KiB 主板 ROM，兼容率高达 99.7%",
+    "category": "开发工具与CLI",
+    "collection": "系统与架构",
+    "reproducibility": 3,
+    "teaching_value": 4,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Assembly",
+      "C"
+    ],
+    "tags": [
+      "assembly",
+      "6502",
+      "apple-ii",
+      "firmware",
+      "cleanroom",
+      "llm-agents"
+    ],
+    "remix_ideas": [
+      "**中华学习机 / 文曲星固件开源复刻**：利用相同的大模型双盲净室流程，对早年经典的中华学习机（CEC-I）或 6502 架构文曲星词典机进行 ROM 重构，打造合法免版权的教育硬件开源底座。",
+      "**自动化游戏机 ROM 兼容性测试套件**：借鉴其 10 分钟加载 2000 个磁盘并截图 diff 的验证机制，为 FC 红白机或 GameBoy 开源模拟器搭建基于 CI/CD 的自动化回归验证平台。",
+      "**AI 双盲净室协议开发工作流框架**：开发一个面向系统逆向开发者的 CLI 工具，规范定义 Lab 与 Implementor 的 Prompt 边界与 JSON 协议传输通道，用于合规重构各类闭源协议或老旧 BIOS。"
+    ],
+    "learning_outcomes": [
+      "深入理解 6502/65C02 汇编语言与早期微机系统的内存映射及固定入口设计",
+      "掌握净室逆向工程（Cleanroom Reverse Engineering）的标准流程与设计规范",
+      "学会构建基于截图差异比对的自动化大规模固件兼容性测试流水线",
+      "理解如何运用大模型双实例隔离架构执行严苛的系统级规约驱动开发"
+    ],
+    "hn_score": 41,
+    "hn_comments": 12,
+    "hn_url": "https://news.ycombinator.com/item?id=50936289",
+    "project_url": "https://openii.gs/",
+    "github_repo": null,
+    "github_stars": null
+  },
+  {
     "hn_id": 50917360,
     "date": "2026-12-17",
     "slug": "2026-12-17-hn-50917360-volumetric-clouds-in-webgl-2-rendered-in-real-ti",
