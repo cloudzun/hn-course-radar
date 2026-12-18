@@ -884,7 +884,57 @@ async function collectHFSpaceCandidates() {
       region: "global",
       sources: ["HF Spaces"],
       sourceType: "Hugging Face Spaces",
+      repoKeyHint: sp.id.toLowerCase(),
+      hfSpaceUrl: spaceUrl,
       feedSummary: shortDesc,
+    });
+    if (out.length >= 5) break;
+  }
+  return out;
+}
+
+async function collectHFPapersCandidates() {
+  const list = await fetchJsonWithRetry(
+    "https://huggingface.co/api/daily_papers",
+    { headers: { "User-Agent": USER_AGENT }, timeoutMs: 10000 },
+    1
+  );
+  if (!Array.isArray(list)) return [];
+  const out = [];
+  for (const row of list) {
+    const p = row?.paper;
+    if (!p || !p.githubRepo) continue;
+    const upvotes = Number(p.upvotes || row?.numUpvotes || 0);
+    if (upvotes < 15) continue;
+    const m = String(p.githubRepo).match(/github\.com\/([A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+)/i);
+    if (!m) continue;
+    const repo = m[1].replace(/\.git$/i, "");
+    const ghUrl = `https://github.com/${repo}`;
+    out.push({
+      id: `gh:${repo}`,
+      hnId: null,
+      hnUrl: null,
+      discussUrl: p.id ? `https://huggingface.co/papers/${p.id}` : null,
+      title: `${p.title || repo} (${repo})`,
+      url: ghUrl,
+      score: upvotes,
+      comments: Number(row?.numComments || 0),
+      by: "",
+      time: p.publishedAt ? Math.floor(Date.parse(p.publishedAt) / 1000) : 0,
+      isShowHN: false,
+      region: "global",
+      sources: ["HF Papers"],
+      sourceType: "Hugging Face Papers",
+      feedSummary: String(p.summary || "").slice(0, 1200),
+      githubInfo: {
+        repo,
+        description: String(p.summary || "").slice(0, 260),
+        language: "",
+        stars: Number(p.githubStars || 0),
+        topics: [],
+        homepage: p.projectPage || "",
+        readme: "",
+      },
     });
     if (out.length >= 5) break;
   }
@@ -961,10 +1011,11 @@ async function collectDomesticRssCandidates() {
 }
 
 async function collectCandidates(seenIds) {
-  const [hnRes, ghRes, hfRes, lbRes, cnRes] = await Promise.allSettled([
+  const [hnRes, ghRes, hfRes, paperRes, lbRes, cnRes] = await Promise.allSettled([
     collectHNCandidates(),
     collectGitHubSearchCandidates(),
     collectHFSpaceCandidates(),
+    collectHFPapersCandidates(),
     collectLobstersShowCandidates(),
     collectDomesticRssCandidates(),
   ]);
@@ -989,6 +1040,12 @@ async function collectCandidates(seenIds) {
     rawAll.push(...hfRes.value);
   } else {
     sourceStats.push("HF Spaces:0");
+  }
+  if (paperRes.status === "fulfilled") {
+    sourceStats.push(`HF Papers:${paperRes.value.length}`);
+    rawAll.push(...paperRes.value);
+  } else {
+    sourceStats.push("HF Papers:0");
   }
   if (lbRes.status === "fulfilled") {
     sourceStats.push(`Lobste.rs:${lbRes.value.length}`);
@@ -1017,7 +1074,7 @@ async function collectCandidates(seenIds) {
 
   for (const item of rawAll) {
     const normUrl = normalizeUrl(item.url);
-    const repoKey = item.githubInfo?.repo ? item.githubInfo.repo.toLowerCase() : null;
+    const repoKey = (item.githubInfo?.repo || item.repoKeyHint || "").toLowerCase() || null;
 
     if (
       !FLAGS.ignoreSeen &&
@@ -1043,8 +1100,13 @@ async function collectCandidates(seenIds) {
         existing.kids = item.kids;
         existing.isShowHN = item.isShowHN;
       }
+      if (item.hfSpaceUrl && !existing.hfSpaceUrl) existing.hfSpaceUrl = item.hfSpaceUrl;
       if (item.discussUrl && !existing.discussUrl) existing.discussUrl = item.discussUrl;
-      if (item.githubInfo && !existing.githubInfo) existing.githubInfo = item.githubInfo;
+      if (item.githubInfo && !existing.githubInfo) {
+        existing.githubInfo = item.githubInfo;
+        existing.url = item.url;
+        existing.title = item.title;
+      }
       if (item.region === "cn") existing.region = "cn";
       if ((item.feedSummary || "").length > (existing.feedSummary || "").length) {
         existing.feedSummary = item.feedSummary;
@@ -1682,6 +1744,9 @@ function buildProjectMarkdown({ candidate, screening, card, timeInfo, slug }) {
           `| **GitHub 仓库** | [${candidate.githubInfo.repo}](${safeLink(githubUrl)}) (⭐ ${candidate.githubInfo.stars || 0}) |`,
         ]
       : []),
+    ...(candidate.hfSpaceUrl && candidate.hfSpaceUrl !== candidate.url
+      ? [`| **在线 Demo** | [Hugging Face Space](${safeLink(candidate.hfSpaceUrl)}) |`]
+      : []),
     `| **酷炫前瞻** | ${formatStars(screening.cool_factor || 4)} (${screening.cool_factor || 4}/5) |`,
     `| **可复刻性** | ${formatStars(screening.reproducibility)} (${screening.reproducibility}/5) |`,
     `| **教学价值** | ${formatStars(screening.teaching_value)} (${screening.teaching_value}/5) |`,
@@ -1778,6 +1843,9 @@ function renderDigestSection(heading, entries, startNum) {
     if (candidate.githubInfo?.repo && !safeUrl.includes(candidate.githubInfo.repo)) {
       links.push(`[GitHub (${candidate.githubInfo.stars || 0}⭐)](https://github.com/${candidate.githubInfo.repo})`);
     }
+    if (candidate.hfSpaceUrl && candidate.hfSpaceUrl !== safeUrl) {
+      links.push(`[在线 Demo (HF Space)](${safeLink(candidate.hfSpaceUrl)})`);
+    }
 
     lines.push(
       `### ${num}. [${title}](/projects/${fileSlug}/)`,
@@ -1844,7 +1912,7 @@ function buildDigestMarkdown({
   const lines = [
     frontmatter,
     `**生成时间**: ${displayTime}  `,
-    `**信息源覆盖**: GitHub 前沿高星 · Hacker News (Show HN) · Hugging Face Spaces · Lobste.rs · 量子位开源前沿  `,
+    `**信息源覆盖**: GitHub 前沿高星 · Hacker News (Show HN) · Hugging Face Spaces & Papers · Lobste.rs · 量子位开源前沿  `,
     `**AI 编排**: ${modelLabel}`,
     "",
     "## 📝 今日看点",
