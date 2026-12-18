@@ -89,7 +89,7 @@ enableGitInfo = true
 
   # Site default theme ("light", "dark", "auto")
   defaultTheme = "auto"
-  description = "每日跨源发掘高可复刻 AI 应用、国内开源案例与课程改造灵感"
+  description = "每日严选全球最酷、最具前瞻性的开源项目、AI 范式与可复刻实验案例"
 
   # Public git repo url (仅在 enableGitInfo 为 true 时填写你自己的仓库地址)
   gitRepo = "https://github.com/cloudzun/hn-course-radar"
@@ -129,7 +129,7 @@ enableGitInfo = true
       enable = true
       social = true
       title = "HuaQloud AI 与课程项目雷达"
-      subtitle = "每日跨源发掘高可复刻 AI 应用、国内开源与教学实战案例"
+      subtitle = "每日严选酷炫、前瞻、可复刻的全球前沿开源与 AI 实战案例"
     [params.home.posts]
       enable = true
       paginate = 10

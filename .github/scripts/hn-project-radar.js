@@ -770,25 +770,32 @@ async function collectGitHubSearchCandidates() {
 
   const specs = [
     {
-      label: "GitHub AI/Agent",
+      label: "GitHub Frontier Agent",
       sourceName: "GitHub",
       region: "global",
-      q: `agent in:name,description,topics created:>${daysAgo(14)} stars:>=50 archived:false`,
+      q: `agent OR computer-use in:name,description,topics created:>${daysAgo(14)} stars:>=80 archived:false`,
       limit: 6,
     },
     {
-      label: "GitHub MCP/工具",
+      label: "GitHub Creative/MCP",
       sourceName: "GitHub",
       region: "global",
-      q: `mcp in:name,description,topics created:>${daysAgo(14)} stars:>=30 archived:false`,
+      q: `mcp OR webgpu OR webgl OR simulator OR visualizer in:name,description,topics created:>${daysAgo(14)} stars:>=50 archived:false`,
+      limit: 6,
+    },
+    {
+      label: "GitHub Hardcore Systems",
+      sourceName: "GitHub",
+      region: "global",
+      q: `rust OR wasm OR compiler OR engine in:name,description,topics created:>${daysAgo(14)} stars:>=80 archived:false`,
+      limit: 6,
+    },
+    {
+      label: "GitHub Frontier AI Infra",
+      sourceName: "GitHub",
+      region: "global",
+      q: `deepseek OR qwen OR vllm OR sglang OR kernel in:name,description,topics created:>${daysAgo(21)} stars:>=50 archived:false`,
       limit: 5,
-    },
-    {
-      label: "GitHub 国内生态",
-      sourceName: "GitHub 国内生态",
-      region: "cn",
-      q: `deepseek OR qwen OR 豆包 OR 飞书 in:name,description created:>${daysAgo(30)} stars:>=30 archived:false`,
-      limit: 6,
     },
   ];
 
@@ -800,14 +807,15 @@ async function collectGitHubSearchCandidates() {
       const out = [];
       for (const r of items) {
         if (!r || !r.full_name || r.archived || r.fork) continue;
-        // 跳过纯合集清单类 awesome- 仓库，聚焦可动手复刻的项目
+        // 跳过纯合集清单类 awesome- 仓库以及无简介的空仓库
         if (/^awesome[-_]/i.test(r.name || "")) continue;
+        if (!r.description || r.description.trim().length < 8) continue;
         out.push({
           id: `gh:${r.full_name}`,
           hnId: null,
           hnUrl: null,
           discussUrl: null,
-          title: `${r.full_name}${r.description ? ` — ${r.description.slice(0, 90)}` : ""}`,
+          title: `${r.full_name} — ${r.description.slice(0, 90)}`,
           url: r.html_url,
           score: Number(r.stargazers_count || 0),
           comments: Number(r.open_issues_count || 0),
@@ -919,66 +927,37 @@ async function collectLobstersShowCandidates() {
 async function collectDomesticRssCandidates() {
   const nowMs = Date.now();
   const cutoffMs = nowMs - Math.max(48, CONFIG.lookbackHours) * 3600 * 1000;
-  const feeds = [
-    {
-      name: "开源中国",
-      prefix: "osc",
-      url: "https://www.oschina.net/news/rss",
-      filterRe: /开源|发布|上线|v\d+\.\d+|GitHub|Gitee|智能体|Agent|AI|模型|MCP/i,
-      limit: 6,
-    },
-    {
-      name: "量子位",
-      prefix: "qb",
-      url: "https://www.qbitai.com/feed",
-      filterRe: /开源|GitHub|项目|代码|框架|工具|API|智能体|Agent|模型/i,
-      limit: 5,
-    },
-  ];
+  const xml = await fetchTextDirect("https://www.qbitai.com/feed", { timeoutMs: 10000 });
+  if (!xml) return { items: [], counts: ["量子位:0"] };
 
-  const settled = await Promise.allSettled(
-    feeds.map(async (f) => {
-      const xml = await fetchTextDirect(f.url, { timeoutMs: 10000 });
-      if (!xml) return { name: f.name, items: [] };
-      const parsed = parseFeedXml(xml);
-      const out = [];
-      for (const item of parsed) {
-        if (item.publishedAt && item.publishedAt < cutoffMs) continue;
-        if (f.filterRe && !f.filterRe.test(`${item.title} ${item.summary.slice(0, 300)}`)) continue;
-        const norm = normalizeUrl(item.url);
-        out.push({
-          id: `${f.prefix}:${shortHash(norm)}`,
-          hnId: null,
-          hnUrl: null,
-          discussUrl: null,
-          title: item.title,
-          url: item.url,
-          score: 0,
-          comments: 0,
-          by: "",
-          time: item.publishedAt ? Math.floor(item.publishedAt / 1000) : 0,
-          isShowHN: false,
-          region: "cn",
-          sources: [f.name],
-          sourceType: `${f.name}开源`,
-          feedSummary: item.summary,
-          rawBodyHint: item.rawBody,
-        });
-        if (out.length >= f.limit) break;
-      }
-      return { name: f.name, items: out };
-    })
-  );
-
-  const items = [];
-  const counts = [];
-  for (const r of settled) {
-    if (r.status === "fulfilled") {
-      counts.push(`${r.value.name}:${r.value.items.length}`);
-      items.push(...r.value.items);
-    }
+  const filterRe = /开源|GitHub|算子|内核|具身|定理|引擎|模型/i;
+  const parsed = parseFeedXml(xml);
+  const out = [];
+  for (const item of parsed) {
+    if (item.publishedAt && item.publishedAt < cutoffMs) continue;
+    if (!filterRe.test(`${item.title} ${item.summary.slice(0, 300)}`)) continue;
+    const norm = normalizeUrl(item.url);
+    out.push({
+      id: `qb:${shortHash(norm)}`,
+      hnId: null,
+      hnUrl: null,
+      discussUrl: null,
+      title: item.title,
+      url: item.url,
+      score: 0,
+      comments: 0,
+      by: "",
+      time: item.publishedAt ? Math.floor(item.publishedAt / 1000) : 0,
+      isShowHN: false,
+      region: "cn",
+      sources: ["量子位"],
+      sourceType: "量子位开源前沿",
+      feedSummary: item.summary,
+      rawBodyHint: item.rawBody,
+    });
+    if (out.length >= 3) break;
   }
-  return { items, counts };
+  return { items: out, counts: [`量子位:${out.length}`] };
 }
 
 async function collectCandidates(seenIds) {
@@ -1025,8 +1004,10 @@ async function collectCandidates(seenIds) {
   log("INFO", `各来源采集统计: ${sourceStats.join(" | ")}`);
 
   const seenUrls = new Set();
+  const seenRepos = new Set();
   for (const [k, v] of Object.entries(seenIds || {})) {
     if (k.startsWith("url:")) seenUrls.add(k.slice(4));
+    if (k.startsWith("repo:")) seenRepos.add(k.slice(5).toLowerCase());
     if (v && typeof v === "object" && v.url) seenUrls.add(normalizeUrl(v.url));
   }
 
@@ -1038,7 +1019,12 @@ async function collectCandidates(seenIds) {
     const normUrl = normalizeUrl(item.url);
     const repoKey = item.githubInfo?.repo ? item.githubInfo.repo.toLowerCase() : null;
 
-    if (!FLAGS.ignoreSeen && (seenIds[String(item.id)] || seenUrls.has(normUrl))) {
+    if (
+      !FLAGS.ignoreSeen &&
+      (seenIds[String(item.id)] ||
+        seenUrls.has(normUrl) ||
+        (repoKey && seenRepos.has(repoKey)))
+    ) {
       skippedSeen += 1;
       continue;
     }
@@ -1071,9 +1057,8 @@ async function collectCandidates(seenIds) {
     .sort((a, b) => {
       const rank = (x) =>
         (x.sources.length > 1 ? 500 : 0) +
-        (x.region === "cn" ? 160 : 0) +
         (x.isShowHN ? 120 : 0) +
-        Math.min(400, x.score || 0);
+        Math.min(450, x.score || 0);
       return rank(b) - rank(a);
     })
     .slice(0, limit);
@@ -1159,12 +1144,16 @@ async function enrichCandidate(candidate) {
     delete webMeta.rawHtmlSnippet;
   }
 
+  // 量子位条目仅当解析出真实 GitHub 仓库时才保留，过滤纯资讯软文
+  const noCodeRepo = String(item.id).startsWith("qb:") && !githubInfo;
+
   return {
     ...item,
     topCommentsText,
     hfReadme,
     githubInfo,
     webMeta,
+    noCodeRepo,
   };
 }
 
@@ -1409,6 +1398,8 @@ const SCREENING_SCHEMA = {
           is_project: { type: "BOOLEAN" },
           category: { type: "STRING" },
           collection: { type: "STRING" },
+          archetype: { type: "STRING" },
+          cool_factor: { type: "INTEGER" },
           reproducibility: { type: "INTEGER" },
           teaching_value: { type: "INTEGER" },
           one_liner: { type: "STRING" },
@@ -1423,6 +1414,8 @@ const SCREENING_SCHEMA = {
           "is_project",
           "category",
           "collection",
+          "archetype",
+          "cool_factor",
           "reproducibility",
           "teaching_value",
           "one_liner",
@@ -1475,15 +1468,21 @@ const DEEP_CARD_SCHEMA = {
 };
 
 async function screenCandidates(enriched) {
-  const systemPrompt = `你是一位擅长发掘工程与 AI 应用教学案例的课程架构师。你的任务是从多源候选中筛选出"具体可复刻、能启发课程实验、AI 应用实战或本土化二创的具体项目 / 开源仓库 / 交互 Demo"。
+  const systemPrompt = `你是一位以技术品味与前瞻性著称的一线极客讲师与开源项目策展人。你的任务是从多源候选中甄选出"真正酷炫、代表前沿工程范式、能点燃工程师和学生想象力"的开源项目、交互 Demo 或底层系统。
 
-筛选偏好与标准：
-- **强烈偏重**：AI 应用、Agent 工作流、MCP 工具、Vibe Coding / 编程辅助、国内开源与大厂生态项目（DeepSeek / 通义千问 / 飞书 / 豆包等），以及交互性强、架构精巧的创意可视化或全栈微工具。
-- **is_project**：只有真正是一个具体开源项目、可运行工具、可复刻架构或交互 Demo 才为 true；纯行业新闻、并购融资、政策公告、单纯论文综述（无代码无 Demo）或泛泛观点文章设为 false。
-- **category**（必须选其一）："AI与Agent"、"Web交互应用"、"开发工具与CLI"、"创意可视化"、"系统与架构"、"数据与仿真"、"其他"。
-- **collection**：推荐归入的课程合集名称，如 "AI Agent 工程"、"Vibe Coding 实战案例"、"国内大模型生态实战"、"全栈微工具"、"创意可视化与仿真"。
-- **reproducibility (1-5)**：可复刻性（5 分表示清晰易拆解，非常适合作为课程/训练营实战案例）。
-- **teaching_value (1-5)**：教学与二创价值（5 分表示极适合改造成课程实验或本土化应用场景）。
+品味与打分准则（国内外项目一视同仁，纯看技术含金量与创造力）：
+- **cool_factor (1-5) — 酷炫与前瞻性（最核心指标）**：
+  - **5 分（惊艳前瞻）**：打破常规想象力或代表下一代工程/人机交互范式——如浏览器 WebAssembly 内核级虚拟机（如 wasmdroid）、Agent 驱动 3D 渲染/逆向工程/定理证明/GPU 算子自进化（如 baku、zword、TruTuring、EvoInf）、本地超实时音乐或语音生成（如 ACE-Music）、极具巧思的新编程语言/编译器/物理交互仿真（如 blood、explainer-video）。
+  - **4 分（硬核有趣）**：架构精巧、有明确技术突破或极佳工程手感（如 <6ms Rust 桌面 Agent、轻量纯代码渲染、SIMD 极速压缩引擎）。
+  - **1-2 分（严厉淘汰低品味/噱头项目）**：
+    - 传统企业低代码平台、API 网关、数据中台、CRUD 后台（如企业治理/表单工具）；
+    - 流量变现/营销噱头包装（如“$100K 短剧/可玩广告模板包”、“662 个提示词大合集”、套壳聊天界面）；
+    - 纯新闻资讯或缺少真实技术壁垒的换皮壳子项目。
+- **is_project**：只有真正是开源仓库、可运行系统、交互 Demo 或底层工具才为 true；纯新闻、融资、软文设为 false。
+- **archetype**：用 1 个简洁英文短词标识技术赛道原型，用于同类去重（例如 "computer-use"、"wasm-runtime"、"3d-creative"、"audio-gen"、"systems-lang"、"ai-science"、"reverse-eng"、"mcp-tool"、"video-gen"、"kernel-infra"）。
+- **category**（必须选其一）："AI与Agent"、"创意可视化"、"系统与架构"、"开发工具与CLI"、"Web交互应用"、"数据与仿真"、"其他"。
+- **collection**：推荐归入的课程合集名称，如 "前沿 Agent 范式"、"创意可视化与仿真"、"硬核系统与编译器"、"Vibe Coding 实战案例"。
+- **reproducibility (1-5)** & **teaching_value (1-5)**：可拆解复刻性（1-5）与前沿课程启发价值（1-5）。
 - **严格只依据给定上下文，原样保留 item_id 字符串**。返回合法 JSON 对象 { "items": [...] }。`;
 
   const allScreened = [];
@@ -1512,12 +1511,15 @@ async function screenCandidates(enriched) {
 }
 
 async function generateDeepCard(candidate, screening) {
-  const systemPrompt = `你是技术课程架构师，正在把多源精选项目整理为"可借鉴、可复刻、可改造的课程项目案例卡"。
+  const systemPrompt = `你是极具技术品味的前沿课程架构师，正在把全球高水准开源与创意项目拆解为"可借鉴、可复刻、极具启发性的前沿项目案例卡"。
 输出要求：
-1. 全部使用简体中文，技术名词保留英文原称（如 WebGL、SSE、MCP、RAG、SQLite）。
+1. 全部使用简体中文，技术名词保留英文原称（如 WebAssembly、WebGPU、MCP、DiT、Blender bpy、SIMD）。
 2. 严禁输出 Markdown 标题 (# ## ###) 或 HTML 标签，在段落中用 **粗体** 强调关键点即可。
 3. 严禁编造上下文未提及的数字、作者名或技术细节；严格基于给定的 GitHub/HF/HN/官网上下文分析。
-4. remix_ideas 必须给出 2-3 个具体、可落地的"中国本土化/课程实战改造点子"（例如结合国产大模型 DeepSeek/Qwen、飞书/微信生态、国内行业场景或高校实验）。
+4. remix_ideas 必须给出 3 个自然贴切、富有极客品味与前瞻性的实验拓展方向（不要生硬硬套政务/短剧/营销话术）：
+   - 第 1 条（极简核心复刻）：如何把该项目最酷的技术内核抽离出来，做成 2–4 小时可跑通的课程最小原型；
+   - 第 2 条（前沿跨界进阶）：如何结合 Agent / MCP / WebGPU / 多模态 / 本地推理等前沿技术延展其边界；
+   - 第 3 条（真实场景延伸）：自然落地到有价值的工程研发、个人工具或教学科研场景。
 5. difficulty 只能是 "入门"、"进阶" 或 "挑战"；estimated_hours 例如 "2-4 小时" 或 "1-2 天"。
 6. tags 给出 3-6 个简洁英文或中文标签（不含 # 号）。
 返回合法 JSON 对象。`;
@@ -1525,7 +1527,7 @@ async function generateDeepCard(candidate, screening) {
   const userPrompt = `初筛信息：
 - 类别: ${screening.category}
 - 所属合集: ${screening.collection}
-- 可复刻性: ${screening.reproducibility}/5 | 教学价值: ${screening.teaching_value}/5
+- 酷炫前瞻度: ${screening.cool_factor}/5 | 可复刻性: ${screening.reproducibility}/5 | 教学价值: ${screening.teaching_value}/5
 - 初筛技术栈: ${(screening.tech_stack || []).join(", ")}
 
 完整项目上下文：
@@ -1543,15 +1545,15 @@ ${buildContextSummary(candidate, false)}`;
 
 async function generateDailyOverview(deepEntries, watchlist, candidates) {
   const systemPrompt =
-    "你是资深 AI 课程主编。请基于以下今天已经核实并完成拆解的精选项目案例，用简体中文写一段 3-5 句的「今日看点」总览（160-260 字），直接输出一段连贯文字，不要标题、列表或 HTML。严禁编造未提及的信息。";
+    "你是具备一流技术审美的 AI 前沿策展主编。请基于以下今天已完成拆解的精选酷炫项目，用简体中文写一段 3-5 句的「今日看点」总览（160-260 字），重点点出其中最令人眼前一亮的技术突破、跨界范式与前沿趋势，直接输出一段连贯文字，不要标题、列表或 HTML。严禁编造未提及的信息。";
 
   const deepSummaryLines = deepEntries.map((e, i) => {
     const src = (e.candidate.sources || []).join("+");
-    return `${i + 1}. 《${e.card.title_cn}》 [${src} · ${e.screening.category}] — ${e.card.one_liner}`;
+    return `${i + 1}. 《${e.card.title_cn}》 [${src} · ${e.screening.category} · 酷炫${e.screening.cool_factor}/5] — ${e.card.one_liner}`;
   });
   const watchLines = watchlist.slice(0, 6).map((w) => `- ${w.title || w.candidate?.title}`);
 
-  const userPrompt = `今日精选课程项目 (${deepEntries.length} 项)：\n${deepSummaryLines.join("\n")}\n\n其余潜力观察项目：\n${watchLines.join("\n") || "无"}\n\n请重点概括今天值得关注的应用方向、国产/开源亮点与可教学改造趋势。`;
+  const userPrompt = `今日精选前沿项目 (${deepEntries.length} 项)：\n${deepSummaryLines.join("\n")}\n\n其余潜力观察项目：\n${watchLines.join("\n") || "无"}\n\n请提炼今天最酷的技术主线与范式演进。`;
 
   try {
     const text = await callLLM({
@@ -1564,7 +1566,7 @@ async function generateDailyOverview(deepEntries, watchlist, candidates) {
     return sanitizeMarkdownBlock(text);
   } catch (err) {
     log("WARN", `今日趋势概览生成失败，使用默认描述: ${err.message}`);
-    return `今日多源项目雷达扫描了 ${candidates.length} 个候选项目，精选 ${deepEntries.length} 个覆盖 AI 应用、国内开源生态与工程实践的可复刻课程案例。`;
+    return `今日前沿项目雷达从 ${candidates.length} 个候选中严选了 ${deepEntries.length} 个兼具工程美感与前瞻性的可复刻项目。`;
   }
 }
 
@@ -1640,6 +1642,7 @@ function buildProjectMarkdown({ candidate, screening, card, timeInfo, slug }) {
     ...(candidate.hnId
       ? [`  hn_score: ${candidate.score || 0}`, `  hn_comments: ${candidate.comments || 0}`]
       : []),
+    `  cool_factor: ${screening.cool_factor || 4}`,
     `  reproducibility: ${screening.reproducibility}`,
     `  teaching_value: ${screening.teaching_value}`,
     `  difficulty: ${yamlStr(card.difficulty || "进阶")}`,
@@ -1679,6 +1682,7 @@ function buildProjectMarkdown({ candidate, screening, card, timeInfo, slug }) {
           `| **GitHub 仓库** | [${candidate.githubInfo.repo}](${safeLink(githubUrl)}) (⭐ ${candidate.githubInfo.stars || 0}) |`,
         ]
       : []),
+    `| **酷炫前瞻** | ${formatStars(screening.cool_factor || 4)} (${screening.cool_factor || 4}/5) |`,
     `| **可复刻性** | ${formatStars(screening.reproducibility)} (${screening.reproducibility}/5) |`,
     `| **教学价值** | ${formatStars(screening.teaching_value)} (${screening.teaching_value}/5) |`,
     `| **难度与课时** | ${sanitizeInline(card.difficulty || "进阶")} · 预计 ${sanitizeInline(card.estimated_hours || "4-8 小时")} |`,
@@ -1709,7 +1713,7 @@ function buildProjectMarkdown({ candidate, screening, card, timeInfo, slug }) {
     "",
     sanitizeMarkdownBlock(card.why_viral),
     "",
-    "## 🎓 课程改造与本土化二创点子 (Remix Ideas)",
+    "## 🔬 实验拓展与课程灵感 (Remix Ideas)",
     "",
     remixList || "- 结合本地开放数据或校园/行业场景做轻量版复刻。",
     "",
@@ -1725,13 +1729,13 @@ function buildProjectMarkdown({ candidate, screening, card, timeInfo, slug }) {
 
 function classifyDigestSection(entry) {
   const cat = entry.screening.category || "";
-  if (cat === "AI与Agent" || entry.candidate.region === "cn") {
-    return "ai_and_cn";
+  if (cat === "AI与Agent") {
+    return "frontier_agents";
   }
-  if (cat === "Web交互应用" || cat === "开发工具与CLI") {
-    return "tools_and_web";
+  if (cat === "创意可视化" || cat === "数据与仿真" || cat === "Web交互应用") {
+    return "creative_labs";
   }
-  return "viz_and_sys";
+  return "hardcore_eng";
 }
 
 function renderDigestSection(heading, entries, startNum) {
@@ -1778,13 +1782,13 @@ function renderDigestSection(heading, entries, startNum) {
     lines.push(
       `### ${num}. [${title}](/projects/${fileSlug}/)`,
       "",
-      `**来源**: ${sourcesBadge}${resonance} · **合集**: 「${sanitizeInline(screening.collection || "精选项目")}」 · **评分**: 可复刻 ${screening.reproducibility}/5 · 教学 ${screening.teaching_value}/5 · ${sanitizeInline(card.difficulty || "进阶")}（${sanitizeInline(card.estimated_hours || "4-8 小时")}）  `,
+      `**来源**: ${sourcesBadge}${resonance} · **合集**: 「${sanitizeInline(screening.collection || "精选项目")}」 · **评分**: 酷炫 ${screening.cool_factor || 4}/5 · 可复刻 ${screening.reproducibility}/5 · 教学 ${screening.teaching_value}/5 · ${sanitizeInline(card.difficulty || "进阶")}（${sanitizeInline(card.estimated_hours || "4-8 小时")}）  `,
       `**链接**: ${links.join(" · ")}`,
       "",
       summaryParagraph,
       "",
       `**核心技术栈**：${techStackFormatted}  `,
-      `**课程改造灵感**：${firstRemix}`,
+      `**实验拓展灵感**：${firstRemix}`,
       "",
       "---",
       ""
@@ -1840,7 +1844,7 @@ function buildDigestMarkdown({
   const lines = [
     frontmatter,
     `**生成时间**: ${displayTime}  `,
-    `**信息源覆盖**: GitHub 新兴高星 · Hacker News (Show HN) · Hugging Face Spaces · Lobste.rs · 开源中国 / 量子位开源项目  `,
+    `**信息源覆盖**: GitHub 前沿高星 · Hacker News (Show HN) · Hugging Face Spaces · Lobste.rs · 量子位开源前沿  `,
     `**AI 编排**: ${modelLabel}`,
     "",
     "## 📝 今日看点",
@@ -1852,9 +1856,9 @@ function buildDigestMarkdown({
   ];
 
   const grouped = {
-    ai_and_cn: [],
-    tools_and_web: [],
-    viz_and_sys: [],
+    frontier_agents: [],
+    creative_labs: [],
+    hardcore_eng: [],
   };
   for (const entry of deepEntries) {
     grouped[classifyDigestSection(entry)].push(entry);
@@ -1862,9 +1866,9 @@ function buildDigestMarkdown({
 
   let nextNum = 1;
   for (const [heading, list] of [
-    ["🤖 AI 应用、Agent 与国产开源案例", grouped.ai_and_cn],
-    ["🛠️ 全栈微工具与开发效率案例", grouped.tools_and_web],
-    ["🎨 创意可视化、仿真与系统架构", grouped.viz_and_sys],
+    ["⚡ 前沿智能体与人机交互新范式", grouped.frontier_agents],
+    ["🎨 创意仿真、多模态与交互实验", grouped.creative_labs],
+    ["🛠️ 硬核工程、底层架构与极客工具", grouped.hardcore_eng],
   ]) {
     const rendered = renderDigestSection(heading, list, nextNum);
     lines.push(...rendered.lines);
@@ -1964,6 +1968,8 @@ function writeCatalogAndPosts({
       one_liner: entry.card.one_liner,
       category: entry.screening.category,
       collection: entry.screening.collection,
+      archetype: entry.screening.archetype || null,
+      cool_factor: entry.screening.cool_factor || 4,
       reproducibility: entry.screening.reproducibility,
       teaching_value: entry.screening.teaching_value,
       difficulty: entry.card.difficulty,
@@ -2109,6 +2115,8 @@ function runMockTest() {
       is_project: true,
       category: "创意可视化",
       collection: "创意可视化与仿真",
+      archetype: "3d-sim",
+      cool_factor: 5,
       reproducibility: 5,
       teaching_value: 5,
       one_liner: "在浏览器中实时还原旧金山国际机场航班与轨交运行的微缩仿真",
@@ -2119,12 +2127,14 @@ function runMockTest() {
       item_id: mockGh.id,
       is_project: true,
       category: "AI与Agent",
-      collection: "AI Agent 工程",
+      collection: "前沿 Agent 范式",
+      archetype: "mcp-tool",
+      cool_factor: 5,
       reproducibility: 5,
       teaching_value: 5,
-      one_liner: "结合 DeepSeek 与飞书机器人的多智能体自动化工作流模板",
+      one_liner: "面向 Agent 的无头 Blender 渲染与 MCP 工具链",
       tech_stack: ["Python", "DeepSeek", "MCP"],
-      reason: "极佳的国内生态 Agent 实战案例",
+      reason: "极佳的前沿 Agent 实战案例",
     };
 
     const cardHn = {
@@ -2188,9 +2198,9 @@ function runMockTest() {
     const digestFile = path.join(tmpDir, "content", "digests", `${timeInfo.dateStr}-course-radar.md`);
     const digestText = fs.readFileSync(digestFile, "utf8");
     const moreIdx = digestText.indexOf("<!--more-->");
-    const secIdx = digestText.indexOf("## 🤖 AI 应用");
-    if (moreIdx < 0 || secIdx < 0 || moreIdx > secIdx) {
-      throw new Error("<!--more--> 摘要截断位置异常");
+    const secIdx = digestText.indexOf("## ⚡ 前沿智能体");
+    if (moreIdx < 0 || secIdx < 0 || moreIdx > secIdx || !digestText.includes("酷炫 5/5")) {
+      throw new Error("<!--more--> 摘要截断位置或新版字段异常");
     }
     const apiJson = JSON.parse(fs.readFileSync(path.join(tmpDir, "static", "api", "projects.json"), "utf8"));
     if (!Array.isArray(apiJson) || apiJson.length !== 2) {
@@ -2237,6 +2247,18 @@ async function main() {
       seenIds = {};
     }
   }
+  const catalogPath = path.join(ROOT_DIR, "data", "projects.json");
+  if (!FLAGS.ignoreSeen && fs.existsSync(catalogPath)) {
+    try {
+      const existingCatalog = JSON.parse(fs.readFileSync(catalogPath, "utf8"));
+      if (Array.isArray(existingCatalog)) {
+        for (const p of existingCatalog) {
+          if (p?.github_repo) seenIds[`repo:${String(p.github_repo).toLowerCase()}`] = { date: p.date || "", shortlisted: true };
+          if (p?.project_url) seenIds[`url:${normalizeUrl(p.project_url)}`] = { date: p.date || "", shortlisted: true };
+        }
+      }
+    } catch (_) {}
+  }
 
   // Stage 0: 多源采集
   const { candidates, sourceStats } = await collectCandidates(seenIds);
@@ -2250,7 +2272,8 @@ async function main() {
     "INFO",
     `Stage 1: 富化上下文（HN 评论 / GitHub README / HF Space / 网页 Meta，并发 4）...`
   );
-  const enriched = await mapWithConcurrency(candidates, 4, enrichCandidate);
+  const enrichedRaw = await mapWithConcurrency(candidates, 4, enrichCandidate);
+  const enriched = enrichedRaw.filter((c) => !c.noCodeRepo);
 
   const ghCount = enriched.filter((c) => Boolean(c.githubInfo)).length;
   const commentCount = enriched.filter((c) => Boolean(c.topCommentsText)).length;
@@ -2290,12 +2313,13 @@ async function main() {
     }
   }
 
-  const shortlisted = enriched
+  const rankedPool = enriched
     .filter((c) => {
       const s = screenedMap.get(String(c.id));
       return (
         s &&
         s.is_project === true &&
+        Number(s.cool_factor || 0) >= 4 &&
         Number(s.teaching_value) >= CONFIG.minTeachingScore &&
         Number(s.reproducibility) >= CONFIG.minReproScore
       );
@@ -2304,18 +2328,33 @@ async function main() {
       const sa = screenedMap.get(String(a.id));
       const sb = screenedMap.get(String(b.id));
       const weightedA =
-        sa.teaching_value * 2 +
+        (sa.cool_factor || 0) * 3 +
+        sa.teaching_value * 1.5 +
         sa.reproducibility +
-        ((a.sources || []).length > 1 ? 1.5 : 0) +
-        (a.region === "cn" ? 0.8 : 0);
+        ((a.sources || []).length > 1 ? 1.5 : 0);
       const weightedB =
-        sb.teaching_value * 2 +
+        (sb.cool_factor || 0) * 3 +
+        sb.teaching_value * 1.5 +
         sb.reproducibility +
-        ((b.sources || []).length > 1 ? 1.5 : 0) +
-        (b.region === "cn" ? 0.8 : 0);
+        ((b.sources || []).length > 1 ? 1.5 : 0);
       return weightedB - weightedA || (b.score || 0) - (a.score || 0);
-    })
-    .slice(0, CONFIG.maxDeepProjects);
+    });
+
+  // 强制题材与作者多样性：同赛道 archetype 最多选 1 个，同 GitHub owner 最多选 1 个
+  const shortlisted = [];
+  const usedOwners = new Set();
+  const usedArchetypes = new Set();
+  for (const c of rankedPool) {
+    const s = screenedMap.get(String(c.id));
+    const owner = c.githubInfo?.repo ? c.githubInfo.repo.split("/")[0].toLowerCase() : null;
+    const arch = String(s.archetype || "").trim().toLowerCase();
+    if (owner && usedOwners.has(owner)) continue;
+    if (arch && usedArchetypes.has(arch)) continue;
+    if (owner) usedOwners.add(owner);
+    if (arch) usedArchetypes.add(arch);
+    shortlisted.push(c);
+    if (shortlisted.length >= CONFIG.maxDeepProjects) break;
+  }
 
   log(
     "SUCCESS",
