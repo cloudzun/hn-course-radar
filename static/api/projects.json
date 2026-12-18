@@ -1,5 +1,261 @@
 [
   {
+    "item_id": "gh:ACE-Music/ACE-Music-V1-Flash",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-18",
+    "slug": "2026-12-18-gh-ace-music-ace-music-v1-flash",
+    "permalink": "/projects/2026-12-18-gh-ace-music-ace-music-v1-flash/",
+    "title": "ACE-Music/ACE-Music-V1-Flash — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they pl",
+    "title_cn": "ACE Music V1 Flash: 本地超实时端到端流式全曲音乐生成系统",
+    "one_liner": "基于循环Transformer与DiT架构，在本地设备实现快于播放速度的全曲流式音乐生成",
+    "category": "创意可视化",
+    "collection": "创意可视化与仿真",
+    "archetype": "audio-gen",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "MLX",
+      "PyTorch",
+      "vLLM",
+      "C++"
+    ],
+    "tags": [
+      "Text-to-Music",
+      "DiT",
+      "MLX",
+      "vLLM",
+      "Local AI",
+      "C++"
+    ],
+    "remix_ideas": [
+      "**极简本地伴奏生成器**：抽离其 C++ 或 MLX 推理后端与音频解码模块，编写一个极简 CLI 原型，输入短歌词与风格标签，在 2-4 小时内跑通一个 30 秒片段的超低显存流式生成演示。",
+      "**Agent 驱动的实时交互式 DJ**：通过 MCP 协议将 ACE Music 封装为实时工具，结合本地多模态大模型监听麦克风环境音或用户情绪描述，自主循环调整生成 Prompt 并无缝切换下一段背景音乐。",
+      "**个人自适应工作心流声学工坊**：整合本地代码编辑器或运动手环数据，根据编程心率或打字节奏动态推导曲风提示词，实时在本地合成不间断、永不重复的自适应纯音乐背景流。"
+    ],
+    "learning_outcomes": [
+      "掌握 Looped Transformer 在长程序列建模中的基本机理与参数复用优势",
+      "熟悉 Diffusion Transformer (DiT) 与音频解码器在端到端声学生成中的级联流程",
+      "学会使用 MLX、vLLM 及 C++ 搭建高吞吐、超低延迟的端侧流式推理流水线"
+    ],
+    "hn_score": 3792,
+    "hn_comments": 55,
+    "hn_url": null,
+    "project_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "github_repo": "ACE-Music/ACE-Music-V1-Flash",
+    "github_stars": 3792
+  },
+  {
+    "item_id": "gh:sai2fast/zword",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-18",
+    "slug": "2026-12-18-gh-sai2fast-zword",
+    "permalink": "/projects/2026-12-18-gh-sai2fast-zword/",
+    "title": "sai2fast/zword — The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; e",
+    "title_cn": "Zword：专为 AI Agent 打造的极速二进制反编译与逆向分析引擎",
+    "one_liner": "用 Rust 构建的极速二进制反编译引擎，原生支持 MCP 协议让 Agent 数秒内透视整机程序与调用链路。",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "reverse-eng",
+    "cool_factor": 5,
+    "reproducibility": 3,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust"
+    ],
+    "tags": [
+      "Rust",
+      "MCP",
+      "Reverse Engineering",
+      "Decompiler",
+      "AI Agent",
+      "Systems"
+    ],
+    "remix_ideas": [
+      "**极简核心复刻：小型 ELF 反汇编 MCP 工具**：使用 Rust 配合 `object` 与 `capstone` 库，实现一个支持单函数解析、字符串提取并通过标准输入输出实现基础 MCP 工具调用的教学最小原型（CLI + MCP Server）。",
+      "**前沿跨界进阶：基于 MCP + 本地大模型的闭环漏洞挖掘 Agent**：将 `zword-mcp` 与本地部署的 CodeLlama 或 DeepSeek-R1 结合，由 Agent 自主下发反编译任务、遍历危险系统调用路径（如 `memcpy`、`system`），自动生成 PoC 触发脚本并结合动态调试器验证。",
+      "**真实场景延伸：合规开源供应链与闭源依赖自动审计**：集成到 CI/CD 管道中，利用 Zword 自动扫描无源码第三方依赖包，比对已知脆弱函数签名、恢复混淆导出函数，并在 PR 阶段由 Agent 自动出具安全审计和类型推导报告。"
+    ],
+    "learning_outcomes": [
+      "掌握二进制文件解析、控制流分析与反编译流水线的核心实现原理",
+      "深入理解 Model Context Protocol (MCP) 在复杂系统工具中的工程落地与分页协议设计",
+      "学会如何利用 Rust 构建低延迟、高可靠的系统级命令行与服务器程序",
+      "理解如何面向大语言模型设计高信噪比、可溯源上下文的结构化输出格式"
+    ],
+    "hn_score": 3232,
+    "hn_comments": 15,
+    "hn_url": null,
+    "project_url": "https://github.com/sai2fast/zword",
+    "github_repo": "sai2fast/zword",
+    "github_stars": 3232
+  },
+  {
+    "item_id": "gh:doorlessai/explainer-video",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-18",
+    "slug": "2026-12-18-gh-doorlessai-explainer-video",
+    "permalink": "/projects/2026-12-18-gh-doorlessai-explainer-video/",
+    "title": "doorlessai/explainer-video — Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,",
+    "title_cn": "代码生成解说视频：纯前端零成本复刻百大爆款 YouTube 视觉风格",
+    "one_liner": "告别视频生成模型的文字乱码与高昂抽卡成本，基于纯 Three.js 与 Canvas 确定性渲染 1080p 动态解说视频。",
+    "category": "创意可视化",
+    "collection": "创意可视化与仿真",
+    "archetype": "video-gen",
+    "cool_factor": 5,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "2-4 小时",
+    "tech_stack": [
+      "HTML",
+      "Three.js",
+      "Canvas",
+      "Claude Code"
+    ],
+    "tags": [
+      "Three.js",
+      "Canvas",
+      "Claude Code",
+      "Agent Skill",
+      "Data Visualization",
+      "Generative Code"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：精简出包含 1 组 3Blue1Brown 风格数学坐标变换与 1 组 Vox 风格报纸质感图表的最小纯 HTML/Three.js 模版，编写一个包含防穿模校验的 Prompt 规则文件，让开发者在 2 小时内用 Claude Code 跑通'输入一段数据直接导出 10 秒 60fps 动效'的原型。",
+      "前沿跨界进阶：将模板库封装为 **Model Context Protocol (MCP)** 服务，结合本地部署的多模态视觉大模型（如 Qwen2.5-VL）构建闭环质检 Agent，让 Agent 实时捕获 WebGL 渲染帧进行自动化美学评分、字号重叠修正与动效节奏微调。",
+      "真实场景延伸：构建面向技术博主与开源作者的'CLI / SaaS 演示自动化工厂'，接入 GitHub Release 动作或产品更新日志，自动提取 Release Notes 中的技术亮点并映射到特定的 3D 终端动效模版，全自动生成并渲染出发布至 Twitter/B站/YouTube Shorts 的高质感版本发布视频。"
+    ],
+    "learning_outcomes": [
+      "掌握将 Three.js 与 Canvas 动画封装为可供 LLM 高效调用的 Agent Skill 知识体系",
+      "理解程序化确定性视频合成相比生成式像素视频在文本与图表准确性上的核心工程优势",
+      "学会利用浏览器渲染管道（Canvas 捕获、音画同步）将 Web 前端代码导出为高质量 1080p MP4 视频",
+      "掌握常见顶级科普频道（如仿 3Blue1Brown 向量场、Kurzgesagt 扁平矢量 2.5D）的核心着色与摄像机运镜设计准则"
+    ],
+    "hn_score": 3191,
+    "hn_comments": 3,
+    "hn_url": null,
+    "project_url": "https://github.com/doorlessai/explainer-video",
+    "github_repo": "doorlessai/explainer-video",
+    "github_stars": 3191
+  },
+  {
+    "item_id": "gh:Aditya1404Sal/wasmdroid",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-18",
+    "slug": "2026-12-18-gh-aditya1404sal-wasmdroid",
+    "permalink": "/projects/2026-12-18-gh-aditya1404sal-wasmdroid/",
+    "title": "Aditya1404Sal/wasmdroid — 📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, ",
+    "title_cn": "wasmdroid：浏览器单标签页内运行的完整 Android 系统",
+    "one_liner": "基于 WebAssembly 与真实 Linux 内核，在纯浏览器端零安装运行 LineageOS",
+    "category": "Web交互应用",
+    "collection": "硬核系统与编译器",
+    "archetype": "wasm-runtime",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "JavaScript",
+      "WebAssembly",
+      "Linux Kernel",
+      "LineageOS"
+    ],
+    "tags": [
+      "WebAssembly",
+      "Android",
+      "LineageOS",
+      "Linux Kernel",
+      "ARM64",
+      "Emulator"
+    ],
+    "remix_ideas": [
+      "开发一个 2–4 小时的极简原型：使用现有的轻量 RISC-V/Linux WebAssembly 运行时（如 v86 最小镜像），在浏览器 Canvas 中挂载极简 BusyBox 环境，并实现网页端拖拽文本文件自动注入虚拟文件系统的交互原型。",
+      "结合 Agent 与自动化测试协议：接入多模态 Agent（如基于视觉理解界面的轻量模型），通过 Web Worker 建立 ADB/终端通信桥梁，让 Agent 直接在浏览器端对载入的 APK 执行自主探索、UI 缺陷捕获与无头自动化测试。",
+      "搭建纯前端免安装的 APK 安全沙箱分析器：安全研究员可直接将可疑 APK 拖入孤立的浏览器标签页中，借助 WebAssembly 的沙盒隔离特性监控应用的系统调用日志、文件解包行为与静态特征，杜绝恶意代码逃逸到宿主机的风险。"
+    ],
+    "learning_outcomes": [
+      "理解操作系统内核及硬件模拟器编译到 WebAssembly 的架构链路与性能瓶颈",
+      "掌握浏览器环境下的帧缓冲区（Framebuffer）渲染与音视频/输入设备事件映射机制",
+      "了解 Android/LineageOS 用户空间结构与极简系统镜像的裁切方案",
+      "掌握纯前端宿主与虚拟环境之间的二进制文件透传与网络桥接处理模式"
+    ],
+    "hn_score": 2041,
+    "hn_comments": 5,
+    "hn_url": null,
+    "project_url": "https://github.com/Aditya1404Sal/wasmdroid",
+    "github_repo": "Aditya1404Sal/wasmdroid",
+    "github_stars": 2041
+  },
+  {
+    "item_id": "gh:DimitriFourny/vibeOS",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-18",
+    "slug": "2026-12-18-gh-dimitrifourny-vibeos",
+    "permalink": "/projects/2026-12-18-gh-dimitrifourny-vibeos/",
+    "title": "DimitriFourny/vibeOS — From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies,",
+    "title_cn": "vibeOS：由大模型协同从零构建的纯 Rust ARM64 极简桌面操作系统",
+    "one_liner": "零第三方依赖、739 KiB 内核，由多 LLM 协作从零写成的 ARM64 图形化操作系统",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "systems-lang",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "2-4 天",
+    "tech_stack": [
+      "Rust",
+      "ARM64",
+      "OS Kernel"
+    ],
+    "tags": [
+      "Rust",
+      "OS Kernel",
+      "ARM64",
+      "QEMU",
+      "Agentic Workflow",
+      "Zero Dependencies"
+    ],
+    "remix_ideas": [
+      "**极简内核复刻（Minimal Bootable Kernel）**：抽离 vibeOS 的核心引导与串口驱动部分，构建一个 3 小时快速实验：在 QEMU ARM64 环境下用纯 Rust core 编写最简引导骨架，初始化串口输出 Hello World，并用 LLM 自动化生成简单的单任务上下文切换机制。",
+      "**智能体内核演进循环（Autonomous Kernel Debugger）**：借助 MCP 协议将 QEMU 的 GDB 接口与虚拟终端暴露给 LLM，设计一个能够自动读取内核崩溃转储（Panic Dump）、分析寄存器状态、修改 Rust 内核代码并自动重编重启回归验证的闭环自愈系统。",
+      "**嵌入式边缘沙盒运行时（Lightweight Edge MicroVM）**：将该系统的零依赖内核与自研 TCP/TLS 栈裁剪为微型安全微虚拟机（MicroVM），用于在 ARM64 边缘服务器或树莓派设备上作为单功能极速无休眠轻量微服务底座。"
+    ],
+    "learning_outcomes": [
+      "掌握 ARM64 架构下纯 Rust 无标准库（no_std）操作系统的启动流程与寄存器初始化",
+      "深入理解抢占式 SMP 调度、伙伴分配器与每 CPU 缓存的高性能内存管理架构",
+      "领略纯手写白盒实现网络栈（TCP/IP、TLS 1.3）与驱动层（VirtIO）的设计哲学",
+      "学习如何构建高严谨度的人机协作开发流程，让 LLM 胜任底层系统级复杂代码构建"
+    ],
+    "hn_score": 1058,
+    "hn_comments": 8,
+    "hn_url": null,
+    "project_url": "https://github.com/DimitriFourny/vibeOS",
+    "github_repo": "DimitriFourny/vibeOS",
+    "github_stars": 1058
+  },
+  {
     "hn_id": 50937027,
     "date": "2026-12-18",
     "slug": "2026-12-18-hn-50937027-usb-lidar",
@@ -220,6 +476,57 @@
     "project_url": "https://openii.gs/",
     "github_repo": null,
     "github_stars": null
+  },
+  {
+    "item_id": "qb:753d01d1",
+    "sources": [
+      "量子位"
+    ],
+    "region": "cn",
+    "date": "2026-12-18",
+    "slug": "2026-12-18-cn-deepseek",
+    "permalink": "/projects/2026-12-18-cn-deepseek/",
+    "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+    "title_cn": "EvoKernel：用自主编程 Agent 闭环优化异构 GPU 算子性能",
+    "one_liner": "编排 Coding Agent 在真实异构硬件上自动化编写、编译、评测与迭代优化高性能 GPU Kernel 的开源框架",
+    "category": "AI与Agent",
+    "collection": "前沿 Agent 范式",
+    "archetype": "computer-use",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "Coding Agent",
+      "GPU Kernel",
+      "Hardware Optimization"
+    ],
+    "tags": [
+      "AI Infra",
+      "Coding Agent",
+      "GPU Kernel",
+      "Heterogeneous Computing",
+      "Performance Optimization",
+      "Python"
+    ],
+    "remix_ideas": [
+      "**极简内核复刻（单算子闭环调优 Toy）**：在本地单卡或云端 GPU 上，用 Python 编写一个最小闭环 Harness，让 Agent 针对简单的 Triton 矩阵乘法（GEMM）或 Softmax 进行优化，Agent 负责修改 block_size、num_stages 等参数或调整内存访存策略，脚本自动跑 PyTorch Benchmark 并把耗时回传，体验 2 小时自动化性能爬坡。",
+      "**前沿跨界进阶（MCP 算子 Profiler 工具箱）**：把 Nsight Compute / ROCm Profiler 等底层分析工具封装为标准的 Model Context Protocol (MCP) Server，让多模态 Agent 能够主动读取硬件性能热点图（如访存带宽受限、计算单元利用率低），生成诊断建议并自主重构底层 CUDA/C++ 代码。",
+      "**真实场景延伸（多架构芯片算子迁移平台）**：构建企业级算子迁移工坊，将已在 CUDA 验证的经典算子输入系统，由 Agent 针对新一代异构芯片的特定计算架构与内存层次进行跨平台翻译与性能调优，输出经过单元测试与性能压测的生产级动态链接库。"
+    ],
+    "learning_outcomes": [
+      "理解以实际硬件指标与 Profiling 反馈为驱动的 Agentic Coding 闭环架构",
+      "掌握 GPU Kernel 自动编译、评测沙盒隔离与多模型接力（Relay Flow）的设计技巧",
+      "学习如何将异构算力平台的软硬件特征转化为大模型可理解并调优的上下文空间"
+    ],
+    "hn_score": 0,
+    "hn_comments": 0,
+    "hn_url": null,
+    "project_url": "https://www.qbitai.com/2026/12/517805.html",
+    "github_repo": "infinigence/EvoInf-EvoKernel",
+    "github_stars": 13
   },
   {
     "hn_id": 50917360,

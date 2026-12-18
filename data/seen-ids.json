@@ -63,5 +63,221 @@
     "date": "2026-12-18",
     "shortlisted": false,
     "url": "https://github.com/FedNazar/KittenRed"
+  },
+  "gh:walidboulanouar/freefall": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://github.com/walidboulanouar/freefall"
+  },
+  "url:https://github.com/walidboulanouar/freefall": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "gh:sai2fast/zword": {
+    "date": "2026-12-18",
+    "shortlisted": true,
+    "url": "https://github.com/sai2fast/zword"
+  },
+  "url:https://github.com/sai2fast/zword": {
+    "date": "2026-12-18",
+    "shortlisted": true
+  },
+  "gh:lymvista/DeskDive": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://github.com/lymvista/DeskDive"
+  },
+  "url:https://github.com/lymvista/DeskDive": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "gh:future-agi/omega": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://github.com/future-agi/omega"
+  },
+  "url:https://github.com/future-agi/omega": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "gh:mikutyan4/P-Accept": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://github.com/mikutyan4/P-Accept"
+  },
+  "url:https://github.com/mikutyan4/P-Accept": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "gh:doorlessai/explainer-video": {
+    "date": "2026-12-18",
+    "shortlisted": true,
+    "url": "https://github.com/doorlessai/explainer-video"
+  },
+  "url:https://github.com/doorlessai/explainer-video": {
+    "date": "2026-12-18",
+    "shortlisted": true
+  },
+  "gh:QwinkleTee/fastsh": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://github.com/QwinkleTee/fastsh"
+  },
+  "url:https://github.com/QwinkleTee/fastsh": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "gh:gogoymh/ontology-anything": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://github.com/gogoymh/ontology-anything"
+  },
+  "url:https://github.com/gogoymh/ontology-anything": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "gh:Covex-Code/covex-neuron": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://github.com/Covex-Code/covex-neuron"
+  },
+  "url:https://github.com/Covex-Code/covex-neuron": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "gh:anomalyco/blood": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://github.com/anomalyco/blood"
+  },
+  "url:https://github.com/anomalyco/blood": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "gh:erkamyaman/sleepytoken": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://github.com/erkamyaman/sleepytoken"
+  },
+  "url:https://github.com/erkamyaman/sleepytoken": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "gh:ACE-Music/ACE-Music-V1-Flash": {
+    "date": "2026-12-18",
+    "shortlisted": true,
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+  },
+  "url:https://github.com/ACE-Music/ACE-Music-V1-Flash": {
+    "date": "2026-12-18",
+    "shortlisted": true
+  },
+  "gh:Aditya1404Sal/wasmdroid": {
+    "date": "2026-12-18",
+    "shortlisted": true,
+    "url": "https://github.com/Aditya1404Sal/wasmdroid"
+  },
+  "url:https://github.com/Aditya1404Sal/wasmdroid": {
+    "date": "2026-12-18",
+    "shortlisted": true
+  },
+  "gh:DimitriFourny/vibeOS": {
+    "date": "2026-12-18",
+    "shortlisted": true,
+    "url": "https://github.com/DimitriFourny/vibeOS"
+  },
+  "url:https://github.com/DimitriFourny/vibeOS": {
+    "date": "2026-12-18",
+    "shortlisted": true
+  },
+  "hf:harness-hub/harness-leaderboard": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+  },
+  "url:https://huggingface.co/spaces/harness-hub/harness-leaderboard": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "hf:hugging-apps/bfs-best-face-swap": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap"
+  },
+  "url:https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "hf:MiniMaxAI/minimax-h3-image": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
+  },
+  "url:https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "hf:Lakonik/pi-H3": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://huggingface.co/spaces/Lakonik/pi-H3"
+  },
+  "url:https://huggingface.co/spaces/Lakonik/pi-H3": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "hf:ACE-Music/ACE-Music-V1-Flash": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
+  },
+  "url:https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "lb:w4kxiz": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://quin.fyi/posts/how-winhelp-files-work.html"
+  },
+  "url:https://quin.fyi/posts/how-winhelp-files-work.html": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "lb:nn74rz": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://lyra-website.avrame.workers.dev/blog/termina"
+  },
+  "url:https://lyra-website.avrame.workers.dev/blog/termina": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "lb:exmgsj": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://aoeu.us/advent-of-kludge"
+  },
+  "url:https://aoeu.us/advent-of-kludge": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "qb:20a6bcfd": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://qbitai.com/2026/12/517821.html"
+  },
+  "url:https://qbitai.com/2026/12/517821.html": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "qb:753d01d1": {
+    "date": "2026-12-18",
+    "shortlisted": true,
+    "url": "https://qbitai.com/2026/12/517805.html"
+  },
+  "url:https://qbitai.com/2026/12/517805.html": {
+    "date": "2026-12-18",
+    "shortlisted": true
   }
 }
