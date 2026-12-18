@@ -59,6 +59,11 @@
     "date": "2026-12-18",
     "shortlisted": false
   },
+  "50943885": {
+    "date": "2026-12-18",
+    "shortlisted": true,
+    "url": "https://lukstei.com/dsh-plugins"
+  },
   "50944081": {
     "date": "2026-12-18",
     "shortlisted": false,
@@ -277,6 +282,55 @@
     "url": "https://qbitai.com/2026/12/517805.html"
   },
   "url:https://qbitai.com/2026/12/517805.html": {
+    "date": "2026-12-18",
+    "shortlisted": true
+  },
+  "url:https://lukstei.com/dsh-plugins": {
+    "date": "2026-12-18",
+    "shortlisted": true
+  },
+  "gh:DAGroup-PKU/PixVerse-Omni": {
+    "date": "2026-12-18",
+    "shortlisted": true,
+    "url": "https://github.com/DAGroup-PKU/PixVerse-Omni"
+  },
+  "url:https://github.com/DAGroup-PKU/PixVerse-Omni": {
+    "date": "2026-12-18",
+    "shortlisted": true
+  },
+  "gh:PolyU-VCLab/StreamDuo": {
+    "date": "2026-12-18",
+    "shortlisted": true,
+    "url": "https://github.com/PolyU-VCLab/StreamDuo"
+  },
+  "url:https://github.com/PolyU-VCLab/StreamDuo": {
+    "date": "2026-12-18",
+    "shortlisted": true
+  },
+  "gh:NoizAI/AuraWorld": {
+    "date": "2026-12-18",
+    "shortlisted": true,
+    "url": "https://github.com/NoizAI/AuraWorld"
+  },
+  "url:https://github.com/NoizAI/AuraWorld": {
+    "date": "2026-12-18",
+    "shortlisted": true
+  },
+  "gh:choiszt/context-for-vla": {
+    "date": "2026-12-18",
+    "shortlisted": false,
+    "url": "https://github.com/choiszt/context-for-vla"
+  },
+  "url:https://github.com/choiszt/context-for-vla": {
+    "date": "2026-12-18",
+    "shortlisted": false
+  },
+  "gh:facebookresearch/DeFormer": {
+    "date": "2026-12-18",
+    "shortlisted": true,
+    "url": "https://github.com/facebookresearch/DeFormer"
+  },
+  "url:https://github.com/facebookresearch/DeFormer": {
     "date": "2026-12-18",
     "shortlisted": true
   }

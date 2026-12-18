@@ -1,118 +1,91 @@
 ---
 title: "AI 与课程项目雷达: 2026-12-18"
-date: 2026-12-18T08:22:48+08:00
+date: 2026-12-18T09:28:07+08:00
 draft: false
-description: "今日前沿技术呈现出从“生成智能”向“系统级掌控与底层重塑”狂飙的鲜明范式转移"
+description: "今日技术前沿聚焦于超长时序生成与高精细表征的范式演化"
 categories: ["每日雷达"]
-tags: ["Rust", "Python", "ARM64", "Three.js", "Canvas", "project-radar"]
+tags: ["PyTorch", "Video Diffusion", "Diffusion Model", "MLLM", "Self-Distillation", "project-radar"]
 ---
 
-**生成时间**: 2026-12-18 08:22:48 (UTC+8)  
-**信息源覆盖**: GitHub 前沿高星 · Hacker News (Show HN) · Hugging Face Spaces · Lobste.rs · 量子位开源前沿  
+**生成时间**: 2026-12-18 09:28:07 (UTC+8)  
+**信息源覆盖**: GitHub 前沿高星 · Hacker News (Show HN) · Hugging Face Spaces & Papers · Lobste.rs · 量子位开源前沿  
 **AI 编排**: Gemini (初筛: gemini-3.5-flash-lite / 拆解: gemini-3.8-flash, thinking=LOW)
 
 ## 📝 今日看点
 
-今日前沿技术呈现出从“生成智能”向“系统级掌控与底层重塑”狂飙的鲜明范式转移。纯前端确定性渲染与端到端流式生成在视听创作上实现突破，不仅绕开了大模型幻觉与抽卡开销，更实现了本地超实时全曲音乐生成。而在底层架构领域，WebAssembly 成功在浏览器单标签页内驱动完整安卓系统，多模型协同从零构建出纯 Rust 极简 OS，Agent 也已深度介入异构 GPU 算子自主调优与秒级二进制逆向分析。AI 正从浮于表层的对话工具，演变为通晓底层内核、重塑底层计算基建的超级工程师。
+今日技术前沿聚焦于超长时序生成与高精细表征的范式演化。视觉与多媒体创作迈入极限拆解与长程控制新阶段：PixVerse-Omni 实现单主干原生驱动 90 秒 2K 级视频生成，DeFormer 则以 12 轨独立分轨重构了音频潜空间解耦标准。同时，具身智能与智能体体系正在重构世界建模与协作逻辑，AuraWorld 创新性地用可执行代码构建世界并通过自监督闭环渲染，而 StreamDuo 巧妙平衡了流式视频的历史记忆与即时感知，DSH-Plugins 则加速了多 Agent 并行编码的工程化协同落地。
 
 <!--more-->
 
 ## ⚡ 前沿智能体与人机交互新范式
 
-### 1. [EvoKernel：用自主编程 Agent 闭环优化异构 GPU 算子性能](/projects/2026-12-18-cn-deepseek/)
+### 1. [AuraWorld: 代码驱动与自我进化的世界模型智能体框架](/projects/2026-12-18-gh-noizai-auraworld/)
 
-**来源**: `量子位` · **合集**: 「前沿 Agent 范式」 · **评分**: 酷炫 5/5 · 可复刻 4/5 · 教学 5/5 · 挑战（1-2 天）  
-**链接**: [完整拆解 →](/projects/2026-12-18-cn-deepseek/) · [项目主页 (qbitai.com)](https://www.qbitai.com/2026/12/517805.html) · [GitHub (13⭐)](https://github.com/infinigence/EvoInf-EvoKernel)
+**来源**: `HF Papers` · **合集**: 「前沿 Agent 范式」 · **评分**: 酷炫 5/5 · 可复刻 3/5 · 教学 5/5 · 挑战（1-2 天）  
+**链接**: [完整拆解 →](/projects/2026-12-18-gh-noizai-auraworld/) · [项目主页 (github.com)](https://github.com/NoizAI/AuraWorld) · [社区 (34⭐)](https://huggingface.co/papers/2612.26709)
 
-EvoKernel 是无问芯穹开源项目 EvoInf 生态的核心组件之一。它打破了高性能算子开发高度依赖底层硬件专家经验的瓶颈，利用 Coding Agent 在隔离的工作区中自主编写底层 GPU 算子代码、调用编译工具链并在真实物理硬件上完成 Benchmark 与性能 Profile。通过结合领域 Harness 策略与闭环反馈搜索，让大模型在真实硬件指标引导下纵向剖析性能瓶颈、横向迭代搜索更优代码版本，推动算子优化跨芯片复用并实现软硬协同的高效演进。
+AuraWorld 提出了一种面向代码驱动世界模型（Code-driven World Models）的自进化智能体协作框架（Agent Harness）。系统从单张参考图像出发，由 Coding Agent 编写可执行程序构建 3D 世界并生成粗糙的代理视频（Proxy Videos），以此引导冻结骨干的视频扩散模型进行真实感渲染。智能体不仅是世界的搭建者，更作为审阅者与修复者，通过多轮迭代诊断渲染错误、修补生成条件、筛选高质量训练样本，并持续微调专属的轻量化 LoRA 适配器，实现世界模型从代码语义到视觉逼真度的自我闭环进化。
 
-**核心技术栈**：`Python` · `Coding Agent` · `GPU Kernel` · `Hardware Optimization`  
-**实验拓展灵感**：**极简内核复刻（单算子闭环调优 Toy）**：在本地单卡或云端 GPU 上，用 Python 编写一个最小闭环 Harness，让 Agent 针对简单的 Triton 矩阵乘法（GEMM）或 Softmax 进行优化，Agent 负责修改 block_size、num_stages 等参数或调整内存访存策略，脚本自动跑 PyTorch Benchmark 并把耗时回传，体验 2 小时自动化性能爬坡。
+**核心技术栈**：`Python` · `Code-driven World Models` · `Diffusion Model`  
+**实验拓展灵感**：极简核心复刻：剥离复杂的多轮微调，搭建一个使用 Python 简单脚本（如 Pygame 或 Three.js 脚本）生成低模几何运动视频，并利用预训练轻量视频扩散模型（如 AnimateDiff 或 CogVideoX 微调权重）进行粗粒度代理到超真实视频渲染的 2-4 小时最小原型。
+
+---
+
+### 2. [StreamDuo：面向流式视频理解的互补同策略自蒸馏框架](/projects/2026-12-18-gh-polyu-vclab-streamduo/)
+
+**来源**: `HF Papers` · **合集**: 「前沿 Agent 范式」 · **评分**: 酷炫 4/5 · 可复刻 4/5 · 教学 4/5 · 挑战（1-2 天）  
+**链接**: [完整拆解 →](/projects/2026-12-18-gh-polyu-vclab-streamduo/) · [项目主页 (github.com)](https://github.com/PolyU-VCLab/StreamDuo) · [社区 (42⭐)](https://huggingface.co/papers/2612.26075)
+
+在流式视频理解（Streaming Video Understanding）任务中，多模态大模型需在固定显存预算下持续处理无限视频流。以往依靠复杂历史视觉压缩与检索的方案往往会被仅使用近期帧的简单基线追平，暴露出保留长历史视觉信息会稀释即时感知的内在冲突。StreamDuo 提出了全新的互补同策略自蒸馏机制，发现紧凑的视频片段文本摘要（Clip Captions）能够浓缩历史语义且不破坏注意力，而未经压缩的近期原始视频帧则保留了当下的细粒度细节。通过构建分别专注于历史语义召回与即时视觉感知的两个特权教师视角，StreamDuo 在冻结骨干模型下实现了统一 Reader 模型的自适应进化，兼顾长周期回溯与实时高精度问答。
+
+**核心技术栈**：`PyTorch` · `MLLM` · `Self-Distillation`  
+**实验拓展灵感**：最小原型复刻：使用轻量多模态小模型，编写轻量级的滑窗管道，将历史窗口帧调用本地小模型转录为单行 Caption 并存入内存队列，仅输入最新 4 帧图像与历史 Caption，验证文本历史与原始帧结合相比纯多帧输入的显存与准确率优势。
 
 ---
 
 ## 🎨 创意仿真、多模态与交互实验
 
-### 2. [代码生成解说视频：纯前端零成本复刻百大爆款 YouTube 视觉风格](/projects/2026-12-18-gh-doorlessai-explainer-video/)
+### 3. [PixVerse-Omni: 全模态长时高清视频生成基石模型](/projects/2026-12-18-gh-dagroup-pku-pixverse-omni/)
 
-**来源**: `GitHub` · **合集**: 「创意可视化与仿真」 · **评分**: 酷炫 5/5 · 可复刻 5/5 · 教学 5/5 · 进阶（2-4 小时）  
-**链接**: [完整拆解 →](/projects/2026-12-18-gh-doorlessai-explainer-video/) · [项目主页 (github.com)](https://github.com/doorlessai/explainer-video)
+**来源**: `HF Papers` · **合集**: 「创意可视化与仿真」 · **评分**: 酷炫 5/5 · 可复刻 3/5 · 教学 5/5 · 挑战（1-2 天）  
+**链接**: [完整拆解 →](/projects/2026-12-18-gh-dagroup-pku-pixverse-omni/) · [项目主页 (github.com)](https://github.com/DAGroup-PKU/PixVerse-Omni) · [社区 (55⭐)](https://huggingface.co/papers/2612.25958)
 
-该项目是一套专为 Claude Code、Codex 和 Cursor 等编码智能体量身定制的 Agent Skill 框架。它通过 132 个确定性的 Three.js、WebGL 和 HTML5 Canvas 代码模板，精准复刻了包括 Vox、Kurzgesagt、Fern、3Blue1Brown 等百大顶级 YouTube 知识解说频道的标志性视觉风格与动效。开发者只需给出一句 Prompt，AI 即可自动编排运镜、生成严谨无幻觉的图表与文字、完成元素防重叠自检，并在本地极速导出带有配音、字幕和音效的 1080p 高清 MP4 视频，实现完全确定、高精度且零 API 视频账单的程序化视频生产。
+PixVerse-Omni 是面向下一代视频生成与编辑的全模态扩散模型，实现了**原生 90 秒长时生成与 2K 分辨率输出**的突破。与以往针对文本生成视频、图像生成视频等细分任务堆叠独立模型的方案不同，PixVerse-Omni 采用单一统合的 Omni-One 架构，依靠 OmniCore 计算引擎直接消化文本、多图与视频片段等多模态参考输入。面对超过百万时空 Token 的算力瓶颈，该工作通过 **Flow-Adaptive Sparse Attention** 和 **Pix-MoE** 机制实现了高达 99% 的时空注意力稀疏度，并结合 **NVFP4** 量化与硬件序列并行，在确保高保真视听质量的同时降低了约 60% 的推理成本。
 
-**核心技术栈**：`HTML` · `Three.js` · `Canvas` · `Claude Code`  
-**实验拓展灵感**：极简核心复刻：精简出包含 1 组 3Blue1Brown 风格数学坐标变换与 1 组 Vox 风格报纸质感图表的最小纯 HTML/Three.js 模版，编写一个包含防穿模校验的 Prompt 规则文件，让开发者在 2 小时内用 Claude Code 跑通'输入一段数据直接导出 10 秒 60fps 动效'的原型。
-
----
-
-### 3. [ACE Music V1 Flash: 本地超实时端到端流式全曲音乐生成系统](/projects/2026-12-18-gh-ace-music-ace-music-v1-flash/)
-
-**来源**: `GitHub` · **合集**: 「创意可视化与仿真」 · **评分**: 酷炫 5/5 · 可复刻 4/5 · 教学 5/5 · 进阶（1-2 天）  
-**链接**: [完整拆解 →](/projects/2026-12-18-gh-ace-music-ace-music-v1-flash/) · [项目主页 (github.com)](https://github.com/ACE-Music/ACE-Music-V1-Flash)
-
-ACE Music V1 Flash 是专为本地推理设计的开源文本生成整首歌曲系统。该项目基于修改后的 Qwen 2B 循环 Transformer (Looped Transformer) 结构，搭配扩散变压器 (DiT) 与音频解码器，在保证生成音质和提示词贴合度的同时，实现了推理速度超越音频实时播放速度的超低延迟流式输出。项目全面适配 MLX、PyTorch/vLLM 以及 C++ 原生推理，彻底打破了高质量全曲音乐生成依赖云端庞大算力的壁垒。
-
-**核心技术栈**：`Python` · `MLX` · `PyTorch` · `vLLM` · `C++`  
-**实验拓展灵感**：**极简本地伴奏生成器**：抽离其 C++ 或 MLX 推理后端与音频解码模块，编写一个极简 CLI 原型，输入短歌词与风格标签，在 2-4 小时内跑通一个 30 秒片段的超低显存流式生成演示。
+**核心技术栈**：`PyTorch` · `Video Diffusion` · `Omni-Modal Backbone`  
+**实验拓展灵感**：极简核心复刻：抽离 Flow-Adaptive Sparse Attention 的数学与动态掩码逻辑，使用小型 2D/3D Diffusion Backbone 搭建 16 帧短序列的原型验证实验，直观观察 90%+ 稀疏度下局部与全局分支的特征重建质量。
 
 ---
 
-### 4. [wasmdroid：浏览器单标签页内运行的完整 Android 系统](/projects/2026-12-18-gh-aditya1404sal-wasmdroid/)
+### 4. [DeFormer：突破传统四分轨的12轨潜空间音乐源分离架构](/projects/2026-12-18-gh-facebookresearch-deformer/)
 
-**来源**: `GitHub` · **合集**: 「硬核系统与编译器」 · **评分**: 酷炫 5/5 · 可复刻 4/5 · 教学 5/5 · 挑战（1-2 天）  
-**链接**: [完整拆解 →](/projects/2026-12-18-gh-aditya1404sal-wasmdroid/) · [项目主页 (github.com)](https://github.com/Aditya1404Sal/wasmdroid)
+**来源**: `HF Papers` · **合集**: 「创意可视化与仿真」 · **评分**: 酷炫 4/5 · 可复刻 4/5 · 教学 4/5 · 进阶（1-2 天）  
+**链接**: [完整拆解 →](/projects/2026-12-18-gh-facebookresearch-deformer/) · [项目主页 (github.com)](https://github.com/facebookresearch/DeFormer) · [社区 (15⭐)](https://huggingface.co/papers/2612.27220)
 
-wasmdroid 是一个颠覆性的纯前端系统级开源项目，通过将真实的 Linux 内核和 ARM64 模拟环境编译为 WebAssembly，实现了在单一浏览器标签页内直接启动 Android 15/16/17（LineageOS）系统的壮举。无需在宿主机安装任何虚拟机驱动，也不依赖云手机串流，用户拖入 APK 即可直接安装运行，并原生支持文件透传和终端访问。
+传统音乐源分离普遍受限于鼓、贝斯、人声与'其他'的四轨惯例，Meta 推出的 **DeFormer** 成功打破这一技术瓶颈，能够将混音精细分离为鼓、贝斯、人声、钢琴、木吉他、电吉他、管乐、音调打击乐、键盘、锡塔尔琴、音效和弦乐共 12 轨。模型基于 **潜空间表示** 与 **跨声源交互架构（Cross-source Interaction）**，克服了细粒度分离下频谱纠缠与长尾稀疏监督的难题。配合对抗微调策略，在主流评估标准 cSDR 上全面超越 baseline，大幅降低了相邻乐器的串音残留并提升了主观听感保真度。
 
-**核心技术栈**：`JavaScript` · `WebAssembly` · `Linux Kernel` · `LineageOS`  
-**实验拓展灵感**：开发一个 2–4 小时的极简原型：使用现有的轻量 RISC-V/Linux WebAssembly 运行时（如 v86 最小镜像），在浏览器 Canvas 中挂载极简 BusyBox 环境，并实现网页端拖拽文本文件自动注入虚拟文件系统的交互原型。
+**核心技术栈**：`PyTorch` · `Latent-Based Audio` · `Music Source Separation`  
+**实验拓展灵感**：极简核心复刻：搭建一个基于 Gradio 与 DeFormer-S 的轻量'12轨多媒体混音台'，加载预训练权重完成单曲音频推理解码，并利用 Web Audio API 实现多轨实时静音、独奏与均衡器调节最小原型（2-4小时）。
 
 ---
 
 ## 🛠️ 硬核工程、底层架构与极客工具
 
-### 5. [vibeOS：由大模型协同从零构建的纯 Rust ARM64 极简桌面操作系统](/projects/2026-12-18-gh-dimitrifourny-vibeos/)
+### 5. [DSH-Plugins：面向 DeepSeek Harness 的并行 Coding Agent 看板与协同套件](/projects/2026-12-18-hn-50943885-my-deepseek-harness-plugins-kanban-handoff-sidec/)
 
-**来源**: `GitHub` · **合集**: 「硬核系统与编译器」 · **评分**: 酷炫 5/5 · 可复刻 4/5 · 教学 5/5 · 挑战（2-4 天）  
-**链接**: [完整拆解 →](/projects/2026-12-18-gh-dimitrifourny-vibeos/) · [项目主页 (github.com)](https://github.com/DimitriFourny/vibeOS)
+**来源**: `Hacker News` · **合集**: 「前沿 Agent 范式」 · **评分**: 酷炫 4/5 · 可复刻 4/5 · 教学 4/5 · 进阶（1-2 天）  
+**链接**: [完整拆解 →](/projects/2026-12-18-hn-50943885-my-deepseek-harness-plugins-kanban-handoff-sidec/) · [项目主页 (lukstei.com)](https://lukstei.com/dsh-plugins/) · [HN (29⭐/2💬)](https://news.ycombinator.com/item?id=50943885) · [GitHub (4⭐)](https://github.com/lukstei/dsh-plugins)
 
-vibeOS 是一项极具探索性的操作系统实验，由人类担任产品架构总监并由多个 LLM 协同自动编码生成。整个系统运行在 ARM64 架构上（通过 QEMU virt 机器启动），从内核、驱动、密码学库、网络栈到桌面合成器与 42 个用户态程序均用纯 Rust 实现，仅依赖 core 和 alloc，没有任何第三方 crates。其内核体积仅 739 KiB，桌面空载内存消耗仅 11 MiB，内核入口到渲染首帧仅需 10 毫秒，完整实现了抢占式 SMP 调度器、写时复制文件系统、纯自研网络栈（支持 TLS 1.3 与 SSH-2 服务端）及现代化窗口桌面。
+该项目是一套针对 DeepSeek Harness (DSH) Web 客户端的模块化扩展套件。它将原本单流式的 Agent 编码体验升级为**多智能体并行看板工作流**。核心特性包括：仅过滤显示活跃与待确认会话的 **Kanban 侧边栏**、浏览器内直接审查 Agent 提交差异并反向引用的 **Git Review**、上下文饱和时自动生成简报开启新会话的 **Session Handoff**，以及不侵占上下文的 YAML 确定性工作流。设计遵循**最小模型影响（Minimal model impact）**原则，优先通过增强交互与状态管理提升人类工程师与多 Agent 协同的吞吐效率。
 
-**核心技术栈**：`Rust` · `ARM64` · `OS Kernel`  
-**实验拓展灵感**：**极简内核复刻（Minimal Bootable Kernel）**：抽离 vibeOS 的核心引导与串口驱动部分，构建一个 3 小时快速实验：在 QEMU ARM64 环境下用纯 Rust core 编写最简引导骨架，初始化串口输出 Hello World，并用 LLM 自动化生成简单的单任务上下文切换机制。
-
----
-
-### 6. [Zword：专为 AI Agent 打造的极速二进制反编译与逆向分析引擎](/projects/2026-12-18-gh-sai2fast-zword/)
-
-**来源**: `GitHub` · **合集**: 「硬核系统与编译器」 · **评分**: 酷炫 5/5 · 可复刻 3/5 · 教学 5/5 · 挑战（1-2 天）  
-**链接**: [完整拆解 →](/projects/2026-12-18-gh-sai2fast-zword/) · [项目主页 (github.com)](https://github.com/sai2fast/zword)
-
-Zword 是一款完全用 Rust 开发的高性能逆向工程引擎，专为 AI Agent 场景量身打造。传统逆向工具（如 Ghidra 或 IDA Pro）在处理庞大二进制时耗时长且输出噪声多，难以直接接入大模型上下文。Zword 能够在数秒内反编译数万个函数，生成类型化、高可读性的类 C 伪代码。更关键的是，它原生内建 MCP（Model Context Protocol）服务，支持跨会话分页查询、调用拓扑追踪，并将每一处反编译伪代码严格对齐到底层原始字节指令，提供确据可查、无幻觉的二进制逆向基础设施。
-
-**核心技术栈**：`Rust`  
-**实验拓展灵感**：**极简核心复刻：小型 ELF 反汇编 MCP 工具**：使用 Rust 配合 `object` 与 `capstone` 库，实现一个支持单函数解析、字符串提取并通过标准输入输出实现基础 MCP 工具调用的教学最小原型（CLI + MCP Server）。
+**核心技术栈**：`TypeScript` · `DeepSeek Harness` · `Kanban`  
+**实验拓展灵感**：抽离核心状态机，用原生 TypeScript + Node.js 快速复刻一个 2 小时运行的 CLI/Web 双端 **Agent Kanban 最小原型**，仅用 Mock Agent 实现等待确认、报错重试与标签页状态提醒状态机。
 
 ---
 
 ## ⚡ 更多潜力项目速览
 
-- **walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo**（`GitHub`）— Voice and screen desktop agent for macOS that works with any LLM model.（教学 5/5 · 可复刻 4/5）· [github.com](https://github.com/walidboulanouar/freefall)
-- **lymvista/DeskDive — Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. 6 ms ca**（`GitHub`）— Ultralightweight ~17 MB Rust alternative for cross-platform desktop automation with 6 ms capture.（教学 4/5 · 可复刻 4/5）· [github.com](https://github.com/lymvista/DeskDive)
-- **future-agi/omega — Next-generation open-source framework for long-running, self-improving autonomous AI agent**（`GitHub`）— Next-generation framework for long-running, self-improving autonomous AI agent teams.（教学 4/5 · 可复刻 4/5）· [github.com](https://github.com/future-agi/omega)
-- **mikutyan4/P-Accept — Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIP**（`GitHub`）— Calibrated paper acceptance probability and positioning tool for top AI conferences with Agent Skill integration.（教学 4/5 · 可复刻 4/5）· [github.com](https://github.com/mikutyan4/P-Accept)
-- **QwinkleTee/fastsh — Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standal**（`GitHub`）— Fast native Windows command runner, web distiller, and MCP server packed in a standalone Rust binary.（教学 3/5 · 可复刻 4/5）· [github.com](https://github.com/QwinkleTee/fastsh)
-- **gogoymh/ontology-anything — Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-groun**（`GitHub`）— Turn multi-modal data into verified, schema-grounded ontologies with provenance via a Rust engine.（教学 4/5 · 可复刻 4/5）· [github.com](https://github.com/gogoymh/ontology-anything)
-- **Covex-Code/covex-neuron — Performance-engineered production LLM inference engine and NKI kernel stack for AWS Traini**（`GitHub`）— Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium.（教学 5/5 · 可复刻 3/5）· [github.com](https://github.com/Covex-Code/covex-neuron)
-- **anomalyco/blood — A safe systems programming language with zero unsafe, typed effects, value semantics, and**（`GitHub`）— A safe systems programming language featuring zero unsafe blocks, typed effects, value semantics, and a self-hosting compiler.（教学 5/5 · 可复刻 3/5）· [github.com](https://github.com/anomalyco/blood)
-- **erkamyaman/sleepytoken — Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proje**（`GitHub`）— Spends leftover AI tokens overnight by turning notes and ideas into executable projects.（教学 4/5 · 可复刻 5/5）· [github.com](https://github.com/erkamyaman/sleepytoken)
-- **hugging-apps/bfs-best-face-swap (Hugging Face gradio)**（`HF Spaces`）— 基于 Qwen-Image-2.1 与 BFS LoRA 的高质量换脸应用（教学 3/5 · 可复刻 4/5）· [huggingface.co](https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap)
-- **MiniMaxAI/minimax-h3-image (Hugging Face gradio)**（`HF Spaces`）— MiniMax-H3-Image 文本生成与多图编辑模型交互 Demo（教学 3/5 · 可复刻 4/5）· [huggingface.co](https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image)
-- **Lakonik/pi-H3 (Hugging Face gradio)**（`HF Spaces`）— 基于 Minimax-H3 社区许可的视频/图像生成交互应用（教学 3/5 · 可复刻 3/5）· [huggingface.co](https://huggingface.co/spaces/Lakonik/pi-H3)
-- **ACE-Music/ACE-Music-V1-Flash (Hugging Face gradio)**（`HF Spaces`）— 根据提示词与歌词实时流式生成完整音乐歌曲的 AI 系统（教学 5/5 · 可复刻 4/5）· [huggingface.co](https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash)
-- **How WinHelp files work**（`Lobste.rs`）— 纯 Rust 实现的 WinHelp 文件 (.hlp) 解码与 LZ77 压缩还原工具（教学 4/5 · 可复刻 5/5）· [quin.fyi](https://quin.fyi/posts/how-winhelp-files-work.html)
-- **Termina: a lightweight Warp-style terminal**（`Lobste.rs`）— 使用 Lyra 语言编写的轻量级 Warp 风格现代终端（教学 4/5 · 可复刻 4/5）· [lyra-website.avrame.workers.dev](https://lyra-website.avrame.workers.dev/blog/termina/)
-- **还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理**（`量子位`）— 基于 Lean 4 与形式化验证的 24 小时 AI 自主科研系统（教学 5/5 · 可复刻 3/5）· [qbitai.com](https://www.qbitai.com/2026/12/517821.html)
+- **What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models (choiszt/context-for-vla)**（`HF Papers`）— 探究 VLM 规划器在视觉-语言-动作（VLA）模型中上下文条件配置的实证研究（教学 4/5 · 可复刻 4/5）· [github.com](https://github.com/choiszt/context-for-vla)
 
 ---
 
@@ -120,11 +93,11 @@ Zword 是一款完全用 Rust 开发的高性能逆向工程引擎，专为 AI A
 
 | 指标 | 数值 |
 |------|------|
-| 多源有效候选（去重后） | 24 项 |
-| 识别为具体项目 | 22 项 |
-| 深度拆解入库 | 6 项 |
-| 采集通道概况 | HN:11 · GitHub:15 · HF Spaces:5 · Lobste.rs:3 · 量子位:3 |
+| 多源有效候选（去重后） | 6 项 |
+| 识别为具体项目 | 6 项 |
+| 深度拆解入库 | 5 项 |
+| 采集通道概况 | HN:12 · GitHub:15 · HF Spaces:5 · HF Papers:5 · Lobste.rs:3 · 量子位:3 |
 | 驱动模型 | Gemini (初筛: gemini-3.5-flash-lite / 拆解: gemini-3.8-flash, thinking=LOW) |
-| Gemini Token 与成本 | 总计 28,666 tokens (输入 18386 / 输出 10280 / 思考 0) · 预估 $0.0439 |
+| Gemini Token 与成本 | 总计 17,632 tokens (输入 11793 / 输出 5839 / 思考 0) · 预估 $0.0282 |
 
 *本报告由 HuaQloud AI 与课程项目雷达自动跨源扫描、拆解并生成 (Gemini (初筛: gemini-3.5-flash-lite / 拆解: gemini-3.8-flash, thinking=LOW))*
