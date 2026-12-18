@@ -12,7 +12,7 @@ on:
       max_deep_projects:
         description: "每次最多深度拆解入库的项目数量"
         required: false
-        default: "5"
+        default: "6"
       ignore_seen:
         description: "忽略历史去重记录重新扫描"
         type: boolean
