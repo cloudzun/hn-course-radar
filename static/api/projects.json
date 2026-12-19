@@ -1,5 +1,262 @@
 [
   {
+    "item_id": "50953345",
+    "hn_id": 50953345,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-19",
+    "slug": "2026-12-19-hn-50953345-anthropic-s-rattle-language",
+    "permalink": "/projects/2026-12-19-hn-50953345-anthropic-s-rattle-language/",
+    "title": "Anthropic's Rattle Language",
+    "title_cn": "Anthropic Rattle 编程语言：面向 AI 生成时代的依赖类型验证编译器",
+    "one_liner": "Anthropic 开源的类 Rust 依赖类型语言与形式化验证编译器，实现端到端证明与极速增量构建。",
+    "category": "开发工具与CLI",
+    "collection": "硬核系统与编译器",
+    "archetype": "systems-lang",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust",
+      "Compiler"
+    ],
+    "tags": [
+      "Rust",
+      "Compiler",
+      "Formal Verification",
+      "Dependent Types",
+      "Anthropic",
+      "Programming Language"
+    ],
+    "remix_ideas": [
+      "极简契约验证原型：抽离基于 MIR 的契约验证机制，用 Rust 编写一个小型 toy 语言，支持在函数头定义基础 requires 与 ensures 逻辑断言，在生成中间表示时自动进行无越界检查的静态消除演示。",
+      "LLM 驱动的自动证明 Agent：借助 MCP 协议将大语言模型与 AnTT 证明系统打通，让 Coding Agent 自动根据函数规格编写实现并迭代修复形式化证明断言，探索自我闭环验证流水线。",
+      "高可靠嵌入式驱动验证框架：将 Rattle 的硬件建模思路迁移至 RISC-V 裸机环境或轻量系统内核组件，对关键并发内存队列与外设驱动进行端到端形式化验证实验。"
+    ],
+    "learning_outcomes": [
+      "理解依赖类型系统与契约式编程在系统级语言中的设计与落地模式",
+      "掌握 MIR 中间表示的形式化语义转换与端到端机器码证明思路",
+      "学习如何构建硬件执行模型以支撑已验证编译后端的精化定理",
+      "洞悉大模型编程趋势下编译器架构与自动化形式化验证的结合路径"
+    ],
+    "hn_score": 568,
+    "hn_comments": 356,
+    "hn_url": "https://news.ycombinator.com/item?id=50953345",
+    "project_url": "https://github.com/anthropics/rattle",
+    "github_repo": "anthropics/rattle",
+    "github_stars": 8848
+  },
+  {
+    "item_id": "50956530",
+    "hn_id": 50956530,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-19",
+    "slug": "2026-12-19-hn-50956530-107-9-tok-s-on-one-rtx-3090-with-mistral-5-nano",
+    "permalink": "/projects/2026-12-19-hn-50956530-107-9-tok-s-on-one-rtx-3090-with-mistral-5-nano/",
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "title_cn": "chonk.cpp：消费级单卡 3090 运行 95B MoE 模型的极致性能榨取",
+    "one_liner": "利用 CUDA 热点专家缓存与异步 PCIe 预取，在 24GB 消费级显卡上将 95B MoE 推理推至 107.9 tok/s",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "kernel-infra",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "C++",
+      "CUDA",
+      "Python",
+      "llama.cpp"
+    ],
+    "tags": [
+      "CUDA",
+      "llama.cpp",
+      "MoE",
+      "Memory Offloading",
+      "Inference Optimization",
+      "C++"
+    ],
+    "remix_ideas": [
+      "**极简核心复刻：构建简易 MoE 内存-显存异步换页原型**。剥离庞大的 llama.cpp 依赖，用纯 C++/CUDA 和 PyTorch C++ 扩展实现一个微型的 MoE 门控层模拟器。在 2-4 小时内，通过双缓冲 CUDA Stream 与异步 cudaMemcpyAsync，验证当路由命中非显存常驻专家时，利用异步流水线掩盖 PCIe 传输时延的完整技术路径。",
+      "**前沿跨界进阶：融合 Agent 多步推演的投机式专家预载**。结合本地 LLM Agent 场景，利用推演步骤的时序关联性，设计一个基于上下文意图的 **投机专家预取器（Predictive MoE Prefetcher）**，在当前 Token 生成的同时，提前预判下一轮工具调用所需的 MoE 专家权重并从 Host RAM 搬运至 VRAM，降低高并发代理工作流的冷启动延迟。",
+      "**真实场景延伸：长上下文代码库检索与本地代码大模型低成本部署**。将 chonk.cpp 的高速 Prefill 特性（1600+ tok/s）应用在 IDE 本地插件或本地代码问答场景中，直接挂载 95B 级别的混合长文本代码库，在单机 64GB 内存 + 单卡 3090 上搭建零数据外泄的高智商自托管编程助理。"
+    ],
+    "learning_outcomes": [
+      "理解 MoE 混合专家模型在受限显存（如 24GB）下的系统级显存-内存 Offloading 核心挑战",
+      "掌握利用 CUDA 异步传输（Async Prefetch）与双缓冲掩盖 PCIe 带宽瓶颈的底层调度技术",
+      "深入掌握 llama.cpp 源码打补丁与自编译流程，理解 GGUF 混合量化结构（如 MXFP4）",
+      "掌握 MTP（Multi-Token Prediction）多 Token 预测与投机采样回滚（Rollback）对推理解码性能的提升机制"
+    ],
+    "hn_score": 197,
+    "hn_comments": 71,
+    "hn_url": "https://news.ycombinator.com/item?id=50956530",
+    "project_url": "https://github.com/V3sr/chonk.cpp",
+    "github_repo": "V3sr/chonk.cpp",
+    "github_stars": 83
+  },
+  {
+    "item_id": "50954980",
+    "hn_id": 50954980,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-19",
+    "slug": "2026-12-19-hn-50954980-swarmholler-search-anna-s-archive-and-other-book",
+    "permalink": "/projects/2026-12-19-hn-50954980-swarmholler-search-anna-s-archive-and-other-book/",
+    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "title_cn": "Swarmholler: 离线书籍与学术论文全文检索引擎",
+    "one_liner": "利用 SQLite FTS5 与 BitTorrent 精准切片实现的完全离线学术书籍索引与按需拉取系统",
+    "category": "数据与仿真",
+    "collection": "创意可视化与仿真",
+    "archetype": "mcp-tool",
+    "cool_factor": 4,
+    "reproducibility": 4,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "4-6 小时",
+    "tech_stack": [
+      "Python",
+      "SQLite",
+      "BitTorrent"
+    ],
+    "tags": [
+      "Python",
+      "SQLite",
+      "DuckDB",
+      "BitTorrent",
+      "Information Retrieval",
+      "Open Access"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：使用 Python 与 SQLite FTS5，导入古腾堡计划或开放数据集的百万级图书元数据，构建一个 3 小时内可交互跑通的本地命令行快速检索器与 DOI 论文自动解析下载器。",
+      "前沿跨界进阶：将 SQLite 索引扩展为 MCP（Model Context Protocol）服务，结合本地小语言模型（Ollama/Llama.cpp），让本地学术 Agent 能全自动检索离线论文目录、校验下载文献并进行多模态 PDF 总结分析。",
+      "真实场景延伸：面向高校科研团队或离线野外作业团队，构建边缘端文献镜像基站，配合局域网 P2P 共享缓存机制，在彻底断网环境下提供秒级文献检索与论文内网分发。"
+    ],
+    "learning_outcomes": [
+      "掌握使用 DuckDB 快速读取与清洗千万级 Parquet 数据集的工作流",
+      "掌握 SQLite FTS5 全文倒排索引的设计、压缩优化与毫秒级搜索技巧",
+      "深入理解 BitTorrent 元数据解析、文件按需定向下载切片与数据完整性哈希校验原理"
+    ],
+    "hn_score": 197,
+    "hn_comments": 13,
+    "hn_url": "https://news.ycombinator.com/item?id=50954980",
+    "project_url": "https://github.com/emberian/swarmholler",
+    "github_repo": "emberian/swarmholler",
+    "github_stars": 130
+  },
+  {
+    "item_id": "gh:Tulirous/ARC-AGI-3D",
+    "sources": [
+      "HF Papers"
+    ],
+    "region": "global",
+    "date": "2026-12-19",
+    "slug": "2026-12-19-gh-tulirous-arc-agi-3d",
+    "permalink": "/projects/2026-12-19-gh-tulirous-arc-agi-3d/",
+    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments (Tulirous/ARC-AGI-3D)",
+    "title_cn": "ARC-AGI-3D：基于3D物理仿真的抽象目标任务执行基准",
+    "one_liner": "将ARC抽象推理带入具身三维世界，测试多模态Agent从模糊指令到物理交互的执行力",
+    "category": "数据与仿真",
+    "collection": "创意可视化与仿真",
+    "archetype": "3d-creative",
+    "cool_factor": 5,
+    "reproducibility": 3,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "Physics Engine",
+      "3D Simulation"
+    ],
+    "tags": [
+      "Embodied AI",
+      "3D Simulation",
+      "ARC-AGI",
+      "Robotics",
+      "Multimodal Agent",
+      "Physics Engine"
+    ],
+    "remix_ideas": [
+      "【极简核心复刻】抽离项目中的 High-Level 评估闭环，基于 PyBullet 或 Mujoco 搭建单个简易房间（如收拾桌面），实现一个接受抽象指令（如'归置桌面'）的双视角视觉-动作交互微型测试沙盒，2-4小时跑通一个VLM Agent完成规划打分。",
+      "【前沿跨界进阶】结合 MCP（Model Context Protocol）协议与本地 VLM 推理，将环境相机画面、空间坐标与末端位姿工具化暴露为标准工具集，测试搭载空间记忆与思维链（CoT）的 Agent 在面对冷链样本打包等长程任务时的自适应推理表现。",
+      "【真实场景延伸】将抽象任务分解范式应用于真实服务型机器人或移动操作臂（Mobile Manipulator）的实体验证工作流，作为机械臂在进入不确定动态室内环境前的安全推演仿真平台与指令鲁棒性测试平台。"
+    ],
+    "learning_outcomes": [
+      "掌握具身智能基准的构建方法及双视角空间观察与离散交互的设计理念",
+      "理解抽象指令与分步详细指令在多模态 Agent 推理与规划中的性能落差机理",
+      "学会评估物理仿真环境中长程规划、视觉主动探索与应急处理机制的闭环表现"
+    ],
+    "hn_score": 69,
+    "hn_comments": 1,
+    "hn_url": null,
+    "project_url": "https://github.com/Tulirous/ARC-AGI-3D",
+    "github_repo": "Tulirous/ARC-AGI-3D",
+    "github_stars": 2
+  },
+  {
+    "item_id": "50936869",
+    "hn_id": 50936869,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-19",
+    "slug": "2026-12-19-hn-50936869-we-built-an-ml-engineer-agent-that-topped-openai",
+    "permalink": "/projects/2026-12-19-hn-50936869-we-built-an-ml-engineer-agent-that-topped-openai/",
+    "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+    "title_cn": "Impulse AI：登顶 OpenAI MLE-bench 的自主机器学习工程师 Agent",
+    "one_liner": "接管全生命周期的数据清洗、多模型选型训练与自动化部署的顶级 AI 机器学习工程师 Agent",
+    "category": "AI与Agent",
+    "collection": "前沿 Agent 范式",
+    "archetype": "ai-science",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "Machine Learning",
+      "AI Agents"
+    ],
+    "tags": [
+      "AI Agents",
+      "Machine Learning",
+      "MLE-bench",
+      "AutoML",
+      "MCP",
+      "Python"
+    ],
+    "remix_ideas": [
+      "【极简核心复刻】构建一个 2-4 小时极简 Kaggle 参赛 Agent：使用 Python 编写自动化 Pipeline，内置缺失值检测、防数据泄露的 K-Fold 切分策略，并驱动轻量级梯度提升树自动完成特征选择与推理提交，跑通 MLE-bench Lite 的单个题目。",
+      "【前沿跨界进阶】基于 MCP 协议打造多模态 ML 智能体：将特征工程与模型评估暴露为标准 MCP Tools，让本地多模态大模型（如 Ollama + Qwen-VL）通过工具调用全自动探索卫星图像分割或时序预测任务，并利用本地推理生成评估报告。",
+      "【真实场景延伸】工业级仿真替代模型（Surrogate Model）自动化系统：针对 CFD 流体动力学或机械应力仿真等耗时场景，将历史仿真数据输入 Agent，自动生成高精度轻量化代理回归模型并部署为低延迟 API，将天级仿真压缩至秒级迭代。"
+    ],
+    "learning_outcomes": [
+      "掌握 OpenAI MLE-bench 基准评测框架的运作机理与自动化评分逻辑",
+      "理解机器学习工程 Agent 在防范数据泄露、构造稳健交叉验证集上的设计准则",
+      "学会通过 MCP 协议暴露 ML 模型训练与评估工具，赋予通用 Agent 严谨的算法工程执行力",
+      "掌握端到端自动化模型搜索、选型对比、API 一键部署与数据漂移重训闭环的设计思路"
+    ],
+    "hn_score": 31,
+    "hn_comments": 3,
+    "hn_url": "https://news.ycombinator.com/item?id=50936869",
+    "project_url": "https://www.impulselabs.ai/",
+    "github_repo": "impulse-ai/mlebench-medals",
+    "github_stars": 2
+  },
+  {
     "item_id": "gh:ACE-Music/ACE-Music-V1-Flash",
     "sources": [
       "GitHub"

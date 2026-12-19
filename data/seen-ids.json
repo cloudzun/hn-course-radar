@@ -51,6 +51,11 @@
     "date": "2026-12-18",
     "shortlisted": true
   },
+  "50936869": {
+    "date": "2026-12-19",
+    "shortlisted": true,
+    "url": "https://impulselabs.ai/"
+  },
   "50937027": {
     "date": "2026-12-18",
     "shortlisted": true
@@ -68,6 +73,31 @@
     "date": "2026-12-18",
     "shortlisted": false,
     "url": "https://github.com/FedNazar/KittenRed"
+  },
+  "50948678": {
+    "date": "2026-12-19",
+    "shortlisted": false,
+    "url": "https://fredrin.com/"
+  },
+  "50951802": {
+    "date": "2026-12-19",
+    "shortlisted": false,
+    "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959"
+  },
+  "50953345": {
+    "date": "2026-12-19",
+    "shortlisted": true,
+    "url": "https://github.com/anthropics/rattle"
+  },
+  "50954980": {
+    "date": "2026-12-19",
+    "shortlisted": true,
+    "url": "https://github.com/emberian/swarmholler"
+  },
+  "50956530": {
+    "date": "2026-12-19",
+    "shortlisted": true,
+    "url": "https://github.com/V3sr/chonk.cpp"
   },
   "gh:walidboulanouar/freefall": {
     "date": "2026-12-18",
@@ -333,5 +363,83 @@
   "url:https://github.com/facebookresearch/DeFormer": {
     "date": "2026-12-18",
     "shortlisted": true
+  },
+  "url:https://github.com/anthropics/rattle": {
+    "date": "2026-12-19",
+    "shortlisted": true
+  },
+  "gh:nexu-io/opentv": {
+    "date": "2026-12-19",
+    "shortlisted": false,
+    "url": "https://github.com/nexu-io/opentv"
+  },
+  "url:https://github.com/nexu-io/opentv": {
+    "date": "2026-12-19",
+    "shortlisted": false
+  },
+  "gh:lab260ai/AASIST4": {
+    "date": "2026-12-19",
+    "shortlisted": false,
+    "url": "https://github.com/lab260ai/AASIST4"
+  },
+  "url:https://github.com/lab260ai/AASIST4": {
+    "date": "2026-12-19",
+    "shortlisted": false
+  },
+  "url:https://github.com/V3sr/chonk.cpp": {
+    "date": "2026-12-19",
+    "shortlisted": true
+  },
+  "url:https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959": {
+    "date": "2026-12-19",
+    "shortlisted": false
+  },
+  "url:https://github.com/emberian/swarmholler": {
+    "date": "2026-12-19",
+    "shortlisted": true
+  },
+  "url:https://fredrin.com/": {
+    "date": "2026-12-19",
+    "shortlisted": false
+  },
+  "url:https://impulselabs.ai/": {
+    "date": "2026-12-19",
+    "shortlisted": true
+  },
+  "gh:Tulirous/ARC-AGI-3D": {
+    "date": "2026-12-19",
+    "shortlisted": true,
+    "url": "https://github.com/Tulirous/ARC-AGI-3D"
+  },
+  "url:https://github.com/Tulirous/ARC-AGI-3D": {
+    "date": "2026-12-19",
+    "shortlisted": true
+  },
+  "gh:Visionary-Laboratory/SceneCompiler": {
+    "date": "2026-12-19",
+    "shortlisted": false,
+    "url": "https://github.com/Visionary-Laboratory/SceneCompiler"
+  },
+  "url:https://github.com/Visionary-Laboratory/SceneCompiler": {
+    "date": "2026-12-19",
+    "shortlisted": false
+  },
+  "gh:IsraelBenDavid/StereoGraft": {
+    "date": "2026-12-19",
+    "shortlisted": false,
+    "url": "https://github.com/IsraelBenDavid/StereoGraft"
+  },
+  "url:https://github.com/IsraelBenDavid/StereoGraft": {
+    "date": "2026-12-19",
+    "shortlisted": false
+  },
+  "gh:Lydia-yang/ActAlign": {
+    "date": "2026-12-19",
+    "shortlisted": false,
+    "url": "https://github.com/Lydia-yang/ActAlign"
+  },
+  "url:https://github.com/Lydia-yang/ActAlign": {
+    "date": "2026-12-19",
+    "shortlisted": false
   }
 }
