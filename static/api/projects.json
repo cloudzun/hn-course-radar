@@ -1,5 +1,156 @@
 [
   {
+    "item_id": "gh:Rover1218/PixelPerch",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-20",
+    "slug": "2026-12-20-gh-rover1218-pixelperch",
+    "permalink": "/projects/2026-12-20-gh-rover1218-pixelperch/",
+    "title": "Rover1218/PixelPerch — A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, f",
+    "title_cn": "PixelPerch：基于 Rust 与 Direct2D 的 Windows 11 灵动岛与玻璃 Dock 栏",
+    "one_liner": "使用 Rust 和 Direct2D 构建的超轻量 Windows 11 灵动岛与亚克力 Dock 栏组件",
+    "category": "Web交互应用",
+    "collection": "Vibe Coding 实战案例",
+    "archetype": "computer-use",
+    "cool_factor": 4,
+    "reproducibility": 5,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust",
+      "Direct2D"
+    ],
+    "tags": [
+      "Rust",
+      "Direct2D",
+      "Win32",
+      "DynamicIsland",
+      "DesktopApp",
+      "Windows11"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：剥离复杂业务，仅使用 Rust 的 winapi/windows 库结合 Direct2D，在 2-4 小时内构建一个常驻屏幕顶部的无边框透明半胶囊悬浮窗，实现鼠标 Hover 弹性展开显示当前系统时间与 CPU 占用率的最小原型；",
+      "前沿跨界进阶：将灵动岛与本地小型语言模型推理（如 llama.cpp）或 MCP 服务打通，将剪贴板历史与文件暂存架升级为桌面上下文感知 Agent，拖拽任意文件或文本至药丸即可一键触发本地总结、代码审查或即时翻译；",
+      "真实场景延伸：改造为软硬件研发与系统压测专用的轻量状态 HUD，常驻显示多核温度、GPU 功耗、网络波动与编译任务进度条，在保持免打扰与极低开销的同时，替代厚重的第三方系统监控软件。"
+    ],
+    "learning_outcomes": [
+      "掌握使用 Rust 直接调用 Win32 API 与 Windows 窗口透明/分层窗口机制",
+      "理解 Direct2D 硬件加速渲染在桌面级轻量 GUI 动效中的管线搭建",
+      "掌握桌面悬浮组件与全屏焦点应用避让、多屏幕适配及低内存占用优化方案"
+    ],
+    "hn_score": 1662,
+    "hn_comments": 15,
+    "hn_url": null,
+    "project_url": "https://github.com/Rover1218/PixelPerch",
+    "github_repo": "Rover1218/PixelPerch",
+    "github_stars": 1662
+  },
+  {
+    "item_id": "gh:Bndrwe/bob",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-20",
+    "slug": "2026-12-20-gh-bndrwe-bob",
+    "permalink": "/projects/2026-12-20-gh-bndrwe-bob/",
+    "title": "Bndrwe/bob — 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+    "title_cn": "Bob：专为 AI Agent 设计的超轻量 3D 建模与光线追踪引擎",
+    "one_liner": "单文件无依赖、仅 1MB 大小的 Agent 原生 3D 建模、光线追踪与物理校验引擎",
+    "category": "创意可视化",
+    "collection": "创意可视化与仿真",
+    "archetype": "3d-creative",
+    "cool_factor": 5,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "Path Tracing",
+      "MCP"
+    ],
+    "tags": [
+      "3D Modeling",
+      "Path Tracing",
+      "MCP",
+      "AI Agent",
+      "CAD",
+      "Computer Graphics"
+    ],
+    "remix_ideas": [
+      "抽取 Bob 的 DSL 规范与几何拓扑反馈机制，结合 Python 简易 CSG 库，在 2-4 小时内搭建一个基于 MCP 的极简终端 CAD Agent，验证 LLM 自纠错生成 3D 打印 STL 文件的闭环流程。",
+      "将 Bob 的 MCP 服务接入支持 Vision 的多模态 Agent（如 Claude 3.5 Sonnet），在每轮快速 CPU 渲染后，通过视觉模型与几何拓扑结构检查双重驱动，实现真实感静物场景的端到端迭代雕琢。",
+      "将 Bob 集成进本地离线开发环境或持续集成 CI 流水线中，作为自动化管线中的轻量级 3D 资产生成器与预览验证节点，用于自动化硬件结构原型生成或游戏道具批量创建。"
+    ],
+    "learning_outcomes": [
+      "掌握专为 LLM 上下文设计的领域特定语言（DSL）与错误回传机制设计哲学",
+      "理解 CPU 路径追踪（Path Tracing）基本原理及其在极小静态体积下的工程实现精髓",
+      "学会配置与利用 Model Context Protocol (MCP) 将本地高性能工具无缝赋能给 AI Agent",
+      "掌握 3D 几何体的拓扑有效性自检方法（闭合流形、体积计算、碰撞与容差分析）"
+    ],
+    "hn_score": 1233,
+    "hn_comments": 5,
+    "hn_url": null,
+    "project_url": "https://github.com/Bndrwe/bob",
+    "github_repo": "Bndrwe/bob",
+    "github_stars": 1233
+  },
+  {
+    "item_id": "50945868",
+    "hn_id": 50945868,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-20",
+    "slug": "2026-12-20-hn-50945868-flame-modified-lame-mp3-encoder",
+    "permalink": "/projects/2026-12-20-hn-50945868-flame-modified-lame-mp3-encoder/",
+    "title": "FLAME: Modified LAME MP3 encoder",
+    "title_cn": "FLAME: 面向播客优化的高效 LAME MP3 编码器",
+    "one_liner": "利用 AI 重构经典 C 库底层量化逻辑，在保持通用 MP3 兼容性的同时大幅提升中低码率音质",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "kernel-infra",
+    "cool_factor": 4,
+    "reproducibility": 4,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "C",
+      "Audio Codec"
+    ],
+    "tags": [
+      "C",
+      "Audio Codec",
+      "MP3",
+      "Podcast",
+      "LAME",
+      "Systems"
+    ],
+    "remix_ideas": [
+      "**极简核心复刻（音频编码盲测沙盒）**：提取 FLAME CLI 与原版 LAME 核心逻辑，编写自动化测试脚本在 64k/80k/96k/128k 对测试音频进行转码，并在本地构建一个基于 Web Audio API 的 A/B/X 双盲听感对比网页，2-4 小时即可直观评估量化改良带来的频响与瑕疵变化。",
+      "**前沿跨界进阶（WebAssembly 边缘实时转码与分析）**：将 FLAME 源码通过 Emscripten 编译为 WebAssembly，结合 WebGPU 或浏览器端本地小型语音检测模型（如 Silero-VAD），实现浏览器内无服务端参与的播客音频动态分段、低码率压制与音质频谱可视化。",
+      "**真实场景延伸（大模型长音频内容分发分发网关）**：在播客托管或 AI 生成语音（TTS）分发链路中部署集成 FLAME 的转码中间件，将生成式音频在保障极高兼容性的前提下压缩至 80k CBR，为平台节省至少 25%-35% 的带宽存储成本，同时确保车载系统与老旧播放器完美播放。"
+    ],
+    "learning_outcomes": [
+      "理解 MP3 编码核心流水线（心理声学模型、量化参数、位元分配）的基本原理",
+      "掌握如何针对特定场景需求（如播客人声）定向调优通用音视频编解码器参数",
+      "掌握基于 C 语言维护和扩展历史经典动态链接库的工程技巧",
+      "学习如何构建科学的音频主观/客观质量评测（如 A/B/X 盲测）基准验证体系"
+    ],
+    "hn_score": 103,
+    "hn_comments": 36,
+    "hn_url": "https://news.ycombinator.com/item?id=50945868",
+    "project_url": "https://github.com/marcoarment/flame",
+    "github_repo": "marcoarment/flame",
+    "github_stars": 651
+  },
+  {
     "item_id": "50953345",
     "hn_id": 50953345,
     "sources": [

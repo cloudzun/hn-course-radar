@@ -23,6 +23,11 @@
     "date": "2026-12-17",
     "shortlisted": true
   },
+  "50918178": {
+    "date": "2026-12-20",
+    "shortlisted": false,
+    "url": "https://straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html"
+  },
   "50919111": {
     "date": "2026-12-17",
     "shortlisted": true
@@ -74,6 +79,11 @@
     "shortlisted": false,
     "url": "https://github.com/FedNazar/KittenRed"
   },
+  "50945868": {
+    "date": "2026-12-20",
+    "shortlisted": true,
+    "url": "https://github.com/marcoarment/flame"
+  },
   "50948678": {
     "date": "2026-12-19",
     "shortlisted": false,
@@ -83,6 +93,11 @@
     "date": "2026-12-19",
     "shortlisted": false,
     "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959"
+  },
+  "50952429": {
+    "date": "2026-12-20",
+    "shortlisted": false,
+    "url": "https://github.com/drcode/lisperati-1000-diy"
   },
   "50953345": {
     "date": "2026-12-19",
@@ -98,6 +113,21 @@
     "date": "2026-12-19",
     "shortlisted": true,
     "url": "https://github.com/V3sr/chonk.cpp"
+  },
+  "50957838": {
+    "date": "2026-12-20",
+    "shortlisted": false,
+    "url": "https://news.ycombinator.com/item?id=50957838"
+  },
+  "50962553": {
+    "date": "2026-12-20",
+    "shortlisted": false,
+    "url": "https://mlnews.fyi/"
+  },
+  "50966598": {
+    "date": "2026-12-20",
+    "shortlisted": false,
+    "url": "https://github.com/the-shop/mitnc"
   },
   "gh:walidboulanouar/freefall": {
     "date": "2026-12-18",
@@ -441,5 +471,65 @@
   "url:https://github.com/Lydia-yang/ActAlign": {
     "date": "2026-12-19",
     "shortlisted": false
+  },
+  "url:https://github.com/the-shop/mitnc": {
+    "date": "2026-12-20",
+    "shortlisted": false
+  },
+  "gh:Bndrwe/bob": {
+    "date": "2026-12-20",
+    "shortlisted": true,
+    "url": "https://github.com/Bndrwe/bob"
+  },
+  "url:https://github.com/Bndrwe/bob": {
+    "date": "2026-12-20",
+    "shortlisted": true
+  },
+  "gh:anomalyco/baku": {
+    "date": "2026-12-20",
+    "shortlisted": false,
+    "url": "https://github.com/anomalyco/baku"
+  },
+  "url:https://github.com/anomalyco/baku": {
+    "date": "2026-12-20",
+    "shortlisted": false
+  },
+  "gh:Rover1218/PixelPerch": {
+    "date": "2026-12-20",
+    "shortlisted": true,
+    "url": "https://github.com/Rover1218/PixelPerch"
+  },
+  "url:https://github.com/Rover1218/PixelPerch": {
+    "date": "2026-12-20",
+    "shortlisted": true
+  },
+  "gh:O2eg/prompt-and-agent-engineering": {
+    "date": "2026-12-20",
+    "shortlisted": false,
+    "url": "https://github.com/O2eg/prompt-and-agent-engineering"
+  },
+  "url:https://github.com/O2eg/prompt-and-agent-engineering": {
+    "date": "2026-12-20",
+    "shortlisted": false
+  },
+  "url:https://mlnews.fyi/": {
+    "date": "2026-12-20",
+    "shortlisted": false
+  },
+  "url:https://news.ycombinator.com/item?id=50957838": {
+    "date": "2026-12-20",
+    "shortlisted": false
+  },
+  "url:https://straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html": {
+    "date": "2026-12-20",
+    "shortlisted": false
+  },
+  "url:https://github.com/drcode/lisperati-1000-diy": {
+    "date": "2026-12-20",
+    "shortlisted": false
+  },
+  "url:https://github.com/marcoarment/flame": {
+    "date": "2026-12-20",
+    "shortlisted": true
   }
 }
