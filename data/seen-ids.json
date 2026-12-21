@@ -65,6 +65,11 @@
     "date": "2026-12-18",
     "shortlisted": true
   },
+  "50939404": {
+    "date": "2026-12-21",
+    "shortlisted": false,
+    "url": "https://mightycamera.com/pro"
+  },
   "50941287": {
     "date": "2026-12-18",
     "shortlisted": false
@@ -89,10 +94,20 @@
     "shortlisted": false,
     "url": "https://fredrin.com/"
   },
+  "50950997": {
+    "date": "2026-12-21",
+    "shortlisted": true,
+    "url": "https://github.com/jordanful/supergif"
+  },
   "50951802": {
     "date": "2026-12-19",
     "shortlisted": false,
     "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959"
+  },
+  "50952125": {
+    "date": "2026-12-21",
+    "shortlisted": false,
+    "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html"
   },
   "50952429": {
     "date": "2026-12-20",
@@ -124,10 +139,45 @@
     "shortlisted": false,
     "url": "https://mlnews.fyi/"
   },
+  "50964416": {
+    "date": "2026-12-21",
+    "shortlisted": false,
+    "url": "https://github.com/ktataa/patchbay"
+  },
   "50966598": {
     "date": "2026-12-20",
     "shortlisted": false,
     "url": "https://github.com/the-shop/mitnc"
+  },
+  "50972864": {
+    "date": "2026-12-21",
+    "shortlisted": false,
+    "url": "https://github.com/gianklug/esp-dect"
+  },
+  "50975131": {
+    "date": "2026-12-21",
+    "shortlisted": true,
+    "url": "https://news.ycombinator.com/item?id=50975131"
+  },
+  "50976255": {
+    "date": "2026-12-21",
+    "shortlisted": false,
+    "url": "https://github.com/LEXUGE/robotic"
+  },
+  "50977377": {
+    "date": "2026-12-21",
+    "shortlisted": false,
+    "url": "https://github.com/hitxueliang/cancel-without-pain"
+  },
+  "50979538": {
+    "date": "2026-12-21",
+    "shortlisted": true,
+    "url": "https://luxir.org/"
+  },
+  "50979897": {
+    "date": "2026-12-21",
+    "shortlisted": true,
+    "url": "https://github.com/deepseek-ai/3fs"
   },
   "gh:walidboulanouar/freefall": {
     "date": "2026-12-18",
@@ -530,6 +580,73 @@
   },
   "url:https://github.com/marcoarment/flame": {
     "date": "2026-12-20",
+    "shortlisted": true
+  },
+  "url:https://news.ycombinator.com/item?id=50975131": {
+    "date": "2026-12-21",
+    "shortlisted": true
+  },
+  "url:https://github.com/LEXUGE/robotic": {
+    "date": "2026-12-21",
+    "shortlisted": false
+  },
+  "gh:stencil-hq/tern": {
+    "date": "2026-12-21",
+    "shortlisted": true,
+    "url": "https://github.com/stencil-hq/tern"
+  },
+  "url:https://github.com/stencil-hq/tern": {
+    "date": "2026-12-21",
+    "shortlisted": true
+  },
+  "gh:rustyardorg/rustyard": {
+    "date": "2026-12-21",
+    "shortlisted": false,
+    "url": "https://github.com/rustyardorg/rustyard"
+  },
+  "url:https://github.com/rustyardorg/rustyard": {
+    "date": "2026-12-21",
+    "shortlisted": false
+  },
+  "url:https://mightycamera.com/pro": {
+    "date": "2026-12-21",
+    "shortlisted": false
+  },
+  "url:https://github.com/jordanful/supergif": {
+    "date": "2026-12-21",
+    "shortlisted": true
+  },
+  "url:https://github.com/gianklug/esp-dect": {
+    "date": "2026-12-21",
+    "shortlisted": false
+  },
+  "url:https://github.com/hitxueliang/cancel-without-pain": {
+    "date": "2026-12-21",
+    "shortlisted": false
+  },
+  "url:https://github.com/deepseek-ai/3fs": {
+    "date": "2026-12-21",
+    "shortlisted": true
+  },
+  "url:https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html": {
+    "date": "2026-12-21",
+    "shortlisted": false
+  },
+  "url:https://github.com/ktataa/patchbay": {
+    "date": "2026-12-21",
+    "shortlisted": false
+  },
+  "hf:Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora": {
+    "date": "2026-12-21",
+    "shortlisted": false,
+    "url": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora"
+  },
+  "url:https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora": {
+    "date": "2026-12-21",
+    "shortlisted": false
+  },
+  "url:https://luxir.org/": {
+    "date": "2026-12-21",
     "shortlisted": true
   }
 }

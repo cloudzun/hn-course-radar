@@ -1,5 +1,262 @@
 [
   {
+    "item_id": "gh:stencil-hq/tern",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-21",
+    "slug": "2026-12-21-gh-stencil-hq-tern",
+    "permalink": "/projects/2026-12-21-gh-stencil-hq-tern/",
+    "title": "stencil-hq/tern — ⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+    "title_cn": "Tern: Rust 原生纯 GPU 渲染的下一代多路复用工作区终端",
+    "one_liner": "告别臃肿的 Electron，基于纯 Rust 原生 UI 引擎与 GPU 渲染打造的高性能多路复用终端工作区。",
+    "category": "开发工具与CLI",
+    "collection": "硬核系统与编译器",
+    "archetype": "mcp-tool",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust",
+      "GPU Rendering",
+      "Terminal"
+    ],
+    "tags": [
+      "Rust",
+      "Terminal",
+      "GPU Rendering",
+      "Developer Tools",
+      "Systems Programming"
+    ],
+    "remix_ideas": [
+      "【极简核心复刻】基于 Rust + WGPU + Cosmic-Text 搭建一个 2-4 小时的最小 GPU 终端模拟器，掌握基础的 PTY 数据流监听、文本网格排版以及 GPU 纹理字形渲染闭环。",
+      "【前沿跨界进阶】结合 MCP (Model Context Protocol) 与本地 AI Agent，为终端构建智能 Command Lens 插件，当终端捕获错误调用栈时自动拉起 GPU 原生内联 Diff 修复建议与交互式补丁确认块。",
+      "【真实场景延伸】将其会话持久化解耦为分布式远程开发套件，配合 WebAssembly 与 WebGPU 桥接层，打造支持手机、平板与桌面无缝漫游接管的高性能云原生运维工作区。"
+    ],
+    "learning_outcomes": [
+      "深入理解现代终端模拟器（Terminal Emulator）的 PTY 通信与会话复用原理",
+      "掌握使用 Rust 自研轻量级 Retained DOM 与 CSS 样式计算引擎的核心设计",
+      "掌握 GPU 文本排版（Text Shaping）与高性能字符渲染管线的搭建技巧",
+      "理解如何将富文本组件（Markdown/Mermaid/Diff）与传统 CLI 流数据进行解耦与可视化渲染"
+    ],
+    "hn_score": 1653,
+    "hn_comments": 71,
+    "hn_url": null,
+    "project_url": "https://github.com/stencil-hq/tern",
+    "github_repo": "stencil-hq/tern",
+    "github_stars": 1653
+  },
+  {
+    "item_id": "50975131",
+    "hn_id": 50975131,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-21",
+    "slug": "2026-12-21-hn-50975131-a-web-browser-for-going-down-rabbit-holes",
+    "permalink": "/projects/2026-12-21-hn-50975131-a-web-browser-for-going-down-rabbit-holes/",
+    "title": "Show HN: A web browser for going down rabbit holes",
+    "title_cn": "Forkable Chats：基于无限画布的树状分支本地优先 LLM 交互系统",
+    "one_liner": "打破传统线性对话流，在无限画布上像探寻兔子洞一样自由分叉、对比与回溯大模型思维链。",
+    "category": "Web交互应用",
+    "collection": "Vibe Coding 实战案例",
+    "archetype": "3d-creative",
+    "cool_factor": 4,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "JavaScript",
+      "Canvas",
+      "LLM"
+    ],
+    "tags": [
+      "LLM",
+      "Canvas",
+      "Local-First",
+      "MCP",
+      "JavaScript",
+      "Data-Visualization"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：剥离复杂工具层，使用纯 HTML5 Canvas 或 SVG 实现一个 300 行以内的微型画布，实现点击卡片创建分叉子节点并流式请求兼容 OpenAI 的 Chat Completion 接口，3 小时内跑通一棵可缩放交互的最小对话树。",
+      "前沿跨界进阶：将画布卡片对接 WebLLM 或本地 WebGPU 推理管线，结合 MCP 协议连接本地文件系统与终端工具，在完全断网环境下构建一个可在多分支并行自反思、多步验证代码生成的 Agentic 可视化沙盒。",
+      "真实场景延伸：落地为专供算法工程师和 Prompt 架构师使用的评测工具，在同一 Prompt 节点下横向派生多个不同开源模型（如 DeepSeek-R1、Llama-3、Qwen）的输出，在无限画布上进行细粒度的人类反馈对齐（RLHF）对比标注并一键导出为树状评测报告。"
+    ],
+    "learning_outcomes": [
+      "掌握在前端实现平移缩放（Pan/Zoom）无限画布与树状分支拓扑布局的核心交互技术",
+      "深入理解 Local-first 架构理念，学习如何利用本地 SQLite 优雅存储树状非线性会话状态与增量数据",
+      "掌握接入 MCP（Model Context Protocol）标准协议的完整工程实践，包括 stdio 进程管理与多轮 Agent Tool Loop 调度",
+      "学会处理大模型流式响应（SSE）、网络错误自动重试机制以及前端数学公式/代码块的高性能即时渲染"
+    ],
+    "hn_score": 410,
+    "hn_comments": 188,
+    "hn_url": "https://news.ycombinator.com/item?id=50975131",
+    "project_url": "https://news.ycombinator.com/item?id=50975131",
+    "github_repo": "freakynit/forkable-llm-chats",
+    "github_stars": 13
+  },
+  {
+    "item_id": "50979897",
+    "hn_id": 50979897,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-21",
+    "slug": "2026-12-21-hn-50979897-3fs-high-performance-distributed-filesystem",
+    "permalink": "/projects/2026-12-21-hn-50979897-3fs-high-performance-distributed-filesystem/",
+    "title": "3FS: High Performance Distributed Filesystem",
+    "title_cn": "3FS: 面向大模型训练与推理的高性能分布式文件系统",
+    "one_liner": "深度求索开源的 AI 原生分布式存储底座，基于 RDMA 与现代 SSD 突破千亿级 KVCache 与大规模 Checkpoint 瓶颈",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "kernel-infra",
+    "cool_factor": 5,
+    "reproducibility": 3,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "3-5 天",
+    "tech_stack": [
+      "C++",
+      "RDMA",
+      "Distributed Systems",
+      "Erasure Coding"
+    ],
+    "tags": [
+      "C++",
+      "Distributed Systems",
+      "RDMA",
+      "KVCache",
+      "Erasure Coding",
+      "AI Infra"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：使用 Go 或 Rust + SQLite/etcd 构建一个微型 CRAQ 强一致性对象切片服务原型，模拟客户端通过环形缓冲区并发读写分布式 Chunk，验证链式复制在节点扩容与故障注入下的读写一致性机制。",
+      "前沿跨界进阶：将 3FS 的 Chunk KVCache 抽象与 vLLM 或 SGLang 等开源推理框架的 PagedAttention 机制对接，构建一套自动多级 Cache 驱逐策略，让本地 GPU 显存、主机内存与 3FS 分布式 NVMe 池形成三级连续 KVCache 分层架构。",
+      "真实场景延伸：改造团队自研分布式训练平台的 Checkpoint 引擎，基于 3FS 的 USRBIO 用户态直写接口编写并行权重持久化工具，消除传统 NFS/POSIX 接口的文件系统锁争用，实现多机多卡训练秒级状态落盘与断点恢复。"
+    ],
+    "learning_outcomes": [
+      "掌握计算存储分离架构下 AI 原生文件系统的核心设计准则与 I/O 路径优化",
+      "理解 CRAQ（Chain Replication with Apportioned Queries）一致性协议与纠删码在大规模存储中的实现逻辑",
+      "学习如何基于 FoundationDB 等强一致事务 KV 构建无状态分布式元数据服务",
+      "深入大语言模型超大容量 KVCache 离线卸载（Offloading）的存储系统级解决方案与性能调优"
+    ],
+    "hn_score": 249,
+    "hn_comments": 52,
+    "hn_url": "https://news.ycombinator.com/item?id=50979897",
+    "project_url": "https://github.com/deepseek-ai/3fs",
+    "github_repo": "deepseek-ai/3fs",
+    "github_stars": 11177
+  },
+  {
+    "item_id": "50950997",
+    "hn_id": 50950997,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-21",
+    "slug": "2026-12-21-hn-50950997-supergif-rethinking-gif-compression-38-years-lat",
+    "permalink": "/projects/2026-12-21-hn-50950997-supergif-rethinking-gif-compression-38-years-lat/",
+    "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+    "title_cn": "Supergif：用 Rust 重构 38 年历史的 GIF 压缩算法",
+    "one_liner": "严格遵循 GIF89a 规范，通过 LZW 压缩感知选色实现 26%–32% 体积缩减的 Rust 现代编码器",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "systems-lang",
+    "cool_factor": 5,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust",
+      "Compression",
+      "GIF"
+    ],
+    "tags": [
+      "Rust",
+      "GIF",
+      "Compression",
+      "LZW",
+      "Video Encoding"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：剥离视频与多帧逻辑，使用 Rust 编写单帧图像的 LZW-aware 调色板匹配器，以 2-4 小时实现从'RGB 像素数组'到'高压缩比 GIF89a 单帧'的极简编码实验。",
+      "前沿跨界进阶：将 Rust 核心算法编译为 WebAssembly，配合 WebGPU 加速像素差分与颜色聚类计算，构建一个完全在浏览器端运行的高保真动图压缩 MCP 工具或 Agent 多模态资产导出插件。",
+      "真实场景延伸：集成至 CI/CD 流水线或开发者文档部署工作流，自动将自动化端到端测试录屏转为轻量级 GIF，显著降低开源项目文档与演示动图的带宽消耗。"
+    ],
+    "learning_outcomes": [
+      "深入掌握 GIF89a 规范结构、LZW 字典压缩机制及调色板（Palette）限制",
+      "掌握将压缩成本函数（Rate-Distortion Optimization 思维）融入颜色量化算法的工程实现",
+      "学习在 Rust 中进行高性能像素遍历、跨帧差分优化与内存密集型计算实践"
+    ],
+    "hn_score": 166,
+    "hn_comments": 40,
+    "hn_url": "https://news.ycombinator.com/item?id=50950997",
+    "project_url": "https://github.com/jordanful/supergif",
+    "github_repo": "jordanful/supergif",
+    "github_stars": 127
+  },
+  {
+    "item_id": "50979538",
+    "hn_id": 50979538,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-21",
+    "slug": "2026-12-21-hn-50979538-luxir-open-source-full-text-vector-and-faceted-s",
+    "permalink": "/projects/2026-12-21-hn-50979538-luxir-open-source-full-text-vector-and-faceted-s/",
+    "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+    "title_cn": "Luxir：Apache Solr之父打造的高性能原生混合搜索引擎",
+    "one_liner": "由Solr之父Yonik Seeley用原生C++构建的高性能全文、向量与分面一体化搜索引擎",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "search-engine",
+    "cool_factor": 4,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "C++",
+      "Vector Search",
+      "Full-text Search"
+    ],
+    "tags": [
+      "C++",
+      "Hybrid Search",
+      "Vector Search",
+      "SIMD",
+      "Database Engine",
+      "Information Retrieval"
+    ],
+    "remix_ideas": [
+      "【极简核心复刻】构建一个 2-4 小时极简内存级 Hybrid Search 原型：使用现代 C++ 或 Rust 结合 mmap 机制，分别实现一个精简 BM25 倒排索引与单精度向量余弦计算，并使用简单的 RRF（Reciprocal Rank Fusion）算法在单次查询中合并全文与向量得分。",
+      "【前沿跨界进阶】结合 MCP（Model Context Protocol）与本地模型推理：将 Luxir 封装为大语言模型上下文检索的 MCP Server，搭配轻量本地 Embedding 模型（如 BGE-small），利用 Luxir 的动态字段模板实现无缝自动切片、向量嵌入入库与带结构化 Facet 过滤的 Agent 记忆管理系统。",
+      "【真实场景延伸】构建高吞吐私有化技术文档与代码混合检索系统：针对海量代码仓与 Issue 历史，将 AST 结构元数据、代码注释全文与代码语义 Embedding 写入 Luxir，通过其原生多选 Facet 与嵌套聚合能力，实现即时毫秒级代码依赖溯源与语义问答检索平台。"
+    ],
+    "learning_outcomes": [
+      "掌握倒排索引、向量检索与聚合分析原生混合引擎的内核架构设计",
+      "理解内存映射（mmap）、零垃圾回收体系与不可变段（Segment）存储对检索吞吐的极致优化",
+      "学习利用 SIMD 向量化计算与 Block-Max 动态剪枝实现极致低延迟 Top-K 检索的系统思路",
+      "掌握免预定义 Schema 的动态模板映射与组合式查询树（Query Request Tree）的 API 设计模式"
+    ],
+    "hn_score": 107,
+    "hn_comments": 17,
+    "hn_url": "https://news.ycombinator.com/item?id=50979538",
+    "project_url": "https://luxir.org/",
+    "github_repo": "luxir-search/luxir",
+    "github_stars": 295
+  },
+  {
     "item_id": "gh:Rover1218/PixelPerch",
     "sources": [
       "GitHub"
