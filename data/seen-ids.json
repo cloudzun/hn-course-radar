@@ -179,6 +179,31 @@
     "shortlisted": true,
     "url": "https://github.com/deepseek-ai/3fs"
   },
+  "50992330": {
+    "date": "2026-12-22",
+    "shortlisted": false,
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer"
+  },
+  "50996047": {
+    "date": "2026-12-22",
+    "shortlisted": true,
+    "url": "https://commontraces.org/"
+  },
+  "50997088": {
+    "date": "2026-12-22",
+    "shortlisted": false,
+    "url": "https://jonat.li/writing/share-your-traces"
+  },
+  "50999318": {
+    "date": "2026-12-22",
+    "shortlisted": false,
+    "url": "https://github.com/apple/container"
+  },
+  "51000025": {
+    "date": "2026-12-22",
+    "shortlisted": true,
+    "url": "https://mesmer.tools/free-tools/tts-generator"
+  },
   "gh:walidboulanouar/freefall": {
     "date": "2026-12-18",
     "shortlisted": false,
@@ -648,5 +673,151 @@
   "url:https://luxir.org/": {
     "date": "2026-12-21",
     "shortlisted": true
+  },
+  "url:https://jonat.li/writing/share-your-traces": {
+    "date": "2026-12-22",
+    "shortlisted": false
+  },
+  "url:https://commontraces.org/": {
+    "date": "2026-12-22",
+    "shortlisted": true
+  },
+  "gh:Sudhendra/pretrain-index": {
+    "date": "2026-12-22",
+    "shortlisted": false,
+    "url": "https://github.com/Sudhendra/pretrain-index"
+  },
+  "url:https://github.com/Sudhendra/pretrain-index": {
+    "date": "2026-12-22",
+    "shortlisted": false
+  },
+  "gh:aliumutidiz/frame-rust": {
+    "date": "2026-12-22",
+    "shortlisted": false,
+    "url": "https://github.com/aliumutidiz/frame-rust"
+  },
+  "url:https://github.com/aliumutidiz/frame-rust": {
+    "date": "2026-12-22",
+    "shortlisted": false
+  },
+  "gh:daugf2527/maiyulao-cad": {
+    "date": "2026-12-22",
+    "shortlisted": true,
+    "url": "https://github.com/daugf2527/maiyulao-cad"
+  },
+  "url:https://github.com/daugf2527/maiyulao-cad": {
+    "date": "2026-12-22",
+    "shortlisted": true
+  },
+  "hf:HuggingFaceTB/smol-training-playbook": {
+    "date": "2026-12-22",
+    "shortlisted": false,
+    "url": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook"
+  },
+  "url:https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook": {
+    "date": "2026-12-22",
+    "shortlisted": false
+  },
+  "url:https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer": {
+    "date": "2026-12-22",
+    "shortlisted": false
+  },
+  "url:https://mesmer.tools/free-tools/tts-generator": {
+    "date": "2026-12-22",
+    "shortlisted": true
+  },
+  "gh:Irisicy4/DemystifyingTWI": {
+    "date": "2026-12-22",
+    "shortlisted": false,
+    "url": "https://github.com/Irisicy4/DemystifyingTWI"
+  },
+  "url:https://github.com/Irisicy4/DemystifyingTWI": {
+    "date": "2026-12-22",
+    "shortlisted": false
+  },
+  "url:https://github.com/apple/container": {
+    "date": "2026-12-22",
+    "shortlisted": false
+  },
+  "gh:Wang-pengfei/WorldMirror-3": {
+    "date": "2026-12-22",
+    "shortlisted": true,
+    "url": "https://github.com/Wang-pengfei/WorldMirror-3"
+  },
+  "url:https://github.com/Wang-pengfei/WorldMirror-3": {
+    "date": "2026-12-22",
+    "shortlisted": true
+  },
+  "hf:facebook/ActionMeshV2": {
+    "date": "2026-12-22",
+    "shortlisted": false,
+    "url": "https://huggingface.co/spaces/facebook/ActionMeshV2"
+  },
+  "url:https://huggingface.co/spaces/facebook/ActionMeshV2": {
+    "date": "2026-12-22",
+    "shortlisted": false
+  },
+  "gh:VideoGym/VideoGym": {
+    "date": "2026-12-22",
+    "shortlisted": true,
+    "url": "https://github.com/VideoGym/VideoGym"
+  },
+  "url:https://github.com/VideoGym/VideoGym": {
+    "date": "2026-12-22",
+    "shortlisted": true
+  },
+  "gh:WZDTHU/NativeRUA": {
+    "date": "2026-12-22",
+    "shortlisted": false,
+    "url": "https://github.com/WZDTHU/NativeRUA"
+  },
+  "url:https://github.com/WZDTHU/NativeRUA": {
+    "date": "2026-12-22",
+    "shortlisted": false
+  },
+  "gh:yizhangagi/PITA": {
+    "date": "2026-12-22",
+    "shortlisted": false,
+    "url": "https://github.com/yizhangagi/PITA"
+  },
+  "url:https://github.com/yizhangagi/PITA": {
+    "date": "2026-12-22",
+    "shortlisted": false
+  },
+  "lb:eed84d": {
+    "date": "2026-12-22",
+    "shortlisted": false,
+    "url": "https://addons.mozilla.org/en-US/firefox/addon/certchecker"
+  },
+  "url:https://addons.mozilla.org/en-US/firefox/addon/certchecker": {
+    "date": "2026-12-22",
+    "shortlisted": false
+  },
+  "lb:25dapz": {
+    "date": "2026-12-22",
+    "shortlisted": false,
+    "url": "https://var0xyz.github.io/syrinx"
+  },
+  "url:https://var0xyz.github.io/syrinx": {
+    "date": "2026-12-22",
+    "shortlisted": false
+  },
+  "qb:9f992566": {
+    "date": "2026-12-22",
+    "shortlisted": false,
+    "url": "https://qbitai.com/2026/12/518393.html"
+  },
+  "url:https://qbitai.com/2026/12/518393.html": {
+    "date": "2026-12-22",
+    "shortlisted": false
+  },
+  "qb:0312abd8": {
+    "date": "2026-12-22",
+    "shortlisted": false,
+    "url": "https://qbitai.com/2026/12/518311.html"
+  },
+  "url:https://qbitai.com/2026/12/518311.html": {
+    "date": "2026-12-22",
+    "shortlisted": false
   }
 }

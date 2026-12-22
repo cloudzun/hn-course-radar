@@ -1,5 +1,260 @@
 [
   {
+    "item_id": "gh:daugf2527/maiyulao-cad",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-22",
+    "slug": "2026-12-22-gh-daugf2527-maiyulao-cad",
+    "permalink": "/projects/2026-12-22-gh-daugf2527-maiyulao-cad/",
+    "title": "daugf2527/maiyulao-cad — Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI",
+    "title_cn": "Maiyulao CAD（卖鱼佬看图王）：基于 Rust 与 MCP 的开源跨平台 AI 矢量 CAD 引擎",
+    "one_liner": "免装 AutoCAD/天正，让大模型通过 MCP 协议直接读写、解析、测量与绘制真实 DWG/DXF 工业图纸",
+    "category": "AI与Agent",
+    "collection": "前沿 Agent 范式",
+    "archetype": "computer-use",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust",
+      "CAD",
+      "MCP",
+      "AI Agent"
+    ],
+    "tags": [
+      "Rust",
+      "CAD",
+      "MCP",
+      "AIAgent",
+      "DeepSeek",
+      "Engineering"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：抽离 Rust 的 DXF 文本格式解析核心，编写一个极简 CLI 工具，通过标准输入输出暴露为基础 MCP Server，使 LLM 能在 2-4 小时内学会直接读取图元并计算封闭多边形的实际面积与周长。",
+      "前沿跨界进阶：结合 WebGPU 与 WASM，将渲染与 MCP 工具层搬至浏览器前端，构建'对话即建模'的室内装修 Agent，大模型在右侧对话，左侧实时通过 WebGPU 高帧率渲染出根据指令动态增减房间墙体与家具块的矢量施工图。",
+      "真实场景延伸：落地工业管道与钢结构审图系统，利用该架构开发全自动'图纸质量合规检测 Agent'，在 Git 提交流水线中自动比对新旧 DWG 版本的图元差分（Diff）、抓取标注文字与几何长度不一致的'假尺寸'漏洞并生成工程级审计报告。"
+    ],
+    "learning_outcomes": [
+      "理解 DWG/DXF 等复杂工业工程图元在内存中的底层拓扑数据结构与几何解析逻辑",
+      "掌握如何使用 Rust 构建高性能跨平台单二进制工程工具，以及天正代理对象的还原思路",
+      "掌握 MCP（Model Context Protocol）标准协议设计，将底层复杂几何运算封装为标准 Agent 工具"
+    ],
+    "hn_score": 679,
+    "hn_comments": 39,
+    "hn_url": null,
+    "project_url": "https://github.com/daugf2527/maiyulao-cad",
+    "github_repo": "daugf2527/maiyulao-cad",
+    "github_stars": 679
+  },
+  {
+    "item_id": "50996047",
+    "hn_id": 50996047,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-22",
+    "slug": "2026-12-22-hn-50996047-upload-your-agent-logs-to-accelerate-open-source",
+    "permalink": "/projects/2026-12-22-hn-50996047-upload-your-agent-logs-to-accelerate-open-source/",
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "title_cn": "CommonTraces: 开源编程 Agent 真实轨迹众包脱敏平台",
+    "one_liner": "打破闭源实验室数据垄断，在本地完成敏感信息擦除的 CC0 真实编程 Agent 交互日志众包分发协议与工具栈",
+    "category": "AI与Agent",
+    "collection": "前沿 Agent 范式",
+    "archetype": "agent-traces",
+    "cool_factor": 4,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "CC0",
+      "LLM Traces"
+    ],
+    "tags": [
+      "LLM Traces",
+      "AI Agent",
+      "Data Crowdsourcing",
+      "Privacy Redaction",
+      "Python CLI",
+      "Open Weights"
+    ],
+    "remix_ideas": [
+      "【极简核心复刻】构建一个轻量级 Trace Redactor 终端工具：读取本地 Claude Code 或 OpenCodeInterpreter 的历史 session JSONL 文件，使用正则与开源规则库本地剥离 API Key、IP 与邮箱，输出标准的 CC0 格式日志预览。",
+      "【前沿跨界进阶】结合 MCP（Model Context Protocol）与端侧 WebAssembly/本地推理：把脱敏引擎封装为标准 MCP Server，在用户与 Agent 对话时实现实时流式影子归档与自动化数据质量评级（Data Quality Scoring）。",
+      "【真实场景延伸】落地为企业研发团队的内部\"优质 Agent 解决方案知识库\"：团队成员通过该机制匿名共享高阶 Debugging 过程与 Architecture 设计日志，沉淀内部私有 LoRA 微调数据集与 Prompt 资产。"
+    ],
+    "learning_outcomes": [
+      "理解 Coding Agent 轨迹数据结构（包含工具调用链、推理片段与环境反馈）的组织方式",
+      "掌握端侧敏感信息识别与清洗（PII/Secret Redaction）的工程级安全流水线设计",
+      "学习使用 Python 打造安全、支持端侧 Hash 校验更新与本地终端审查（TUI）的现代化 CLI 工具",
+      "探索开源社区协作构建开放训练集（Public Domain AI Data）的合规与分发机制"
+    ],
+    "hn_score": 504,
+    "hn_comments": 57,
+    "hn_url": "https://news.ycombinator.com/item?id=50996047",
+    "project_url": "https://commontraces.org/",
+    "github_repo": "MonliH/commontraces",
+    "github_stars": 8
+  },
+  {
+    "item_id": "gh:Wang-pengfei/WorldMirror-3",
+    "sources": [
+      "HF Papers"
+    ],
+    "region": "global",
+    "date": "2026-12-22",
+    "slug": "2026-12-22-gh-wang-pengfei-worldmirror-3",
+    "permalink": "/projects/2026-12-22-gh-wang-pengfei-worldmirror-3/",
+    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction (Wang-pengfei/WorldMirror-3)",
+    "title_cn": "Delta3R / WorldMirror-3: 基于增量记忆机制的流式在线三维重建架构",
+    "one_liner": "通过帧级增量注意力机制实现有界显存占用与因果推断的高精度流式 3D 重建",
+    "category": "创意可视化",
+    "collection": "创意可视化与仿真",
+    "archetype": "3d-creative",
+    "cool_factor": 5,
+    "reproducibility": 3,
+    "teaching_value": 4,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "PyTorch",
+      "3D Vision",
+      "Streaming"
+    ],
+    "tags": [
+      "3D Vision",
+      "Streaming",
+      "PyTorch",
+      "SLAM",
+      "Deep Learning"
+    ],
+    "remix_ideas": [
+      "抽取 FDA（Frame-wise Delta Attention）的最小矩阵更新逻辑，在 PyTorch 中使用合成几何点云序列构建 2-4 小时即可跑通的极简流式状态追踪最小原型，直观对比滑动窗口与 Delta 状态的显存及长程保留差异。",
+      "将 Delta3R 导出的流式几何与位姿接口接入 WebGPU 或轻量推理引擎，配合单目摄像头输入构建浏览器端本地在线稠密建图与点云/网格实时渲染系统。",
+      "将流式 3D 重建引擎作为具身移动机器人或无人机巡检的底层几何感知后端，与基于 VLM 的空间导航 Agent 联动，实现边飞边建图并实时进行可穿行空间与避障推理。"
+    ],
+    "learning_outcomes": [
+      "掌握线性注意力变体与增量记忆（Delta Rule）在流式时序任务中的数学原理与工程实现",
+      "理解 3D 几何特征在有界显存约束下的循环表征压缩与局部滑动窗口融合机制",
+      "掌握利用分块更新（Chunkwise Update）大幅削减深度学习显存峰值的工程优化技巧",
+      "学会端到端无序多视图与自回归因果流式两类 3D 重建架构的设计权衡"
+    ],
+    "hn_score": 82,
+    "hn_comments": 3,
+    "hn_url": null,
+    "project_url": "https://github.com/Wang-pengfei/WorldMirror-3",
+    "github_repo": "Wang-pengfei/WorldMirror-3",
+    "github_stars": 107
+  },
+  {
+    "item_id": "gh:VideoGym/VideoGym",
+    "sources": [
+      "HF Papers"
+    ],
+    "region": "global",
+    "date": "2026-12-22",
+    "slug": "2026-12-22-gh-videogym-videogym",
+    "permalink": "/projects/2026-12-22-gh-videogym-videogym/",
+    "title": "Can Video Generation Models Really Learn to Reason? (VideoGym/VideoGym)",
+    "title_cn": "VideoGym: 视频生成模型泛化推理评测基准",
+    "one_liner": "通过七级泛化基准与逐帧验证，探究视频生成模型究竟在学习视觉推理还是仅在拟合模式",
+    "category": "AI与Agent",
+    "collection": "前沿 Agent 范式",
+    "archetype": "ai-science",
+    "cool_factor": 5,
+    "reproducibility": 3,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "PyTorch",
+      "Video Generation"
+    ],
+    "tags": [
+      "Video Generation",
+      "Visual Reasoning",
+      "Evaluation",
+      "PyTorch",
+      "Diffusion Models",
+      "World Models"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：搭建一个基于轻量网格或简单物理碰撞场景（如 Blocksworld 2D）的视频逐帧验证微型测试流，在 2-4 小时内编写 Python 脚本对模型输出视频的关键帧完成几何规则判定与打分。",
+      "前沿跨界进阶：将 VideoGym 的逐帧验证器封装为 MCP 工具服务，让多模态 Reasoning Agent（如 o1-vision 类模型）调用该评测机制，在视频扩散推理生成阶段充当 Test-Time Search 的视觉守卫者（Critic）。",
+      "真实场景延伸：将该评测框架引入工业机器人操作或自动驾驶轨迹生成的视频模拟系统，用来检测世界模型（World Models）在长时序物理规律交互中的鲁棒性与违规帧筛查。"
+    ],
+    "learning_outcomes": [
+      "理解视频生成模型从视觉渲染到视觉推理（Visual Reasoning）的本质边界与局限",
+      "掌握针对长视频时序生成任务的逐帧自动校验逻辑与评估基准构建方法",
+      "学习如何系统化设计覆盖泛化（In-Domain、Composition、Cross-Task 等）的对比实验体系"
+    ],
+    "hn_score": 54,
+    "hn_comments": 2,
+    "hn_url": null,
+    "project_url": "https://github.com/VideoGym/VideoGym",
+    "github_repo": "VideoGym/VideoGym",
+    "github_stars": 14
+  },
+  {
+    "item_id": "51000025",
+    "hn_id": 51000025,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-22",
+    "slug": "2026-12-22-hn-51000025-600-1200x-realtime-tts-0-7-mb-distilled-kokorott",
+    "permalink": "/projects/2026-12-22-hn-51000025-600-1200x-realtime-tts-0-7-mb-distilled-kokorott/",
+    "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+    "title_cn": "极小体积极速端侧语音合成：基于 WebAssembly 蒸馏的轻量 Kokoro-TTS 引擎",
+    "one_liner": "整包体积不足 1 MB、600 至 1200 倍实时率纯浏览器端离线 TTS 生成器",
+    "category": "创意可视化",
+    "collection": "创意可视化与仿真",
+    "archetype": "audio-gen",
+    "cool_factor": 5,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "WebAssembly",
+      "JavaScript",
+      "TTS",
+      "Browser"
+    ],
+    "tags": [
+      "WebAssembly",
+      "TTS",
+      "EdgeAI",
+      "AudioGeneration",
+      "ModelDistillation"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：提取该项目打包的 WASM 模块与极简音频解码逻辑，编写一个只有单个 index.html 的轻量网页，实现输入单句英文文本并在 100 毫秒内通过浏览器扬声器播放合成语音的最小 Demo。",
+      "前沿跨界进阶：结合 WebGPU 或 Web Workers 并行调度，探索在前端将该极小 TTS 引擎与微型端侧 LLM（如小型 WebLLM）和语音识别（Whisper Web）串联，构建 100% 运行在本地设备、全离线、零 API 成本的近实时双工语音对话 Agent。",
+      "真实场景延伸：将极轻量 TTS 引擎封装为通用的 Web Component 或浏览器扩展插件（Chrome Extension），为视障辅助工具或无网状态下的技术文档阅读器提供不消耗流量且免权限的高性能朗读能力。"
+    ],
+    "learning_outcomes": [
+      "理解神经文本转语音（TTS）模型知识蒸馏与参数压缩的核心思路",
+      "掌握将轻量化机器学习模型适配至 WebAssembly 运行时并在浏览器运行的方法",
+      "学会利用浏览器 Web Audio API 和 JavaScript 处理实时波形流与 WAV 文件打包"
+    ],
+    "hn_score": 37,
+    "hn_comments": 15,
+    "hn_url": "https://news.ycombinator.com/item?id=51000025",
+    "project_url": "https://mesmer.tools/free-tools/tts-generator",
+    "github_repo": null,
+    "github_stars": null
+  },
+  {
     "item_id": "gh:stencil-hq/tern",
     "sources": [
       "GitHub"
