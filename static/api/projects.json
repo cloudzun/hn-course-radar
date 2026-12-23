@@ -1,5 +1,261 @@
 [
   {
+    "item_id": "51012335",
+    "hn_id": 51012335,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-23",
+    "slug": "2026-12-23-hn-51012335-anthropic-s-crypto-notes",
+    "permalink": "/projects/2026-12-23-hn-51012335-anthropic-s-crypto-notes/",
+    "title": "Anthropic's Crypto-Notes",
+    "title_cn": "Anthropic 密码学前沿笔记：基于 Lean 的形式化证明与下界探索",
+    "one_liner": "Anthropic 团队公开的前沿密码学工作手稿，使用 Lean 语言探索可形式化验证的密码学复杂度下界。",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "systems-lang",
+    "cool_factor": 5,
+    "reproducibility": 3,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Lean",
+      "Formal Verification",
+      "Cryptography"
+    ],
+    "tags": [
+      "Lean",
+      "Formal Verification",
+      "Cryptography",
+      "Anthropic",
+      "Theoretical CS"
+    ],
+    "remix_ideas": [
+      "抽取其中关于哈希函数或简单加密门电路验证的单一 Note，搭建一个 2–4 小时的 Lean 交互式验证最小原型，带学员跑通定理声明与基础归纳证明流程。",
+      "结合 LLM Agent 与 MCP（模型上下文协议），开发一个自动化 Lean 证明助手，让 Agent 读取形式化猜想、调用 Lean 编译器反馈并迭代修补证明步骤。",
+      "在真实的后量子密码（PQC）工程迁移场景中，利用此类形式化下界推导方法，对具体签名实现的门电路复杂度与内存消耗进行形式化安全与性能审计。"
+    ],
+    "learning_outcomes": [
+      "掌握 Lean 交互式证明语言在密码学安全性推导中的基础语法与组织方式",
+      "理解如何通过渐近复杂度与门电路复杂度对加密方案与签名算法建立理论下界",
+      "学会阅读和构建形式化数学定理库，理解形式化验证对现代系统安全的兜底价值"
+    ],
+    "hn_score": 160,
+    "hn_comments": 64,
+    "hn_url": "https://news.ycombinator.com/item?id=51012335",
+    "project_url": "https://github.com/anthropics/crypto-notes",
+    "github_repo": "anthropics/crypto-notes",
+    "github_stars": 858
+  },
+  {
+    "item_id": "51000559",
+    "hn_id": 51000559,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-23",
+    "slug": "2026-12-23-hn-51000559-bike-around-nyc",
+    "permalink": "/projects/2026-12-23-hn-51000559-bike-around-nyc/",
+    "title": "Bike Around NYC",
+    "title_cn": "纽约骑行模拟器：基于浏览器的高沉浸 3D 城市漫游",
+    "one_liner": "在现代浏览器中自由俯瞰曼哈顿天际线，并无缝切入第一视角踩下单车穿行纽约街头。",
+    "category": "创意可视化与仿真",
+    "collection": "创意可视化与仿真",
+    "archetype": "3d-creative",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "WebGL",
+      "GIS",
+      "JavaScript"
+    ],
+    "tags": [
+      "WebGL",
+      "3D-Visualization",
+      "GIS",
+      "OpenStreetMap",
+      "Procedural-Generation",
+      "Creative-Coding"
+    ],
+    "remix_ideas": [
+      "**极简核心复刻**：抓取 OpenStreetMap 单个街区的 GeoJSON 建筑物与路网矢量数据，使用 Three.js 或 Babylon.js 挤出 3D 建筑多边形，绑定基础 Keyboard/Gamepad 控制器与射线检测，在 2-4 小时内实现指定街区的'微型单车漫游 Demo'。",
+      "**前沿跨界进阶**：引入 **WebGPU** 加速的大规模几何 Instancing，接入多模态 Agent 或街景检索 API；当骑行者到达特定拐角时，调用轻量视觉模型实时生成风格化街景立面，或让 AI NPC 在路边与骑手产生语音交互与路线指引。",
+      "**真实场景延伸**：结合真实骑行码表设备（通过 Web Bluetooth 连接智能骑行台），将现实中的骑行踏频与阻力映射至虚拟 3D 城市中，打造兼具室内健身训练与虚拟城市探索价值的轻量级 Web 骑行伴侣。"
+    ],
+    "learning_outcomes": [
+      "掌握将 OpenStreetMap 等矢量地理数据转化为 3D 网格的程序化生成技巧",
+      "理解大规模城市街景在 WebGL 场景下的视锥裁剪与性能优化方案",
+      "实现平滑的第一人称地面移动、碰撞边界与相机运动学控制",
+      "探索在 Web 端平衡数据真实度与程序化渲染艺术表现的手法"
+    ],
+    "hn_score": 154,
+    "hn_comments": 44,
+    "hn_url": "https://news.ycombinator.com/item?id=51000559",
+    "project_url": "https://bikenyc.netlify.app/",
+    "github_repo": null,
+    "github_stars": null
+  },
+  {
+    "item_id": "51006898",
+    "hn_id": 51006898,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-23",
+    "slug": "2026-12-23-hn-51006898-endless-focus-music-mixed-with-voices-from-apoll",
+    "permalink": "/projects/2026-12-23-hn-51006898-endless-focus-music-mixed-with-voices-from-apoll/",
+    "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+    "title_cn": "无尽专注音乐：阿波罗 11 号控制室语音与实时生成音轨混音台",
+    "one_liner": "利用浏览器端程序化音乐合成与历史航天录音处理，打造极具沉浸感的无尽专注环境音。",
+    "category": "创意可视化与仿真",
+    "collection": "创意可视化与仿真",
+    "archetype": "audio-gen",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "JavaScript",
+      "Web Audio API",
+      "HTML5"
+    ],
+    "tags": [
+      "Web Audio API",
+      "Whisper",
+      "Silero VAD",
+      "JavaScript",
+      "Generative Music",
+      "NASA"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：提取 Web Audio API 的简易白噪声发生器与带通滤波器，搭配 5-10 段处理过的阿波罗语音切片，构建一个 2-4 小时即可跑通的极简 Lo-Fi 空间无线电白噪音播放器。",
+      "前沿跨界进阶：引入 WebGPU 或轻量 WebAssembly 运行时，结合本地浏览器端端到端小型 LLM 与情绪识别模型，根据用户输入的任务目标或专注度实时微调混音速度与降噪滤镜曲线。",
+      "真实场景延伸：落地为一个面向远程工作者与数字游民的开源 PWA 专注白板工具，支持接入全球公开气象遥测声或开源射电望远镜频谱数据，转化为实时自适应的环境专注音景。"
+    ],
+    "learning_outcomes": [
+      "掌握 Web Audio API 进行浏览器端程序化声音合成与音频路由节点控制",
+      "掌握利用 Silero VAD 与 Whisper 构建本地离线长音频自动切片与降噪预处理管线",
+      "理解多轨道音频在前端播放时的动态混音、音量平衡与随机序列播放状态管理"
+    ],
+    "hn_score": 67,
+    "hn_comments": 35,
+    "hn_url": "https://news.ycombinator.com/item?id=51006898",
+    "project_url": "https://apollo.rokas.dev/",
+    "github_repo": null,
+    "github_stars": null
+  },
+  {
+    "item_id": "51010129",
+    "hn_id": 51010129,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-23",
+    "slug": "2026-12-23-hn-51010129-paraph-self-hosted-google-docs-style-collaborati",
+    "permalink": "/projects/2026-12-23-hn-51010129-paraph-self-hosted-google-docs-style-collaborati/",
+    "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
+    "title_cn": "Paraph：基于 Rust 与 CRDT 的自托管 Markdown 协作编辑与 Agent 审查引擎",
+    "one_liner": "集成 CRDT 协同算法、建议审批流与原生 MCP 接口的单二进制 Markdown 协作服务",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "kernel-infra",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust",
+      "Axum",
+      "CRDT",
+      "Loro"
+    ],
+    "tags": [
+      "Rust",
+      "CRDT",
+      "Loro",
+      "MCP",
+      "Axum",
+      "Markdown"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：使用 Rust + Axum 配合 Loro CRDT 库构建一个简化的 WebSocket 实时协同编辑服务端，实现双客户端实时文字同步与冲突消解的最小可运行原型（2-4小时即可完成）。",
+      "前沿跨界进阶：利用内建 MCP Server 接入本地推理框架（如 Ollama）或 Cursor，编写一个自动化 Code/RFC Reviewer 智能体，自动对文档提交 Suggestion 并根据语义差异打上变更标签。",
+      "真实场景延伸：落地为工程团队的 RFC（技术提案）协作评审中心，将过期的审批标记机制与 Git 仓库的 Pull Request 挂钩，当文档版本变动时自动使相关审批失效并提醒责任人重新审查。"
+    ],
+    "learning_outcomes": [
+      "掌握 CRDT（特别是 Loro 框架）在文本实时协同中的原理与工程实践",
+      "掌握使用 Rust (Axum) 构建单一静态二进制生产级 Web 应用的架构模式",
+      "理解并实战通过 MCP (Model Context Protocol) 将 AI Agent 安全集成到协同工作流的方法",
+      "掌握协同文档中建议模式（Track Changes）与权限版本回溯的状态机设计"
+    ],
+    "hn_score": 59,
+    "hn_comments": 9,
+    "hn_url": "https://news.ycombinator.com/item?id=51010129",
+    "project_url": "https://github.com/mr-karan/paraph",
+    "github_repo": "mr-karan/paraph",
+    "github_stars": 102
+  },
+  {
+    "item_id": "gh:ebartrum/syncstream",
+    "sources": [
+      "HF Papers"
+    ],
+    "region": "global",
+    "date": "2026-12-23",
+    "slug": "2026-12-23-gh-ebartrum-syncstream",
+    "permalink": "/projects/2026-12-23-gh-ebartrum-syncstream/",
+    "title": "SyncStream: Implicit Two-View Video Streaming (ebartrum/syncstream)",
+    "title_cn": "SyncStream：基于隐式几何的实时双视角视频流生成",
+    "one_liner": "首帧不到 1 秒、每块仅需 4 步去噪的因果蒸馏双视角视频实时流生成架构",
+    "category": "创意可视化",
+    "collection": "创意可视化与仿真",
+    "archetype": "video-gen",
+    "cool_factor": 5,
+    "reproducibility": 3,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "PyTorch",
+      "Diffusion Models",
+      "Python"
+    ],
+    "tags": [
+      "PyTorch",
+      "Video Generation",
+      "Diffusion Models",
+      "GRPO",
+      "Multi-View",
+      "Real-time Streaming"
+    ],
+    "remix_ideas": [
+      "最小原型复刻：抽离项目中的分块因果去噪循环与 KV Cache 滚动机制，基于小尺寸预训练视频扩散模型构建一个 2-4 小时即可跑通的双视角单步/少步流式推理 Demo。",
+      "前沿跨界进阶：结合 WebRTC 与空间计算设备（如 Apple Vision Pro 或 Meta Quest），利用 WebGPU / TensorRT 对流式推理进行端侧低延迟优化，实现单目摄像头输入的端到端低延迟实时 3D 空间立体视频流传输。",
+      "真实场景延伸：将模型落地于智能座舱或虚拟导播室中，接入车载或现场单目实时视频流，动态生成第二自由视角或立体环视视角，为实时辅助驾驶监测或多机位体育赛事直播提供即时视重视点转换能力。"
+    ],
+    "learning_outcomes": [
+      "掌握少步扩散模型蒸馏技术（DMD）与流式因果去噪（Causal Chunk-wise Denoising）的工程实现",
+      "深入理解结合几何一致性奖励的 GRPO 强化学习微调流程及其在生成模型中的应用",
+      "学会设计支持长视频流式推理的恒定显存 KV Cache 与 Attention Sink 调度架构"
+    ],
+    "hn_score": 17,
+    "hn_comments": 1,
+    "hn_url": null,
+    "project_url": "https://github.com/ebartrum/syncstream",
+    "github_repo": "ebartrum/syncstream",
+    "github_stars": 1
+  },
+  {
     "item_id": "gh:daugf2527/maiyulao-cad",
     "sources": [
       "GitHub"

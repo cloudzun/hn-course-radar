@@ -179,6 +179,16 @@
     "shortlisted": true,
     "url": "https://github.com/deepseek-ai/3fs"
   },
+  "50983680": {
+    "date": "2026-12-23",
+    "shortlisted": false,
+    "url": "https://abixb.github.io/hindsight"
+  },
+  "50987780": {
+    "date": "2026-12-23",
+    "shortlisted": false,
+    "url": "https://sparcero.com/apis/eu-uk-exchanges"
+  },
   "50992330": {
     "date": "2026-12-22",
     "shortlisted": false,
@@ -203,6 +213,46 @@
     "date": "2026-12-22",
     "shortlisted": true,
     "url": "https://mesmer.tools/free-tools/tts-generator"
+  },
+  "51000559": {
+    "date": "2026-12-23",
+    "shortlisted": true,
+    "url": "https://bikenyc.netlify.app/"
+  },
+  "51001491": {
+    "date": "2026-12-23",
+    "shortlisted": false,
+    "url": "https://github.com/day50-dev/unrefuse"
+  },
+  "51003559": {
+    "date": "2026-12-23",
+    "shortlisted": false,
+    "url": "https://news.ycombinator.com/item?id=51003559"
+  },
+  "51006898": {
+    "date": "2026-12-23",
+    "shortlisted": true,
+    "url": "https://apollo.rokas.dev/"
+  },
+  "51008514": {
+    "date": "2026-12-23",
+    "shortlisted": false,
+    "url": "https://semblense.ricobeck.de/"
+  },
+  "51010129": {
+    "date": "2026-12-23",
+    "shortlisted": true,
+    "url": "https://github.com/mr-karan/paraph"
+  },
+  "51010356": {
+    "date": "2026-12-23",
+    "shortlisted": false,
+    "url": "https://designshippers.com/apple"
+  },
+  "51012335": {
+    "date": "2026-12-23",
+    "shortlisted": true,
+    "url": "https://github.com/anthropics/crypto-notes"
   },
   "gh:walidboulanouar/freefall": {
     "date": "2026-12-18",
@@ -818,6 +868,100 @@
   },
   "url:https://qbitai.com/2026/12/518311.html": {
     "date": "2026-12-22",
+    "shortlisted": false
+  },
+  "url:https://sparcero.com/apis/eu-uk-exchanges": {
+    "date": "2026-12-23",
+    "shortlisted": false
+  },
+  "hf:OpenEvals/local-llm-leaderboard": {
+    "date": "2026-12-23",
+    "shortlisted": false,
+    "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
+  },
+  "url:https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard": {
+    "date": "2026-12-23",
+    "shortlisted": false
+  },
+  "url:https://github.com/day50-dev/unrefuse": {
+    "date": "2026-12-23",
+    "shortlisted": false
+  },
+  "url:https://semblense.ricobeck.de/": {
+    "date": "2026-12-23",
+    "shortlisted": false
+  },
+  "url:https://apollo.rokas.dev/": {
+    "date": "2026-12-23",
+    "shortlisted": true
+  },
+  "url:https://github.com/mr-karan/paraph": {
+    "date": "2026-12-23",
+    "shortlisted": true
+  },
+  "url:https://designshippers.com/apple": {
+    "date": "2026-12-23",
+    "shortlisted": false
+  },
+  "url:https://news.ycombinator.com/item?id=51003559": {
+    "date": "2026-12-23",
+    "shortlisted": false
+  },
+  "url:https://abixb.github.io/hindsight": {
+    "date": "2026-12-23",
+    "shortlisted": false
+  },
+  "url:https://github.com/anthropics/crypto-notes": {
+    "date": "2026-12-23",
+    "shortlisted": true
+  },
+  "url:https://bikenyc.netlify.app/": {
+    "date": "2026-12-23",
+    "shortlisted": true
+  },
+  "gh:GigaCode-AI/MegaCode-Embeddings": {
+    "date": "2026-12-23",
+    "shortlisted": false,
+    "url": "https://github.com/GigaCode-AI/MegaCode-Embeddings"
+  },
+  "url:https://github.com/GigaCode-AI/MegaCode-Embeddings": {
+    "date": "2026-12-23",
+    "shortlisted": false
+  },
+  "gh:spatial-agi/awesome-spatial-intelligence": {
+    "date": "2026-12-23",
+    "shortlisted": false,
+    "url": "https://github.com/spatial-agi/awesome-spatial-intelligence"
+  },
+  "url:https://github.com/spatial-agi/awesome-spatial-intelligence": {
+    "date": "2026-12-23",
+    "shortlisted": false
+  },
+  "gh:ebartrum/syncstream": {
+    "date": "2026-12-23",
+    "shortlisted": true,
+    "url": "https://github.com/ebartrum/syncstream"
+  },
+  "url:https://github.com/ebartrum/syncstream": {
+    "date": "2026-12-23",
+    "shortlisted": true
+  },
+  "gh:Einsia/ProgramBench-Pro": {
+    "date": "2026-12-23",
+    "shortlisted": false,
+    "url": "https://github.com/Einsia/ProgramBench-Pro"
+  },
+  "url:https://github.com/Einsia/ProgramBench-Pro": {
+    "date": "2026-12-23",
+    "shortlisted": false
+  },
+  "gh:bennidict23/Datum-4B": {
+    "date": "2026-12-23",
+    "shortlisted": false,
+    "url": "https://github.com/bennidict23/Datum-4B"
+  },
+  "url:https://github.com/bennidict23/Datum-4B": {
+    "date": "2026-12-23",
     "shortlisted": false
   }
 }
