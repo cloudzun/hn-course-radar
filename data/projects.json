@@ -1,5 +1,261 @@
 [
   {
+    "item_id": "gh:TiElixir/blender-anything",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-24",
+    "slug": "2026-12-24-gh-tielixir-blender-anything",
+    "permalink": "/projects/2026-12-24-gh-tielixir-blender-anything/",
+    "title": "TiElixir/blender-anything — Film a place on your phone, get it back in Blender at real size. An agent skill that measu",
+    "title_cn": "blender-anything：手机视频一键生成真实尺度 Blender 3D 场景",
+    "one_liner": "将手机随手拍视频转化为具备真实物理尺寸与精确相机轨迹的 Blender 可编辑场景的 Agent Skill",
+    "category": "创意可视化",
+    "collection": "创意可视化与仿真",
+    "archetype": "3d-creative",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "Blender",
+      "Computer Vision",
+      "Agent Skills"
+    ],
+    "tags": [
+      "Blender",
+      "Agent Skills",
+      "3D Reconstruction",
+      "Computer Vision",
+      "Claude Code",
+      "Python"
+    ],
+    "remix_ideas": [
+      "【极简核心复刻】单目视频简易反求与 bpy 建模最小原型：利用 Python 提取视频关键帧并借助 OpenCV 提取特征点推算简易相机轨迹，编写轻量脚本调用 Blender bpy 自动生成带有相机动画和基础参照方块的 .blend 文件。",
+      "【前沿跨界进阶】MCP 协议驱动的自主空间代理：将该工具改造成符合 MCP（Model Context Protocol）规范的本地服务，联动多模态大模型与 WebGPU 网页预览端，实现通过自然语言对话指挥 Agent 边看视频边自适应调整房间内家具的材质与光照。",
+      "【真实场景延伸】室内家装翻新与 VFX 预演助手：结合实际量房视频，系统自动输出带有误差区间的 CAD/Blender 真实尺寸白模，便于室内设计师快速进行家具尺寸合规校验和虚拟物体阴影投射预演。"
+    ],
+    "learning_outcomes": [
+      "掌握计算机视觉摄像机追踪（Camera Tracking）与真实空间尺度标定的工程逻辑",
+      "学会通过 Python 与 Blender bpy 自动化生成 3D 几何体、灯光与摄像机动画",
+      "理解如何将复杂专业的多步骤视效管线封装为面向 Claude Code 等智能体的 Agent Skill"
+    ],
+    "hn_score": 2096,
+    "hn_comments": 1,
+    "hn_url": null,
+    "project_url": "https://github.com/TiElixir/blender-anything",
+    "github_repo": "TiElixir/blender-anything",
+    "github_stars": 2096
+  },
+  {
+    "item_id": "gh:web-casa/divemakeup",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-24",
+    "slug": "2026-12-24-gh-web-casa-divemakeup",
+    "permalink": "/projects/2026-12-24-gh-web-casa-divemakeup/",
+    "title": "web-casa/divemakeup — Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-",
+    "title_cn": "Dive Makeup：纯 Go 打造的极轻量开源桌面 AI 伴侣与屏幕交互 Agent",
+    "one_liner": "抛弃臃肿 Electron，仅占用约 30MB 内存的 Go 语言跨平台桌面级 Computer Use 与语音交互伴侣",
+    "category": "AI与Agent",
+    "collection": "前沿 Agent 范式",
+    "archetype": "computer-use",
+    "cool_factor": 4,
+    "reproducibility": 5,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Go",
+      "MCP",
+      "WebRTC",
+      "Voice"
+    ],
+    "tags": [
+      "Go",
+      "Computer Use",
+      "Desktop Agent",
+      "MCP",
+      "Voice AI"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：使用 Go 语言调用系统原生 API 实现一个屏幕截屏流管道，搭配简单的透明置顶窗口，连接本地 Ollama 多模态模型实现'2小时屏幕元素检测与实时高亮绘制'极简教学 Demo。",
+      "前沿跨界进阶：结合 WebGPU 加速的端侧本地视觉模型与 MCP 协议，构建一个断网完全可用的'离线桌面操作质检员'，通过 Gemini Live 风格的低延迟语音进行实时操作纠错指导。",
+      "真实场景延伸：将 Dive Makeup 的穿透标注与语音指导内核抽象为'复杂专业软件（如 Blender 或 CAD）的交互式 AI 导航导师'，为初学者提供步进式的屏幕视觉指引而无需人工频繁查看教程。"
+    ],
+    "learning_outcomes": [
+      "掌握使用纯 Go 构建低内存占用、高性能原生 GPU 跨平台桌面应用的架构思路",
+      "理解计算机使用（Computer Use）类 Agent 中只读模式、穿透标注与安全执行的设计平衡",
+      "掌握对接实时语音多模态流（如 Gemini Live）与模型上下文协议（MCP）的工程落地实践",
+      "学会如何在混合模型生态（商用 API + 本地 Ollama）中实现统一的桌面 Agent 调度"
+    ],
+    "hn_score": 1394,
+    "hn_comments": 5,
+    "hn_url": null,
+    "project_url": "https://github.com/web-casa/divemakeup",
+    "github_repo": "web-casa/divemakeup",
+    "github_stars": 1394
+  },
+  {
+    "item_id": "51022963",
+    "hn_id": 51022963,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-24",
+    "slug": "2026-12-24-hn-51022963-inferrax-rust-and-metal-4-1-llm-engine-running-9",
+    "permalink": "/projects/2026-12-24-hn-51022963-inferrax-rust-and-metal-4-1-llm-engine-running-9/",
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "title_cn": "Inferrax：基于 Rust 与 Metal 4.1 的 Apple Silicon 原生 MoE 高性能推理引擎",
+    "one_liner": "脱离 Python 与 llama.cpp，用 Rust 和 Metal 4.1 让 95B 规模 MoE 模型在 23 GiB 统一内存中极速跑通",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "kernel-infra",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust",
+      "Metal",
+      "Apple Silicon",
+      "LLM Inference"
+    ],
+    "tags": [
+      "Rust",
+      "Metal",
+      "Apple Silicon",
+      "MoE",
+      "LLM Inference",
+      "SafeTensors"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：提取 SafeTensors 的 mmap 只读解析模块与轻量级 Metal Compute Pipeline 模板，剥离复杂的 MoE 逻辑，在 2-4 小时内用 Rust 编写一个仅加载单层 Transformer 前馈网络并在 Apple GPU 上执行矩阵乘法验证的极简原型。",
+      "前沿跨界进阶：结合 Model Context Protocol (MCP) 与本地轻量级 Agent 编排，利用 Inferrax 暴露的原生 Anthropic API 端点，搭建一套完全离线、低内存占用的本地 Claude Code 自动化编程沙盒，打通代码解析到投机采样的端到端链路。",
+      "真实场景延伸：将该引擎的有限专家驻留策略（Selective Residency）与动态缓存机制抽象为通用 Rust crate，集成至私有化工作站或边缘 Apple 设备的多任务并发调度平台，解决多模型并发时的统一内存争顶与系统卡顿问题。"
+    ],
+    "learning_outcomes": [
+      "掌握使用 Rust 与 mmap 进行大容量 SafeTensors 模型权重零拷贝读取的底层系统技术",
+      "深入理解 MoE 模型的显存占用瓶颈，以及如何设计有界专家缓存（Selective Residency）实现内存极限压缩",
+      "学会通过 Rust 绑定调用 Apple Silicon 的 Metal 计算管线，调度 GPU 矩阵运算",
+      "掌握投机解码（Speculative Decoding）与兼容 OpenAI/Anthropic 协议的本地推理服务构建方法"
+    ],
+    "hn_score": 309,
+    "hn_comments": 90,
+    "hn_url": "https://news.ycombinator.com/item?id=51022963",
+    "project_url": "https://github.com/erfanzar/inferrex",
+    "github_repo": "erfanzar/inferrex",
+    "github_stars": 385
+  },
+  {
+    "item_id": "gh:ruili3/auro-rua",
+    "sources": [
+      "HF Papers"
+    ],
+    "region": "global",
+    "date": "2026-12-24",
+    "slug": "2026-12-24-gh-ruili3-auro-rua",
+    "permalink": "/projects/2026-12-24-gh-ruili3-auro-rua/",
+    "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning (ruili3/auro-rua)",
+    "title_cn": "AuroRUA：基于反思微调的开源机器人具身智能体",
+    "one_liner": "利用反思微调与模块化工具底座，将开源 VLM 塑造成可自主纠错的高泛化机器人操作智能体",
+    "category": "AI与Agent",
+    "collection": "前沿 Agent 范式",
+    "archetype": "ai-science",
+    "cool_factor": 4,
+    "reproducibility": 3,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "PyTorch",
+      "VLM",
+      "Robotics",
+      "Fine-Tuning"
+    ],
+    "tags": [
+      "Embodied AI",
+      "Robotics",
+      "VLM",
+      "Self-Training",
+      "Sim2Real"
+    ],
+    "remix_ideas": [
+      "**轻量级反思重试最小原型（Minimal ReF²T Toy）**：在简单的 2D 网格或 PyBullet 抓取环境中，搭建一个小型 VLM 智能体，提取其失败状态截图与动作序列，引入审计 Prompt 识别首错轮次并截断重试，验证在 2-4 小时内快速跑通局部回溯与微调数据清洗逻辑。",
+      "**基于 MCP 与 WebGPU 视觉加速的多模态具身控制**：将 SAM 3 实例分割与抓取姿态模型转换为 ONNX/WebGPU 本地推理服务，结合 Model Context Protocol (MCP) 把机械臂驱动与相机视频流抽象成标准化 Tools，使本地 VLM 具备低延迟感知-决策-反思闭环能力。",
+      "**工业流水线异常自检与自主纠错闭环**：落地到自动化分拣或巡检流水线中，将 AuroRUA 的 Audit 机制与根因回滚策略部署在边缘端，当机械手抓取打滑或物体姿态异常时，不再停机报警，而是触发局部反思生成动态代偿动作完成闭环修复。"
+    ],
+    "learning_outcomes": [
+      "理解机器人具身智能体工具底座（Agent Harness）的设计模式与工具链解耦架构",
+      "掌握反思微调（ReF²T）的算法逻辑与基于根因轮次回溯（Mistake-Recovery）的数据收集机制",
+      "熟悉结合 SAM 3、Contact-GraspNet 与 VLA 模型的模块化机器人仿真与评估部署流程"
+    ],
+    "hn_score": 22,
+    "hn_comments": 2,
+    "hn_url": null,
+    "project_url": "https://github.com/ruili3/auro-rua",
+    "github_repo": "ruili3/auro-rua",
+    "github_stars": 7
+  },
+  {
+    "item_id": "gh:captain-robotics/mobile-manipulation-survey",
+    "sources": [
+      "HF Papers"
+    ],
+    "region": "global",
+    "date": "2026-12-24",
+    "slug": "2026-12-24-gh-captain-robotics-mobile-manipulation-survey",
+    "permalink": "/projects/2026-12-24-gh-captain-robotics-mobile-manipulation-survey/",
+    "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End? (captain-robotics/mobile-manipulation-survey)",
+    "title_cn": "移动操作中的全身协同控制范式演进与体系拆解",
+    "one_liner": "解构轮式与足式机器人全身协同控制，重塑 PAC 规划-执行-控制分工架构",
+    "category": "数据与仿真",
+    "collection": "前沿 Agent 范式",
+    "archetype": "robotics-survey",
+    "cool_factor": 4,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Robotics",
+      "Mobile Manipulation",
+      "Control Theory",
+      "Simulation"
+    ],
+    "tags": [
+      "Mobile Manipulation",
+      "Whole-Body Control",
+      "Robotics",
+      "Embodied AI",
+      "Simulation"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：抽离项目 Playground 的核心运动学模型，用 2D 物理引擎（如 Matter.js 或 Python Pygame）在 2-4 小时内搭建一个双轮差速底盘+2自由度机械臂的协同开门仿真沙盒，可视化末端受力与底盘避障约束。",
+      "前沿跨界进阶：将 PAC 架构接入 MCP（Model Context Protocol）工具集，构建一个多模态 LLM 驱动的协同 Agent。由 LLM 负责高层 Planning 并动态调整 Acting 层的动作空间粒度，Controller 采用简化 WBC 实时求解约束，探索自然语言指令驱动的全身运动生成。",
+      "真实场景延伸：将该协同范式移植到真实桌面移动机器人（如轮式加轻量机械臂）或 Isaac Sim/Genesis 物理仿真器中，构建一套针对物流仓储中长距离货架取放与连续擦拭作业的全身协同控制基准评测套件。"
+    ],
+    "learning_outcomes": [
+      "深入理解移动操作中 Planning、Acting 与 Controlling（PAC）的解耦与协同机制",
+      "掌握底盘移动范围与机械臂操作力学约束之间的相互制约原理",
+      "理解决策大模型（Agent/VLA）与底层全身控制器（WBC）的接口边界与设计策略",
+      "学会如何在仿真环境中设定轮式与足式机器人的协同交互任务目标"
+    ],
+    "hn_score": 16,
+    "hn_comments": 2,
+    "hn_url": null,
+    "project_url": "https://github.com/captain-robotics/mobile-manipulation-survey",
+    "github_repo": "captain-robotics/mobile-manipulation-survey",
+    "github_stars": 19
+  },
+  {
     "item_id": "51012335",
     "hn_id": 51012335,
     "sources": [

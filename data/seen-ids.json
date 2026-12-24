@@ -234,6 +234,11 @@
     "shortlisted": true,
     "url": "https://apollo.rokas.dev/"
   },
+  "51008513": {
+    "date": "2026-12-24",
+    "shortlisted": false,
+    "url": "https://random.earth/"
+  },
   "51008514": {
     "date": "2026-12-23",
     "shortlisted": false,
@@ -249,10 +254,35 @@
     "shortlisted": false,
     "url": "https://designshippers.com/apple"
   },
+  "51011192": {
+    "date": "2026-12-24",
+    "shortlisted": false,
+    "url": "https://github.com/manurueda/dardo"
+  },
   "51012335": {
     "date": "2026-12-23",
     "shortlisted": true,
     "url": "https://github.com/anthropics/crypto-notes"
+  },
+  "51020168": {
+    "date": "2026-12-24",
+    "shortlisted": false,
+    "url": "https://pzlgames.com/games/rarewords"
+  },
+  "51021826": {
+    "date": "2026-12-24",
+    "shortlisted": false,
+    "url": "https://karimmaassen.com/cubicles"
+  },
+  "51022963": {
+    "date": "2026-12-24",
+    "shortlisted": true,
+    "url": "https://github.com/erfanzar/inferrex"
+  },
+  "51026332": {
+    "date": "2026-12-24",
+    "shortlisted": false,
+    "url": "https://adriankrebs.ch/hn-lab-sentiment"
   },
   "gh:walidboulanouar/freefall": {
     "date": "2026-12-18",
@@ -963,5 +993,101 @@
   "url:https://github.com/bennidict23/Datum-4B": {
     "date": "2026-12-23",
     "shortlisted": false
+  },
+  "url:https://adriankrebs.ch/hn-lab-sentiment": {
+    "date": "2026-12-24",
+    "shortlisted": false
+  },
+  "gh:TiElixir/blender-anything": {
+    "date": "2026-12-24",
+    "shortlisted": true,
+    "url": "https://github.com/TiElixir/blender-anything"
+  },
+  "url:https://github.com/TiElixir/blender-anything": {
+    "date": "2026-12-24",
+    "shortlisted": true
+  },
+  "gh:web-casa/divemakeup": {
+    "date": "2026-12-24",
+    "shortlisted": true,
+    "url": "https://github.com/web-casa/divemakeup"
+  },
+  "url:https://github.com/web-casa/divemakeup": {
+    "date": "2026-12-24",
+    "shortlisted": true
+  },
+  "gh:qybaihe/skyphone": {
+    "date": "2026-12-24",
+    "shortlisted": false,
+    "url": "https://github.com/qybaihe/skyphone"
+  },
+  "url:https://github.com/qybaihe/skyphone": {
+    "date": "2026-12-24",
+    "shortlisted": false
+  },
+  "url:https://github.com/erfanzar/inferrex": {
+    "date": "2026-12-24",
+    "shortlisted": true
+  },
+  "url:https://random.earth/": {
+    "date": "2026-12-24",
+    "shortlisted": false
+  },
+  "url:https://github.com/manurueda/dardo": {
+    "date": "2026-12-24",
+    "shortlisted": false
+  },
+  "url:https://pzlgames.com/games/rarewords": {
+    "date": "2026-12-24",
+    "shortlisted": false
+  },
+  "url:https://karimmaassen.com/cubicles": {
+    "date": "2026-12-24",
+    "shortlisted": false
+  },
+  "gh:2minkyulee/RwR": {
+    "date": "2026-12-24",
+    "shortlisted": false,
+    "url": "https://github.com/2minkyulee/RwR"
+  },
+  "url:https://github.com/2minkyulee/RwR": {
+    "date": "2026-12-24",
+    "shortlisted": false
+  },
+  "gh:ruili3/auro-rua": {
+    "date": "2026-12-24",
+    "shortlisted": true,
+    "url": "https://github.com/ruili3/auro-rua"
+  },
+  "url:https://github.com/ruili3/auro-rua": {
+    "date": "2026-12-24",
+    "shortlisted": true
+  },
+  "gh:PolyU-VCLab/VOVR": {
+    "date": "2026-12-24",
+    "shortlisted": false,
+    "url": "https://github.com/PolyU-VCLab/VOVR"
+  },
+  "url:https://github.com/PolyU-VCLab/VOVR": {
+    "date": "2026-12-24",
+    "shortlisted": false
+  },
+  "gh:yuhengliu02/scene-to-scene": {
+    "date": "2026-12-24",
+    "shortlisted": false,
+    "url": "https://github.com/yuhengliu02/scene-to-scene"
+  },
+  "url:https://github.com/yuhengliu02/scene-to-scene": {
+    "date": "2026-12-24",
+    "shortlisted": false
+  },
+  "gh:captain-robotics/mobile-manipulation-survey": {
+    "date": "2026-12-24",
+    "shortlisted": true,
+    "url": "https://github.com/captain-robotics/mobile-manipulation-survey"
+  },
+  "url:https://github.com/captain-robotics/mobile-manipulation-survey": {
+    "date": "2026-12-24",
+    "shortlisted": true
   }
 }
