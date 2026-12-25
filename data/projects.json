@@ -1,5 +1,262 @@
 [
   {
+    "item_id": "gh:PycKamil/skyfall",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-25",
+    "slug": "2026-12-25-gh-pyckamil-skyfall",
+    "permalink": "/projects/2026-12-25-gh-pyckamil-skyfall/",
+    "title": "PycKamil/skyfall — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands ",
+    "title_cn": "Skyfall: 基于 Gemma 与 Apple Core AI 的本地 macOS 操作 Agent",
+    "one_liner": "完全在 Mac 本地端侧运行的屏幕理解与自动操作 Computer-Use Agent",
+    "category": "AI与Agent",
+    "collection": "前沿 Agent 范式",
+    "archetype": "computer-use",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Swift",
+      "Apple Core AI",
+      "Gemma"
+    ],
+    "tags": [
+      "Computer-Use",
+      "macOS",
+      "Swift",
+      "Gemma",
+      "LiteRT-LM",
+      "Local-AI"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：提取 macOS 屏幕抓取与 CoreGraphics 模拟事件流，编写一个极简 Swift 命令行原型，将截屏送入本地轻量 VLM 进行坐标归一化预测并执行单步模拟点击。",
+      "前沿跨界进阶：将本地端侧动作决策暴露为 MCP (Model Context Protocol) 本地服务端，允许 Claude Desktop 等外部 Agent 在受控权限下直接调用 macOS 界面自动化能力。",
+      "真实场景延伸：改造为离线自动化评测与 UI 自动化回归测试工具，在完全断网的安全沙箱环境中自动遍历复杂软件工作流并捕获 UI 异常断言。"
+    ],
+    "learning_outcomes": [
+      "掌握使用 Swift 6 与 macOS 辅助功能 API（Accessibility Tree/CGEvent）进行屏幕控制的方法",
+      "掌握在 Apple Silicon (Neural Engine) 上通过 LiteRT-LM 部署本地多模态模型的工作流",
+      "理解本地端侧 VAD（Silero VAD）结合本地 STT 的低延迟语音指令捕获架构",
+      "学会构建包含用户确认拦截机制的 Safe Computer-Use Agent 决策回环"
+    ],
+    "hn_score": 2675,
+    "hn_comments": 46,
+    "hn_url": null,
+    "project_url": "https://github.com/PycKamil/skyfall",
+    "github_repo": "PycKamil/skyfall",
+    "github_stars": 2675
+  },
+  {
+    "item_id": "50991550",
+    "hn_id": 50991550,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-25",
+    "slug": "2026-12-25-hn-50991550-getting-started-with-open-models",
+    "permalink": "/projects/2026-12-25-hn-50991550-getting-started-with-open-models/",
+    "title": "Getting Started with Open Models",
+    "title_cn": "RustingStrata：纯 Rust 异构 MoE 大模型推理引擎",
+    "one_liner": "无需 C++ 与 ggml，用纯 Rust 与 CPU/GPU 并行卸载在消费级显卡上榨干超显存 MoE 模型性能",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "llm-inference",
+    "cool_factor": 4,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust",
+      "CUDA",
+      "Vulkan",
+      "GGUF"
+    ],
+    "tags": [
+      "Rust",
+      "CUDA",
+      "Vulkan",
+      "GGUF",
+      "MoE",
+      "Inference Engine"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：抽离 GGUF 二进制解析器与极简双专家 MoE 路由调度层，在 2-4 小时内编写一个纯 Rust CLI 原型，实现前两层在 GPU（通过 Vulkan/wgpu）与剩余层在 CPU（通过 Rayon 多线程）的并行流水线跑通最小矩阵前向。",
+      "前沿跨界进阶：结合 WebGPU 与轻量级 Agent 框架，将 RustingStrata 的核心计算算子编译为 WebAssembly/WebGPU 目标，在浏览器端或边缘网关配合 Model Context Protocol (MCP) 实现端侧 MoE 模型的工具调用与安全执行环境。",
+      "真实场景延伸：构建针对开发者工作站的代码补全本地 Copilot 引擎，利用 RustingStrata 驱动高量化级别的 Qwen/DeepSeek MoE 模型，通过内置的 Anthropic API 兼容层无缝挂载到 Claude Code 或 OpenCode 等编程 CLI 工具中，实现零云端泄露的极速低成本代码生成。"
+    ],
+    "learning_outcomes": [
+      "掌握 GGUF 格式二进制解析与张量内存映射（mmap）底层原理",
+      "深入理解混合专家模型（MoE）路由算法及 CPU/GPU 异构计算的重叠流水线优化",
+      "掌握纯 Rust 生态下 CUDA 与 Vulkan 算子编排与高性能并行调度",
+      "掌握投机采样（MTP Draft）与请求批处理（Batched Forwarding）提升端侧推理吞吐的技术实现"
+    ],
+    "hn_score": 732,
+    "hn_comments": 100,
+    "hn_url": "https://news.ycombinator.com/item?id=50991550",
+    "project_url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "github_repo": "RustingStudio/RustingStrata",
+    "github_stars": 1244
+  },
+  {
+    "item_id": "gh:TIGER-AI-Lab/WebsiteBench",
+    "sources": [
+      "HF Papers"
+    ],
+    "region": "global",
+    "date": "2026-12-25",
+    "slug": "2026-12-25-gh-tiger-ai-lab-websitebench",
+    "permalink": "/projects/2026-12-25-gh-tiger-ai-lab-websitebench/",
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration? (TIGER-AI-Lab/WebsiteBench)",
+    "title_cn": "WebsiteBench：基于浏览器黑盒探索的全栈网站逆向重构评测基准",
+    "one_liner": "让 AI Agent 仅通过浏览器自主探索黑盒网站，零源码逆向复刻出完整的全栈应用",
+    "category": "AI与Agent",
+    "collection": "前沿 Agent 范式",
+    "archetype": "agent-benchmark",
+    "cool_factor": 4,
+    "reproducibility": 4,
+    "teaching_value": 4,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "Browser Automation",
+      "LLM"
+    ],
+    "tags": [
+      "AI Agent",
+      "Reverse Engineering",
+      "Browser Automation",
+      "LLM Benchmark",
+      "Software Engineering"
+    ],
+    "remix_ideas": [
+      "**极简核心复刻（2-4小时）**：提取其测试范式，基于 Playwright 和轻量 LLM 搭建一个'单页面逆向代理'原型。给定一个开源 TodoMVC 或 HackerNews 静态页，Agent 仅通过抓取 DOM 结构与多步截图，尝试独立编写一个完全同构的前端页面并自动比对视觉相似度。",
+      "**前沿跨界进阶**：结合 **MCP (Model Context Protocol)** 协议与视觉大模型，设计一个'探索-记录-编码-验证'双 Agent 协同工作流。由 Exploration Agent 负责深度遍历状态机并沉淀状态转移图与交互断言，再交由 Coding Agent 在沙箱中分模块实现，显著缓解单 Agent 探索不足与过早停止的问题。",
+      "**真实场景延伸**：落地为**遗留系统无源码现代化重构流水线**。针对企业内文档丢失、源码过期的旧版内部管理工具，自动化驱动 Agent 遍历各层表单与业务流，逆向生成现代化前后端分离的标准化规范及可用的复刻原型代码。"
+    ],
+    "learning_outcomes": [
+      "理解长程黑盒探索 Agent 的任务建模方式与沙箱执行隔离机制",
+      "掌握全栈动态应用评测体系设计（视觉保真度、交互状态机与跨重启数据持久化验证）",
+      "掌握 Agent 在超长任务中的典型失败模式（Underexploration、Early Stopping）及对应调试优化思路"
+    ],
+    "hn_score": 199,
+    "hn_comments": 10,
+    "hn_url": null,
+    "project_url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+    "github_repo": "TIGER-AI-Lab/WebsiteBench",
+    "github_stars": 1202
+  },
+  {
+    "item_id": "51037202",
+    "hn_id": 51037202,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-25",
+    "slug": "2026-12-25-hn-51037202-buse-block-devices-in-userspace",
+    "permalink": "/projects/2026-12-25-hn-51037202-buse-block-devices-in-userspace/",
+    "title": "Show HN: BUSE – Block Devices in Userspace",
+    "title_cn": "BUSE：跨平台用户态块设备框架",
+    "one_liner": "类似 FUSE 的用户态块设备架构，用 Rust 统一 Linux、macOS 与 Windows 底层存储驱动与网络导出",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "block-device",
+    "cool_factor": 4,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust",
+      "Linux ublk",
+      "Virtual Disk API"
+    ],
+    "tags": [
+      "Rust",
+      "Storage",
+      "Linux ublk",
+      "Virtual Disk API",
+      "NBD",
+      "Operating Systems"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：提取内存后端（mem:）与 NBD 导出逻辑，用 Rust 编写一个 100 行左右的最小用户态 RAM 块设备服务器，使用系统标准 nbd-client 挂载并使用 mkfs 格式化测试，掌握块设备读写对齐与网络协议握手。",
+      "前沿跨界进阶：结合 MCP（Model Context Protocol）或 Agent 运行时，构建**智能体专属的自伸缩加密沙箱卷**，使 Agent 在隔离的虚拟块设备中执行不受信代码或编译任务，任务结束即刻生成快照并安全销毁。",
+      "真实场景延伸：落地到数字取证与混沌工程测试台，利用其加密与 Transforms 插件层构建**故障注入块设备（Chaos Block Device）**，在不损伤实体硬件的前提下模拟坏块、高延迟与分区损坏，自动化测试数据库或分布式存储系统的容灾恢复力。"
+    ],
+    "learning_outcomes": [
+      "掌握 Linux ublk 与现代内核用户态块设备驱动交互原理",
+      "理解分层抽象在块存储架构中的设计模式与 Rust Trait 建模",
+      "掌握 NBD（Network Block Device）协议标准与用户态网络挂载流程",
+      "学会如何在不崩溃内核的前提下安全构建、格式化和测试定制文件系统"
+    ],
+    "hn_score": 73,
+    "hn_comments": 35,
+    "hn_url": "https://news.ycombinator.com/item?id=51037202",
+    "project_url": "https://github.com/guilt/buse",
+    "github_repo": "guilt/buse",
+    "github_stars": 51
+  },
+  {
+    "item_id": "qb:82471ce7",
+    "sources": [
+      "量子位"
+    ],
+    "region": "cn",
+    "date": "2026-12-25",
+    "slug": "2026-12-25-cn-ai4s-personal-agent-fili",
+    "permalink": "/projects/2026-12-25-cn-ai4s-personal-agent-fili/",
+    "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+    "title_cn": "Fili与RSI4S-Bench：主动式科研智能体与自进化基准",
+    "one_liner": "串联干湿实验闭环的主动式科研Agent，首创AI4S递归自我改进评测基准",
+    "category": "AI与Agent",
+    "collection": "前沿 Agent 范式",
+    "archetype": "ai-science",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "LLM",
+      "Agent",
+      "AI4S"
+    ],
+    "tags": [
+      "AI4S",
+      "Agent",
+      "Recursive Self-Improvement",
+      "Scientific Computing",
+      "Python",
+      "Benchmark"
+    ],
+    "remix_ideas": [
+      "**极简核心复刻（2-4小时）**：抽离项目中最核心的'反馈-重写循环'，基于 Python 构建一个极简蛋白质逆折叠或分子特征优化的双 Agent 迭代沙箱。一个 Agent 编写并调整几何特征编码算法，另一个 Agent 执行评测并在残基恢复率（Residue Recovery）停滞时生成错误诊断，驱动主 Agent 动态修改自身 prompt 或调优脚本，跑通 3 轮自我递归进化的最小闭环原型。",
+      "**前沿跨界进阶**：结合 **MCP (Model Context Protocol)** 协议与本地小模型，将实验台设备和计算集群抽象为标准 MCP Server。由本地部署的轻量 Agent 负责常驻监控与科研长记忆检索，遇重度模拟时通过 MCP 动态向云端 HPC 或 E2Sci 平台提交并行计算任务，并在实验数据偏离预期时自动调用多模态模型对仪器亮度曲线或电泳图谱进行对齐核验。",
+      "**真实场景延伸**：落地到高校课题组的'全天候科研数字助教'。将其接入实验室 Git 仓库、电子实验记录本（ELN）与组会日志系统，当监测到新预印本论文发布时，主动比对课题组上季度因特定瓶颈而挂起的实验参数，生成包含'历史瓶颈比对、复现计算脚本草稿、差异指标预警'的组会研讨简报。"
+    ],
+    "learning_outcomes": [
+      "深入理解主动式科研 Agent（Personal Agent）的长程记忆管理与自主任务触发机制",
+      "掌握连接干实验（HPC计算沙箱）与湿实验（自动化实验设备）的数据回流与指标对齐架构",
+      "掌握递归自我改进（Recursive Self-Improvement, RSI）的评测设计方法与 L3/L4/L5 级别划分标准",
+      "学会搭建并运行 RSI4S-Bench，评估大语言模型在多轮科学探索中的自我反思与代码重写边界"
+    ],
+    "hn_score": 0,
+    "hn_comments": 0,
+    "hn_url": null,
+    "project_url": "https://www.qbitai.com/2026/12/519301.html",
+    "github_repo": "PKU-YuanGroup/RSI4S",
+    "github_stars": 38
+  },
+  {
     "item_id": "gh:TiElixir/blender-anything",
     "sources": [
       "GitHub"
