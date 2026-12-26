@@ -1,5 +1,254 @@
 [
   {
+    "item_id": "gh:fursonek/smooth",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-26",
+    "slug": "2026-12-26-gh-fursonek-smooth",
+    "permalink": "/projects/2026-12-26-gh-fursonek-smooth/",
+    "title": "fursonek/smooth — A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "title_cn": "Smooth: 纯 Rust 打造的 Windows 11 原生极简玻璃拟态 Shell 替代方案",
+    "one_liner": "抛弃臃肿 Webview 与后台服务，用原生 Rust 与 Windows 窗口合成器重构任务栏、动态岛与开始菜单",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "kernel-infra",
+    "cool_factor": 4,
+    "reproducibility": 4,
+    "teaching_value": 4,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust",
+      "Windows API"
+    ],
+    "tags": [
+      "Rust",
+      "Windows API",
+      "GUI",
+      "Desktop Shell",
+      "System Tuning"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：剥离复杂岛屿面板，仅用 Rust 与 winapi 打造一个单可执行文件的悬浮状态药丸，实现精准捕获当前系统多媒体音轨并实时渲染玻璃拟态声波动画，耗时约 2-4 小时即可跑通。",
+      "前沿跨界进阶：结合本地小参数模型（如通过 ONNX Runtime 接入轻量 LLM）或 MCP 协议，将中央药丸升级为全局上下文 Agent，支持自然语言解析（如快速输入‘明天下午开会’自动解析并接入日历系统）与智能剪贴板语义检索。",
+      "真实场景延伸：落地为专业工作站的高性能硬件监控与生产力浮窗，实时显示 GPU 显存利用率、深度学习训练任务进度以及代码提交状态，并支持将多屏窗口以轻量缩略图方式进行跨显示器拖拽排布。"
+    ],
+    "learning_outcomes": [
+      "掌握在 Rust 中安全调用 Windows API 与 WinRT 接口管理窗口生命周期的方法",
+      "理解 Windows 原生合成器（Compositor）的透明通道渲染与无闪烁动画管线原理",
+      "学会如何在不引入 Electron 等浏览器引擎的前提下设计高性能、高响应度的桌面 Shell 工具",
+      "掌握系统级事件监听机制（全局快捷键、剪贴板流水线、多媒体会话捕获）"
+    ],
+    "hn_score": 2963,
+    "hn_comments": 261,
+    "hn_url": null,
+    "project_url": "https://github.com/fursonek/smooth",
+    "github_repo": "fursonek/smooth",
+    "github_stars": 2963
+  },
+  {
+    "item_id": "gh:yushu-ing/MacOverseas",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-26",
+    "slug": "2026-12-26-gh-yushu-ing-macoverseas",
+    "permalink": "/projects/2026-12-26-gh-yushu-ing-macoverseas/",
+    "title": "yushu-ing/MacOverseas — 【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Ge",
+    "title_cn": "MacOverseas: 原生 macOS 跨区生态体检与 Siri 大模型解锁伴侣",
+    "one_liner": "免关闭 SIP 的原生 Swift 应用，一键跨区激活 Apple 生态与 Siri 大模型扩展",
+    "category": "开发工具与CLI",
+    "collection": "Vibe Coding 实战案例",
+    "archetype": "mcp-tool",
+    "cool_factor": 4,
+    "reproducibility": 4,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Swift",
+      "AppKit",
+      "Apple Silicon"
+    ],
+    "tags": [
+      "macOS",
+      "Swift",
+      "Apple Silicon",
+      "Apple Intelligence",
+      "AppKit",
+      "Siri LLM"
+    ],
+    "remix_ideas": [
+      "**极简核心复刻**：抽离其最核心的环境检测逻辑，构建一个 2-4 小时即可跑通的 macOS 原生 CLI 小工具，实现一键读取当前系统的 Apple 智能就绪状态、区域配置与网络环境体检报告。",
+      "**前沿跨界进阶**：结合 **MCP (Model Context Protocol)** 协议与本地推理引擎（如 MLX / Ollama），将 Siri 桥接层改造成本地 Agent 路由中心，支持根据上下文动态在云端 Claude 和本地 DeepSeek-R1 间智能切换分发。",
+      "**真实场景延伸**：落地为一个面向多区域开发者的 'macOS 环境多重身份切换器'，支持一键在开发海外 App Store 审核模式与国内日常开发模式间快速无损切换网络偏好、App Store 区域与系统本地化环境。"
+    ],
+    "learning_outcomes": [
+      "掌握 Swift 和 AppKit 原生桌面端应用的高效架构设计",
+      "深入理解 macOS 系统偏好设置、SIP 保护机制与区域检测底层原理",
+      "学会如何在不破坏系统安全策略的前提下实现系统服务的配置注入",
+      "探索 Siri 与外部 LLM（DeepSeek、Claude、OpenAI）的桥接整合方案"
+    ],
+    "hn_score": 1883,
+    "hn_comments": 11,
+    "hn_url": null,
+    "project_url": "https://github.com/yushu-ing/MacOverseas",
+    "github_repo": "yushu-ing/MacOverseas",
+    "github_stars": 1883
+  },
+  {
+    "item_id": "gh:AgentExams/RSIBench",
+    "sources": [
+      "HF Papers"
+    ],
+    "region": "global",
+    "date": "2026-12-26",
+    "slug": "2026-12-26-gh-agentexams-rsibench",
+    "permalink": "/projects/2026-12-26-gh-agentexams-rsibench/",
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses? (AgentExams/RSIBench)",
+    "title_cn": "RSIBench：让 AI Agent 递归自我进化运行框架的评测基准",
+    "one_liner": "评测大语言模型在权重冻结的前提下，能否通过重构自身的 Harness 代码实现真正的递归自我进化与能力泛化。",
+    "category": "AI与Agent",
+    "collection": "前沿 Agent 范式",
+    "archetype": "ai-science",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "AI Benchmarking",
+      "Recursive Self-Improvement"
+    ],
+    "tags": [
+      "Agent",
+      "RSI",
+      "Benchmarking",
+      "Python",
+      "Self-Improvement"
+    ],
+    "remix_ideas": [
+      "构建一个基于单个简易 Python 脚本的 2-4 小时最小核心闭环：给 Agent 提供一个仅有 50 行代码的极简 Harness（包含 System Prompt、重试机制和执行工具），让 Agent 解题后自动检查执行日志并尝试重写该脚本，若在 3 道基础题测试通过则替换旧代码。",
+      "将自重构范式与 MCP (Model Context Protocol) 及动态 Tool-use 进阶整合：让 Agent 在排错过程中动态编写、测试并热加载全新的 MCP 模块或运行时工具，使 Harness 具备工具接口级别的动态自我扩容能力。",
+      "面向真实工程效能场景开发 Harness 演化器：让代码生成 Agent 根据团队私有代码仓的 CI 报错模式和上下文习惯，自主微调公司专用的 Agent CLI 运行逻辑，实现符合特定团队规范的自适应工程助手。"
+    ],
+    "learning_outcomes": [
+      "深入掌握 Agent Harness 的核心机理及其如何约束与放大 LLM 的能力上限",
+      "理解递归自我改进（RSI）的评测闭环设计与防数据过拟合的留出集（Held-out）验证策略",
+      "掌握利用容器隔离技术搭建安全可靠的 Agent 动态代码执行与基准测试流水线"
+    ],
+    "hn_score": 101,
+    "hn_comments": 2,
+    "hn_url": null,
+    "project_url": "https://github.com/AgentExams/RSIBench",
+    "github_repo": "AgentExams/RSIBench",
+    "github_stars": 19
+  },
+  {
+    "item_id": "gh:suyoumo/3DGameAgentBench",
+    "sources": [
+      "HF Papers"
+    ],
+    "region": "global",
+    "date": "2026-12-26",
+    "slug": "2026-12-26-gh-suyoumo-3dgameagentbench",
+    "permalink": "/projects/2026-12-26-gh-suyoumo-3dgameagentbench/",
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements (suyoumo/3DGameAgentBench)",
+    "title_cn": "3DGameAgentBench: 动态需求演进下的 3D 游戏代码 Agent 评测基准",
+    "one_liner": "首个针对多轮需求增删改场景、自动化评测代码 Agent 构建浏览器 3D 游戏能力的动态基准",
+    "category": "AI与Agent",
+    "collection": "前沿 Agent 范式",
+    "archetype": "computer-use",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "LLM",
+      "3D Engine"
+    ],
+    "tags": [
+      "AgentBench",
+      "CodeGeneration",
+      "GameDev",
+      "LLM",
+      "AutomatedTesting"
+    ],
+    "remix_ideas": [
+      "【极简核心复刻】构建一个包含 2 轮对话的 2D 网页迷宫生成与自动化测试最小闭环：第一轮要求生成移动逻辑与宝箱计数，第二轮要求增加陷阱扣血机制，利用 Playwright 模拟按键并验证第二轮代码是否破坏了第一轮的计分与通关逻辑。",
+      "【前沿跨界进阶】结合 MCP（模型上下文协议）与多模态 VLM Agent，构建自动化 3D 场景巡检工具：Agent 自主操作游戏角色在 3D 虚拟空间内漫游，实时捕获 WebGPU 渲染帧与系统日志，通过多模态视觉模型判断碰撞体积穿模、物理引擎异常和交互提示缺失。",
+      "【真实场景延伸】将其测试范式迁移到前端敏捷开发与自动化回归系统中：建立需求变更状态追踪引擎，每当产品经理在 Linear 或 Jira 变更用户故事时，自动重构端到端 Playwright 测试套件，评估团队或辅助编程 Copilot 引入代码回归的风险指数。"
+    ],
+    "learning_outcomes": [
+      "掌握多轮对话代码 Agent 在长程软件演进中的评估范式与测试集构建思路",
+      "学会结合浏览器自动化（Chromium）实现无头游戏状态拦截、按键事件模拟与断言验证",
+      "理解动态需求变更管理（增量、修改、撤销）与自动化回归测试的映射逻辑"
+    ],
+    "hn_score": 100,
+    "hn_comments": 2,
+    "hn_url": null,
+    "project_url": "https://github.com/suyoumo/3DGameAgentBench",
+    "github_repo": "suyoumo/3DGameAgentBench",
+    "github_stars": 16
+  },
+  {
+    "item_id": "51051388",
+    "hn_id": 51051388,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-26",
+    "slug": "2026-12-26-hn-51051388-microsprite-pixel-art-editor-with-godot-phaser-e",
+    "permalink": "/projects/2026-12-26-hn-51051388-microsprite-pixel-art-editor-with-godot-phaser-e/",
+    "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+    "title_cn": "Microsprite: 结合 MCP 协议的浏览器像素动画编辑器",
+    "one_liner": "免安装的现代 Web 像素画创作工具，原生支持洋葱皮动画与 MCP 驱动的 AI 协作绘制",
+    "category": "创意可视化",
+    "collection": "创意可视化与仿真",
+    "archetype": "3d-creative",
+    "cool_factor": 4,
+    "reproducibility": 4,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "JavaScript",
+      "Canvas",
+      "MCP"
+    ],
+    "tags": [
+      "Canvas",
+      "MCP",
+      "PixelArt",
+      "GameDev",
+      "Phaser",
+      "Agent"
+    ],
+    "remix_ideas": [
+      "用 HTML5 Canvas 与原生 JavaScript 在 2 小时内实现一个 16x16 像素栅格编辑器原型，支持调色板拾色、铅笔/橡皮擦模式，并能直接输出一维 RGBA 数组和 Base64 PNG。",
+      "为像素画板暴露轻量级 MCP Server 接口，接入 Claude Desktop 或本地 Ollama 模型，让 Agent 可以调用 paint_pixel、fill_rect 等工具函数，根据自然语言提示在指定图层自动'刺绣式'生成 32x32 道具。",
+      "打造面向独立游戏开发者的 CI/CD 精灵图流水线：通过 Webhook 接收对话指令批量生成角色的 Idle 与 Walk 序列帧，结合 Phaser 渲染管线实现即时在线热重载预览并打包打包为 TexturePacker 格式。"
+    ],
+    "learning_outcomes": [
+      "掌握基于 HTML5 Canvas 的高精度栅格像素绘制、图层管理与洋葱皮渲染原理",
+      "学会如何为前端创意应用封装符合 MCP (Model Context Protocol) 规范的交互工具集",
+      "理解游戏开发中 Sprite Sheet (精灵表) 的序列帧数据结构与打包导出机制"
+    ],
+    "hn_score": 48,
+    "hn_comments": 13,
+    "hn_url": "https://news.ycombinator.com/item?id=51051388",
+    "project_url": "https://microsprite.com/",
+    "github_repo": "aseprite/aseprite",
+    "github_stars": 41816
+  },
+  {
     "item_id": "gh:PycKamil/skyfall",
     "sources": [
       "GitHub"

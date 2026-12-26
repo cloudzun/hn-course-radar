@@ -299,6 +299,11 @@
     "shortlisted": false,
     "url": "https://adam.am/saysans"
   },
+  "51034656": {
+    "date": "2026-12-26",
+    "shortlisted": false,
+    "url": "https://wikimile.com/"
+  },
   "51035998": {
     "date": "2026-12-25",
     "shortlisted": false,
@@ -308,6 +313,41 @@
     "date": "2026-12-25",
     "shortlisted": true,
     "url": "https://github.com/guilt/buse"
+  },
+  "51048456": {
+    "date": "2026-12-26",
+    "shortlisted": false,
+    "url": "https://pixelart.studio/"
+  },
+  "51049676": {
+    "date": "2026-12-26",
+    "shortlisted": false,
+    "url": "https://github.com/cl3m/swift-native"
+  },
+  "51051252": {
+    "date": "2026-12-26",
+    "shortlisted": false,
+    "url": "https://rejigged.app/"
+  },
+  "51051388": {
+    "date": "2026-12-26",
+    "shortlisted": true,
+    "url": "https://microsprite.com/"
+  },
+  "51051509": {
+    "date": "2026-12-26",
+    "shortlisted": false,
+    "url": "https://github.com/ErikHellman/kiri"
+  },
+  "51051890": {
+    "date": "2026-12-26",
+    "shortlisted": false,
+    "url": "https://github.com/italianconcerto/roguelm"
+  },
+  "51052051": {
+    "date": "2026-12-26",
+    "shortlisted": false,
+    "url": "https://freenet.org/about/news/freenet-1-0"
   },
   "gh:walidboulanouar/freefall": {
     "date": "2026-12-18",
@@ -1206,5 +1246,109 @@
   "url:https://qbitai.com/2026/12/519301.html": {
     "date": "2026-12-25",
     "shortlisted": true
+  },
+  "url:https://freenet.org/about/news/freenet-1-0": {
+    "date": "2026-12-26",
+    "shortlisted": false
+  },
+  "gh:yetone/alma": {
+    "date": "2026-12-26",
+    "shortlisted": false,
+    "url": "https://github.com/yetone/alma"
+  },
+  "url:https://github.com/yetone/alma": {
+    "date": "2026-12-26",
+    "shortlisted": false
+  },
+  "gh:fursonek/smooth": {
+    "date": "2026-12-26",
+    "shortlisted": true,
+    "url": "https://github.com/fursonek/smooth"
+  },
+  "url:https://github.com/fursonek/smooth": {
+    "date": "2026-12-26",
+    "shortlisted": true
+  },
+  "gh:yushu-ing/MacOverseas": {
+    "date": "2026-12-26",
+    "shortlisted": true,
+    "url": "https://github.com/yushu-ing/MacOverseas"
+  },
+  "url:https://github.com/yushu-ing/MacOverseas": {
+    "date": "2026-12-26",
+    "shortlisted": true
+  },
+  "url:https://wikimile.com/": {
+    "date": "2026-12-26",
+    "shortlisted": false
+  },
+  "url:https://pixelart.studio/": {
+    "date": "2026-12-26",
+    "shortlisted": false
+  },
+  "url:https://rejigged.app/": {
+    "date": "2026-12-26",
+    "shortlisted": false
+  },
+  "url:https://github.com/italianconcerto/roguelm": {
+    "date": "2026-12-26",
+    "shortlisted": false
+  },
+  "url:https://github.com/ErikHellman/kiri": {
+    "date": "2026-12-26",
+    "shortlisted": false
+  },
+  "url:https://microsprite.com/": {
+    "date": "2026-12-26",
+    "shortlisted": true
+  },
+  "url:https://github.com/cl3m/swift-native": {
+    "date": "2026-12-26",
+    "shortlisted": false
+  },
+  "gh:AgentExams/RSIBench": {
+    "date": "2026-12-26",
+    "shortlisted": true,
+    "url": "https://github.com/AgentExams/RSIBench"
+  },
+  "url:https://github.com/AgentExams/RSIBench": {
+    "date": "2026-12-26",
+    "shortlisted": true
+  },
+  "gh:suyoumo/3DGameAgentBench": {
+    "date": "2026-12-26",
+    "shortlisted": true,
+    "url": "https://github.com/suyoumo/3DGameAgentBench"
+  },
+  "url:https://github.com/suyoumo/3DGameAgentBench": {
+    "date": "2026-12-26",
+    "shortlisted": true
+  },
+  "gh:biuboomc/Multivac-RSI": {
+    "date": "2026-12-26",
+    "shortlisted": false,
+    "url": "https://github.com/biuboomc/Multivac-RSI"
+  },
+  "url:https://github.com/biuboomc/Multivac-RSI": {
+    "date": "2026-12-26",
+    "shortlisted": false
+  },
+  "gh:Enderfga/PixRenderer": {
+    "date": "2026-12-26",
+    "shortlisted": false,
+    "url": "https://github.com/Enderfga/PixRenderer"
+  },
+  "url:https://github.com/Enderfga/PixRenderer": {
+    "date": "2026-12-26",
+    "shortlisted": false
+  },
+  "gh:VVeiCao/RetakeBench": {
+    "date": "2026-12-26",
+    "shortlisted": false,
+    "url": "https://github.com/VVeiCao/RetakeBench"
+  },
+  "url:https://github.com/VVeiCao/RetakeBench": {
+    "date": "2026-12-26",
+    "shortlisted": false
   }
 }
