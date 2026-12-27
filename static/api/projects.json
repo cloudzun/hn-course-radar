@@ -1,5 +1,263 @@
 [
   {
+    "item_id": "gh:context-dot-dev/blood-browser",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-27",
+    "slug": "2026-12-27-gh-context-dot-dev-blood-browser",
+    "permalink": "/projects/2026-12-27-gh-context-dot-dev-blood-browser/",
+    "title": "context-dot-dev/blood-browser — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright,",
+    "title_cn": "Blood Browser：从零自研的 26MB 极简无头浏览器",
+    "one_liner": "彻底摒弃 Chromium 依赖，用 Blood 语言从零构建的单文件极简无头浏览器及 CDP 自动化引擎",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "headless-browser",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "JavaScript",
+      "CDP",
+      "Playwright",
+      "MCP"
+    ],
+    "tags": [
+      "HeadlessBrowser",
+      "CDP",
+      "Playwright",
+      "MCP",
+      "BrowserEngine",
+      "WebScraping"
+    ],
+    "remix_ideas": [
+      "最小原型复刻：抽离 CDP 协议通信与极简 HTML/Markdown 转换链路，编写一个 2-4 小时即可跑通的轻量级 CDP 虚拟服务端，支持通过 Playwright 发送指令并提取网页文本内容。",
+      "前沿跨界进阶：将 Blood Browser 作为 Agent 本地运行时的专用执行节点，结合 MCP 协议与本地小语言模型，实现完全运行在边缘设备上的低功耗、低时延自主 Web 浏览与摘要 Agent。",
+      "真实场景延伸：部署在无冷启动延迟的 Serverless/FaaS 环境中，替代传统数十兆至百兆镜像的抓取服务，构建低成本的大规模网页 Markdown 数据集自动化提取流水线。"
+    ],
+    "learning_outcomes": [
+      "深入理解无头浏览器核心工作机制与 CDP 协议通信原理",
+      "掌握摆脱重量级 Blink/Chromium 依赖构建轻量解析与自动化工具链的设计思路",
+      "掌握将无头浏览器桥接到 MCP 协议以赋能 Agent 外部感知的方法"
+    ],
+    "hn_score": 2123,
+    "hn_comments": 151,
+    "hn_url": null,
+    "project_url": "https://github.com/context-dot-dev/blood-browser",
+    "github_repo": "context-dot-dev/blood-browser",
+    "github_stars": 2123
+  },
+  {
+    "item_id": "gh:Sujalx77/Rustyrar",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-27",
+    "slug": "2026-12-27-gh-sujalx77-rustyrar",
+    "permalink": "/projects/2026-12-27-gh-sujalx77-rustyrar/",
+    "title": "Sujalx77/Rustyrar — Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
+    "title_cn": "RustyRAR：基于 Rust 与 Tauri v2 的极速多线程归档管理器",
+    "one_liner": "用 Rust 与 Tauri v2 打造的高性能、内存安全且支持多线程并行的桌面压缩解压工具",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "desktop-tools",
+    "cool_factor": 4,
+    "reproducibility": 4,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust",
+      "Tauri",
+      "GPUI"
+    ],
+    "tags": [
+      "Rust",
+      "Tauri",
+      "DesktopApp",
+      "Compression",
+      "Rayon",
+      "SystemsProgramming"
+    ],
+    "remix_ideas": [
+      "【极简核心复刻】构建一个 2-4 小时的轻量 CLI 归档加速工具：使用 Rust + Rayon 实现并行的多文件 TAR/ZIP 打包解压最小原型，对比单线程 I/O 与多线程缓冲流的吞吐瓶颈。",
+      "【前沿跨界进阶】接入 MCP 协议与本地小模型（LLM）：让归档管理器具备智能内容检索能力，在解压前通过 MCP 暴露归档内部元数据与文本预览，由本地 Agent 自动分析压缩包结构并执行条件化解压。",
+      "【真实场景延伸】构建开发团队专属的快速解构调试器：针对大型 Monorepo 构建产物或游戏资产（如数十 GB 的打包文件），利用多线程分块解压与校验机制，加速 CI/CD 流水线中的制品提取环节。"
+    ],
+    "learning_outcomes": [
+      "掌握 Tauri v2 架构体系及其与 Rust 高效 IPC 交互的实现机制",
+      "深入理解 Rayon 多线程数据并行流与 Zstandard/ZIP 缓冲 I/O 优化技巧",
+      "掌握 AES-256 加密归档文件的解析与构建原理",
+      "学习系统级桌面应用向 Windows Explorer 注册右键上下文菜单的系统集成工程实践"
+    ],
+    "hn_score": 993,
+    "hn_comments": 6,
+    "hn_url": null,
+    "project_url": "https://github.com/Sujalx77/Rustyrar",
+    "github_repo": "Sujalx77/Rustyrar",
+    "github_stars": 993
+  },
+  {
+    "item_id": "51059526",
+    "hn_id": 51059526,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-27",
+    "slug": "2026-12-27-hn-51059526-touch-screens-for-home-assistant-esphome-lvgl",
+    "permalink": "/projects/2026-12-27-hn-51059526-touch-screens-for-home-assistant-esphome-lvgl/",
+    "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+    "title_cn": "Tessera：面向 Home Assistant 的 ESP32 触控屏低代码可视化设计器",
+    "one_liner": "告别繁琐的 YAML 与 MQTT，通过直观的拖拽编辑器为廉价 ESP32 触控板快速打造高颜值的智能家居控制中枢",
+    "category": "Web交互应用",
+    "collection": "创意可视化与仿真",
+    "archetype": "iot-ui",
+    "cool_factor": 4,
+    "reproducibility": 4,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "3-5 小时",
+    "tech_stack": [
+      "Python",
+      "ESPHome",
+      "ESP32",
+      "LVGL"
+    ],
+    "tags": [
+      "ESP32",
+      "Home Assistant",
+      "LVGL",
+      "ESPHome",
+      "IoT",
+      "Embedded UI"
+    ],
+    "remix_ideas": [
+      "CYD 极简温控/开关桌面卡片：使用 2.8 寸 CYD（ESP32-2432S028R）开发板，抽离出最小 LVGL 交互内核与 ESPHome 状态同步代码，在 2-4 小时内完成一块可调节房间色温并展示温湿度的桌面交互小模块。",
+      "MCP 与本地小模型驱动的动态情景看板：通过 MCP 协议使上位机 Agent 能够根据当前日程、环境光与活动状态，动态向 ESP32 推送定制化的 LVGL 页面布局或个性化快捷操作卡片，实现按需生成界面的智能交互终端。",
+      "工业仪器或实验室边缘环境监视盒：结合 Waveshare 或 Guition 大尺寸触摸面板，将 Tessera 的可视化映射能力扩展到 MQTT/Modbus 工业传感器监测，打造低成本、可壁挂的离线可视化边缘设备状态大屏。"
+    ],
+    "learning_outcomes": [
+      "理解 ESPHome 与嵌入式图形库 LVGL 的状态双向绑定原理",
+      "掌握 Home Assistant 实体与外置 ESP32 硬件触控中枢的快速联动",
+      "学习低代码图形编辑器如何转换为嵌入式 UI 描述与固件部署流程",
+      "熟悉 CYD 及各主流 ESP32 触摸屏幕的引脚定义与驱动适配思路"
+    ],
+    "hn_score": 225,
+    "hn_comments": 63,
+    "hn_url": "https://news.ycombinator.com/item?id=51059526",
+    "project_url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "github_repo": "MaxGramser/homeassistant_espscreen",
+    "github_stars": 1992
+  },
+  {
+    "item_id": "51052680",
+    "hn_id": 51052680,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-27",
+    "slug": "2026-12-27-hn-51052680-project-skymetal-incrementally-porting-bazel-fro",
+    "permalink": "/projects/2026-12-27-hn-51052680-project-skymetal-incrementally-porting-bazel-fro/",
+    "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+    "title_cn": "Skymetal 计划：Bazel 核心由 Java 向 Rust 的渐进式重写工程",
+    "one_liner": "Bazel 告别 JVM 内存瓶颈，开启向 Rust 渐进式移植的系统级重构方案",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "systems-lang",
+    "cool_factor": 5,
+    "reproducibility": 3,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Java",
+      "Rust",
+      "Bazel"
+    ],
+    "tags": [
+      "Bazel",
+      "Rust",
+      "Java",
+      "Systems Architecture",
+      "Build Systems",
+      "Compiler"
+    ],
+    "remix_ideas": [
+      "微型内存化计算图内核复刻：剥离 Bazel 复杂的规则系统，用 Rust 编写一个仅包含 300 行的核心并发 DAG 拓扑解析与执行引擎，对比纯 Java 版本的常驻内存开销与多线程调度延迟。",
+      "基于本地推理与静态分析的自动化跨语言桥接 Agent：构建基于 Agent 的自动化重构辅助流水线，扫描 Java 原生数据类，利用 AST 解析自动生成 zero-copy 内存布局的 Rust FFI 绑定胶水代码及单元测试集。",
+      "自研轻量级离线跨平台构建追踪分析工具：针对企业级 Monorepo，基于 Rust 编写一个可嵌入 CI/CD 流程的高性能 Trace 解析组件，无 GC 开销地实时计算超大型构建过程中依赖图热点与内存占用分布。"
+    ],
+    "learning_outcomes": [
+      "洞察工业级单体仓构建系统的底层内存瓶颈与 JVM GC 的权衡局限",
+      "掌握超大规模现存软件工程在不停服、不破坏兼容性前提下的渐进式重写与双堆过渡策略",
+      "理解大规模并发 DAG 调度中 Rust 所有权模型相较于 C++ 与 GC 语言的安全与性能优势"
+    ],
+    "hn_score": 124,
+    "hn_comments": 23,
+    "hn_url": "https://news.ycombinator.com/item?id=51052680",
+    "project_url": "https://github.com/bazelbuild/bazel/issues/32824",
+    "github_repo": "bazelbuild/bazel",
+    "github_stars": 26250
+  },
+  {
+    "item_id": "51050915",
+    "hn_id": 51050915,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-27",
+    "slug": "2026-12-27-hn-51050915-full-weights-deepseek-v4-1-flash-2x-m5-ultra-256",
+    "permalink": "/projects/2026-12-27-hn-51050915-full-weights-deepseek-v4-1-flash-2x-m5-ultra-256/",
+    "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+    "title_cn": "Leo：基于双 Mac Studio 的双机张量并行推理引擎",
+    "one_liner": "利用 Thunderbolt 5 RDMA 与自定义 Metal 算子，在两台 Mac Studio 上以张量并行全权重驱动 DeepSeek 大模型",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "llm-infra",
+    "cool_factor": 5,
+    "reproducibility": 3,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust",
+      "Tensor Parallel",
+      "RDMA"
+    ],
+    "tags": [
+      "Rust",
+      "Metal",
+      "MLX",
+      "Tensor Parallel",
+      "RDMA",
+      "LLM Inference"
+    ],
+    "remix_ideas": [
+      "在双 Mac Mini 或 MacBook Pro 上通过雷电网络搭建最小通信原型，使用 Rust 编写基础的跨节点 All-Reduce 算子与单层 MLP 切分推理，在 2-4 小时内验证 Apple Silicon 双机张量并行的通信开销与延迟基线。",
+      "将该分布式引擎接入 MCP（Model Context Protocol）工具调用协议，并引入针对长上下文的 KV-Cache 跨节点分级卸载机制（从统一内存到高速 NVMe SSD），构建具备百万级上下文理解的私有本地 Agent 推理中枢。",
+      "结合科研实验室或高端工作室场景，将其打造成桌面级私有代码审查与复杂物理/医学推理的边缘高算力服务集群，替代昂贵的高功耗 GPU 云服务器出租方案。"
+    ],
+    "learning_outcomes": [
+      "掌握在 Apple Silicon 统一内存架构下利用 Metal 编写定制化高性能 GPU 算子的方法",
+      "理解跨物理节点利用高速雷电通道实现张量并行（Tensor Parallel）与通信同步的机制",
+      "深入掌握推测解码（Speculative Decoding）算法在大模型端到端推理中的工程化加速实践",
+      "学会用 Rust 封装底层 MLX 运行时并构建低延迟、高并发的生产级推理 Web 服务"
+    ],
+    "hn_score": 44,
+    "hn_comments": 8,
+    "hn_url": "https://news.ycombinator.com/item?id=51050915",
+    "project_url": "https://github.com/cr0sh/leo-public",
+    "github_repo": "cr0sh/leo-public",
+    "github_stars": 17
+  },
+  {
     "item_id": "gh:fursonek/smooth",
     "sources": [
       "GitHub"

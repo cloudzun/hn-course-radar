@@ -324,6 +324,11 @@
     "shortlisted": false,
     "url": "https://github.com/cl3m/swift-native"
   },
+  "51050915": {
+    "date": "2026-12-27",
+    "shortlisted": true,
+    "url": "https://github.com/cr0sh/leo-public"
+  },
   "51051252": {
     "date": "2026-12-26",
     "shortlisted": false,
@@ -348,6 +353,21 @@
     "date": "2026-12-26",
     "shortlisted": false,
     "url": "https://freenet.org/about/news/freenet-1-0"
+  },
+  "51052680": {
+    "date": "2026-12-27",
+    "shortlisted": true,
+    "url": "https://github.com/bazelbuild/bazel/issues/32824"
+  },
+  "51059526": {
+    "date": "2026-12-27",
+    "shortlisted": true,
+    "url": "https://github.com/MaxGramser/homeassistant_espscreen"
+  },
+  "51061284": {
+    "date": "2026-12-27",
+    "shortlisted": false,
+    "url": "https://last-page-game.vercel.app/"
   },
   "gh:walidboulanouar/freefall": {
     "date": "2026-12-18",
@@ -1350,5 +1370,48 @@
   "url:https://github.com/VVeiCao/RetakeBench": {
     "date": "2026-12-26",
     "shortlisted": false
+  },
+  "gh:context-dot-dev/blood-browser": {
+    "date": "2026-12-27",
+    "shortlisted": true,
+    "url": "https://github.com/context-dot-dev/blood-browser"
+  },
+  "url:https://github.com/context-dot-dev/blood-browser": {
+    "date": "2026-12-27",
+    "shortlisted": true
+  },
+  "gh:Sujalx77/Rustyrar": {
+    "date": "2026-12-27",
+    "shortlisted": true,
+    "url": "https://github.com/Sujalx77/Rustyrar"
+  },
+  "url:https://github.com/Sujalx77/Rustyrar": {
+    "date": "2026-12-27",
+    "shortlisted": true
+  },
+  "gh:vunokfertoas/codex-jailbreak": {
+    "date": "2026-12-27",
+    "shortlisted": false,
+    "url": "https://github.com/vunokfertoas/codex-jailbreak"
+  },
+  "url:https://github.com/vunokfertoas/codex-jailbreak": {
+    "date": "2026-12-27",
+    "shortlisted": false
+  },
+  "url:https://github.com/MaxGramser/homeassistant_espscreen": {
+    "date": "2026-12-27",
+    "shortlisted": true
+  },
+  "url:https://github.com/cr0sh/leo-public": {
+    "date": "2026-12-27",
+    "shortlisted": true
+  },
+  "url:https://last-page-game.vercel.app/": {
+    "date": "2026-12-27",
+    "shortlisted": false
+  },
+  "url:https://github.com/bazelbuild/bazel/issues/32824": {
+    "date": "2026-12-27",
+    "shortlisted": true
   }
 }
