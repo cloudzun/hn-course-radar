@@ -284,6 +284,11 @@
     "shortlisted": true,
     "url": "https://github.com/erfanzar/inferrex"
   },
+  "51023882": {
+    "date": "2026-12-28",
+    "shortlisted": false,
+    "url": "https://youtube.com/watch?v=C0heNYbhG3s"
+  },
   "51026332": {
     "date": "2026-12-24",
     "shortlisted": false,
@@ -308,6 +313,11 @@
     "date": "2026-12-25",
     "shortlisted": false,
     "url": "https://mackgrenfell.com/berlin-wall"
+  },
+  "51036693": {
+    "date": "2026-12-28",
+    "shortlisted": true,
+    "url": "https://github.com/LewisOrton/tailremote"
   },
   "51037202": {
     "date": "2026-12-25",
@@ -368,6 +378,16 @@
     "date": "2026-12-27",
     "shortlisted": false,
     "url": "https://last-page-game.vercel.app/"
+  },
+  "51069573": {
+    "date": "2026-12-28",
+    "shortlisted": true,
+    "url": "https://github.com/zhengnanli/round-gauge"
+  },
+  "51073734": {
+    "date": "2026-12-28",
+    "shortlisted": false,
+    "url": "https://tinyapps.org/"
   },
   "gh:walidboulanouar/freefall": {
     "date": "2026-12-18",
@@ -1412,6 +1432,49 @@
   },
   "url:https://github.com/bazelbuild/bazel/issues/32824": {
     "date": "2026-12-27",
+    "shortlisted": true
+  },
+  "gh:superdesk-one/superdesk": {
+    "date": "2026-12-28",
+    "shortlisted": false,
+    "url": "https://github.com/superdesk-one/superdesk"
+  },
+  "url:https://github.com/superdesk-one/superdesk": {
+    "date": "2026-12-28",
+    "shortlisted": false
+  },
+  "gh:rysana-os/ftlc": {
+    "date": "2026-12-28",
+    "shortlisted": false,
+    "url": "https://github.com/rysana-os/ftlc"
+  },
+  "url:https://github.com/rysana-os/ftlc": {
+    "date": "2026-12-28",
+    "shortlisted": false
+  },
+  "url:https://tinyapps.org/": {
+    "date": "2026-12-28",
+    "shortlisted": false
+  },
+  "url:https://github.com/zhengnanli/round-gauge": {
+    "date": "2026-12-28",
+    "shortlisted": true
+  },
+  "url:https://youtube.com/watch?v=C0heNYbhG3s": {
+    "date": "2026-12-28",
+    "shortlisted": false
+  },
+  "url:https://github.com/LewisOrton/tailremote": {
+    "date": "2026-12-28",
+    "shortlisted": true
+  },
+  "gh:iPPLab/WAM-vs-VLA": {
+    "date": "2026-12-28",
+    "shortlisted": true,
+    "url": "https://github.com/iPPLab/WAM-vs-VLA"
+  },
+  "url:https://github.com/iPPLab/WAM-vs-VLA": {
+    "date": "2026-12-28",
     "shortlisted": true
   }
 }
