@@ -369,6 +369,11 @@
     "shortlisted": true,
     "url": "https://github.com/bazelbuild/bazel/issues/32824"
   },
+  "51055323": {
+    "date": "2026-12-29",
+    "shortlisted": false,
+    "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones"
+  },
   "51059526": {
     "date": "2026-12-27",
     "shortlisted": true,
@@ -388,6 +393,26 @@
     "date": "2026-12-28",
     "shortlisted": false,
     "url": "https://tinyapps.org/"
+  },
+  "51090336": {
+    "date": "2026-12-29",
+    "shortlisted": true,
+    "url": "https://github.com/fournarin/claymation"
+  },
+  "51093827": {
+    "date": "2026-12-29",
+    "shortlisted": false,
+    "url": "https://yacht-simulator.up.railway.app/"
+  },
+  "51093851": {
+    "date": "2026-12-29",
+    "shortlisted": false,
+    "url": "https://github.com/LayoutXML/Umber-Finch-check"
+  },
+  "51094636": {
+    "date": "2026-12-29",
+    "shortlisted": true,
+    "url": "https://github.com/facebookresearch/stem-fission"
   },
   "gh:walidboulanouar/freefall": {
     "date": "2026-12-18",
@@ -1476,5 +1501,79 @@
   "url:https://github.com/iPPLab/WAM-vs-VLA": {
     "date": "2026-12-28",
     "shortlisted": true
+  },
+  "url:https://github.com/LayoutXML/Umber-Finch-check": {
+    "date": "2026-12-29",
+    "shortlisted": false
+  },
+  "url:https://github.com/fournarin/claymation": {
+    "date": "2026-12-29",
+    "shortlisted": true
+  },
+  "gh:pingdotgg/t3os": {
+    "date": "2026-12-29",
+    "shortlisted": true,
+    "url": "https://github.com/pingdotgg/t3os"
+  },
+  "url:https://github.com/pingdotgg/t3os": {
+    "date": "2026-12-29",
+    "shortlisted": true
+  },
+  "gh:erfanzar/inferrax": {
+    "date": "2026-12-29",
+    "shortlisted": true,
+    "url": "https://github.com/erfanzar/inferrax"
+  },
+  "url:https://github.com/erfanzar/inferrax": {
+    "date": "2026-12-29",
+    "shortlisted": true
+  },
+  "url:https://github.com/facebookresearch/stem-fission": {
+    "date": "2026-12-29",
+    "shortlisted": true
+  },
+  "url:https://yacht-simulator.up.railway.app/": {
+    "date": "2026-12-29",
+    "shortlisted": false
+  },
+  "url:https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones": {
+    "date": "2026-12-29",
+    "shortlisted": false
+  },
+  "gh:H-EmbodVis/Uspace": {
+    "date": "2026-12-29",
+    "shortlisted": true,
+    "url": "https://github.com/H-EmbodVis/Uspace"
+  },
+  "url:https://github.com/H-EmbodVis/Uspace": {
+    "date": "2026-12-29",
+    "shortlisted": true
+  },
+  "gh:AMAP-ML/ASM": {
+    "date": "2026-12-29",
+    "shortlisted": false,
+    "url": "https://github.com/AMAP-ML/ASM"
+  },
+  "url:https://github.com/AMAP-ML/ASM": {
+    "date": "2026-12-29",
+    "shortlisted": false
+  },
+  "gh:uiuc-focal-lab/steergen": {
+    "date": "2026-12-29",
+    "shortlisted": false,
+    "url": "https://github.com/uiuc-focal-lab/steergen"
+  },
+  "url:https://github.com/uiuc-focal-lab/steergen": {
+    "date": "2026-12-29",
+    "shortlisted": false
+  },
+  "gh:FreedomIntelligence/NumericBridge": {
+    "date": "2026-12-29",
+    "shortlisted": false,
+    "url": "https://github.com/FreedomIntelligence/NumericBridge"
+  },
+  "url:https://github.com/FreedomIntelligence/NumericBridge": {
+    "date": "2026-12-29",
+    "shortlisted": false
   }
 }

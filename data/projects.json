@@ -1,5 +1,263 @@
 [
   {
+    "item_id": "gh:pingdotgg/t3os",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-29",
+    "slug": "2026-12-29-gh-pingdotgg-t3os",
+    "permalink": "/projects/2026-12-29-gh-pingdotgg-t3os/",
+    "title": "pingdotgg/t3os — An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+    "title_cn": "t3os：专为 AI Agent 量身定制的无头操作系统与集群底座",
+    "one_liner": "撕掉人机交互枷锁，将闲置迷你主机改造成无需 sudo、零权限阻碍的 Agent 专属计算节点",
+    "category": "AI与Agent",
+    "collection": "前沿 Agent 范式",
+    "archetype": "computer-use",
+    "cool_factor": 5,
+    "reproducibility": 3,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "4-8 小时",
+    "tech_stack": [
+      "Python",
+      "AI Agents",
+      "Docker/Mini-PC"
+    ],
+    "tags": [
+      "AI-Agents",
+      "Computer-Use",
+      "Self-Hosted",
+      "Homelab",
+      "Linux",
+      "Python"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：使用轻量级 Docker 或 Multipass 构建一个 2 小时可用的 Agent-Ready 沙箱模板，预配置无密码免 sudo、Xvfb 虚拟屏幕截图环境和常用 CLI，模拟 t3os 的无摩擦执行体验。",
+      "前沿跨界进阶：结合 MCP（Model Context Protocol）协议与本地轻量级多模态模型，为 t3os 节点开发标准 MCP Host 服务，让主控 Agent 能随时调度该节点进行底层系统状态探测、无阻碍浏览器渲染与自动化自愈维护。",
+      "真实场景延伸：构建个人专属的 Mini-PC Agent 农场，实现多 Agent 长期并行跑 CI/CD 修复任务、定时爬虫数据清洗与本地开源代码仓库自动重构，打造完全自托管的高算力吞吐代码工坊。"
+    ],
+    "learning_outcomes": [
+      "理解面向 AI Agent 与面向人类用户的操作系统设计哲学差异与权限模型重构",
+      "掌握无头环境（Headless）下为 Computer-Use Agent 搭建自动化执行与截图观测环境的方法",
+      "学会将闲置硬件配置为高容错、自给自足的 Agent 专属执行节点与集群基础设施"
+    ],
+    "hn_score": 1775,
+    "hn_comments": 100,
+    "hn_url": null,
+    "project_url": "https://github.com/pingdotgg/t3os",
+    "github_repo": "pingdotgg/t3os",
+    "github_stars": 1775
+  },
+  {
+    "item_id": "gh:erfanzar/inferrax",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-29",
+    "slug": "2026-12-29-gh-erfanzar-inferrax",
+    "permalink": "/projects/2026-12-29-gh-erfanzar-inferrax/",
+    "title": "erfanzar/inferrax — Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B",
+    "title_cn": "Inferrax：基于 Rust 与 Metal 4.1 的 Apple Silicon 原生大模型推理与服务引擎",
+    "one_liner": "脱离 Python 与 llama.cpp 依赖，在 Mac 上用原生 Rust 与 Metal 高速跑通 95B MoE 模型的轻量推理引擎",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "kernel-infra",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust",
+      "Metal",
+      "Apple Silicon",
+      "MoE"
+    ],
+    "tags": [
+      "Rust",
+      "Metal",
+      "Apple Silicon",
+      "MoE",
+      "LLM Inference",
+      "GPU Systems"
+    ],
+    "remix_ideas": [
+      "抽离最小 Metal 矩阵加速内核：剥离网络服务与高级量化逻辑，实现一个在 2-4 小时内可上手的 Rust + Metal 最小原型，演示如何通过 Rust objc/metal binding 调用 Apple GPU 的 simdgroup_matrix 算子完成一个极简 Transformer 层的前向推理。",
+      "端侧本地 Agent 与 MCP 引擎服务：基于其提供的 OpenAI/Anthropic 兼容接口，将 Inferrax 封装为即插即用的本地模型提供层，与 Model Context Protocol (MCP) 服务器打通，构建完全在离线 Mac 上运行且具备长上下文 SSD 缓存检索的私密代码审查 Agent。",
+      "混合端云分流与边缘投机推理实验：利用其极低内存占用的投机采样结构（DFlash2/DSpark），在本地 Mac 运行超轻量 Drafter 模型产出草稿 Token，将验证步或困难分支按需分发到云端或高显存集群，验证端云协同下的极致推理吞吐。"
+    ],
+    "learning_outcomes": [
+      "掌握使用 Rust 与 Metal API 直接进行 Apple Silicon GPU 异构编程与底层算子调度",
+      "理解 MoE 稀疏激活模型在统一内存架构（UMA）下的低显存/低内存足迹优化策略",
+      "掌握投机采样（Speculative Decoding，如 DFlash2、MTP）的实现原理及其在推理加速中的实践",
+      "学会设计 Prefix KV Cache 的落盘与复用机制，解决长提示词多次重计算的高时延与内存占用问题"
+    ],
+    "hn_score": 1059,
+    "hn_comments": 21,
+    "hn_url": null,
+    "project_url": "https://github.com/erfanzar/inferrax",
+    "github_repo": "erfanzar/inferrax",
+    "github_stars": 1059
+  },
+  {
+    "item_id": "51090336",
+    "hn_id": 51090336,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-29",
+    "slug": "2026-12-29-hn-51090336-claymation-with-three-js",
+    "permalink": "/projects/2026-12-29-hn-51090336-claymation-with-three-js/",
+    "title": "Claymation with Three.js",
+    "title_cn": "Claymation：基于 Three.js 与 Coding Agent 的手绘定格黏土动画工具包",
+    "one_liner": "随手涂鸦即刻膨胀为生动的黏土模型，借助程序化动画与 Coding Agent 技能在浏览器中一键生成定格定格动画短片。",
+    "category": "创意可视化",
+    "collection": "创意可视化与仿真",
+    "archetype": "3d-creative",
+    "cool_factor": 5,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "JavaScript",
+      "Three.js",
+      "Claude Code"
+    ],
+    "tags": [
+      "Three.js",
+      "Creative Coding",
+      "Stop-motion",
+      "Procedural Animation",
+      "Claude Code",
+      "Agent Skills"
+    ],
+    "remix_ideas": [
+      "【极简核心复刻】手绘膨胀黏土发生器：剥离复杂的电影编排，仅用 Three.js 与 Canvas 2D 提取用户手绘描边，通过挤出膨胀算法生成表面带微噪点材质的 3D 黏土模型，并以 8-12 fps 抽帧方式让模型执行呼吸起伏动画，2-4 小时即可构建出治愈系涂鸦原型。",
+      "【前沿跨界进阶】多模态视觉 Agent 黏土导演：结合 Claude Code Agent Skill 与本地视觉模型，通过摄像头实时捕捉真实桌面的儿童手绘草图，自动解析线条构图与颜色意图，经由 Coding Agent 实时编译输出 Three.js 定格黏土场景并自动运镜合成专属动画片。",
+      "【真实场景延伸】少儿创意编程与无代码交互教学套件：将该项目封装为轻量化创意编程教学组件，学生只需编写简易规则脚本或操作手绘界面，即可为几何数学模型、物理碰撞实验赋予黏土艺术风格，让抽象算法与 3D 概念变得可触碰、极富趣味。"
+    ],
+    "learning_outcomes": [
+      "掌握使用 Three.js 将 2D 笔触几何化并膨胀为 3D 网格的程序化生成技巧",
+      "掌握定格动画（Stop-motion）材质质感着色器与低帧率抽帧动画的核心实现思路",
+      "理解如何为 Claude Code 等 Coding Agent 设计并注册领域特定的 Agent Skills",
+      "学会轻量化、纯前端零门槛趣味交互体验的 UX 编排与工程设计"
+    ],
+    "hn_score": 706,
+    "hn_comments": 118,
+    "hn_url": "https://news.ycombinator.com/item?id=51090336",
+    "project_url": "https://github.com/fournarin/claymation",
+    "github_repo": "fournarin/claymation",
+    "github_stars": 1151
+  },
+  {
+    "item_id": "gh:H-EmbodVis/Uspace",
+    "sources": [
+      "HF Papers"
+    ],
+    "region": "global",
+    "date": "2026-12-29",
+    "slug": "2026-12-29-gh-h-embodvis-uspace",
+    "permalink": "/projects/2026-12-29-gh-h-embodvis-uspace/",
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction (H-EmbodVis/Uspace)",
+    "title_cn": "Uspace：统一流式空间推理与三维重建的原生多模态大模型",
+    "one_liner": "首个无需外挂几何模块、在单次因果前向传播中同时输出稠密深度、位姿估计与空间问答的原生流式 MLLM",
+    "category": "AI与Agent",
+    "collection": "前沿 Agent 范式",
+    "archetype": "ai-science",
+    "cool_factor": 5,
+    "reproducibility": 3,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "PyTorch",
+      "MLLM",
+      "3D Reconstruction"
+    ],
+    "tags": [
+      "MLLM",
+      "3D Reconstruction",
+      "Spatial Reasoning",
+      "Embodied AI",
+      "Streaming Video",
+      "PyTorch"
+    ],
+    "remix_ideas": [
+      "**极简单帧深度隐状态探针微调**：抽取预训练视觉语言模型的中间隐藏层，冻结骨干网络，挂载轻量级卷积/MLP 深度预测头，在包含 RGB-D 的小规模室内数据集上快速验证 MLLM 隐藏状态中几何深度信息的可解耦性，构建 2-4 小时可完成的几何表征探索实验。",
+      "**结合 WebGPU 的浏览器端在线点云与流式交互 Agent**：将 Uspace 的轻量版或蒸馏后预测头导出为 ONNX/WebGPU 运行时，通过浏览器调用摄像头视频流进行实时在线因果推理，在前端借助 Three.js 动态投影生成 3D 点云，并接入轻量对话 Agent 实现“边看边建图边讲解”的低延迟全本地交互系统。",
+      "**面向具身移动机器人的端到端探索与避障导航内核**：将 Uspace 部署在机器人或边缘计算盒子（如 Jetson），直接利用其在线流式重建输出的相机轨迹与局部稠密深度构建局部占据栅格地图，同时结合其空间推理能力解析人类导航指令（如“走到红色沙发左侧的安全通道”），替代传统臃肿的 SLAM + 离线 VLM 级联方案。"
+    ],
+    "learning_outcomes": [
+      "理解如何通过 StreamLink 在因果视频流输入阶段建立轻量跨帧时序关联",
+      "掌握从通用 MLLM 的 Hidden States 直接挂载几何头解码深度和位姿的单阶段网络设计",
+      "掌握结合几何监督损失与自回归语言损失的多任务联合训练与对齐范式",
+      "了解流式空间推理与在线 3D 重建在具身智能感知系统中的端到端集成策略"
+    ],
+    "hn_score": 87,
+    "hn_comments": 3,
+    "hn_url": null,
+    "project_url": "https://github.com/H-EmbodVis/Uspace",
+    "github_repo": "H-EmbodVis/Uspace",
+    "github_stars": 73
+  },
+  {
+    "item_id": "51094636",
+    "hn_id": 51094636,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-29",
+    "slug": "2026-12-29-hn-51094636-stem-fission-a-new-music-source-separation-model",
+    "permalink": "/projects/2026-12-29-hn-51094636-stem-fission-a-new-music-source-separation-model/",
+    "title": "Show HN: Stem Fission, a new music source separation model",
+    "title_cn": "Stem Fission：开源前沿音乐音轨高保真分离模型",
+    "one_liner": "Meta 开源的下一代 SOTA 音乐分轨模型，在盲听评测中人声分离保真度比肩原始多轨母带",
+    "category": "AI与Agent",
+    "collection": "创意可视化与仿真",
+    "archetype": "audio-gen",
+    "cool_factor": 4,
+    "reproducibility": 4,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "2-4 小时",
+    "tech_stack": [
+      "Python",
+      "PyTorch",
+      "Audio Source Separation"
+    ],
+    "tags": [
+      "Audio Processing",
+      "Source Separation",
+      "PyTorch",
+      "Music AI",
+      "Open Source",
+      "Meta AI"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：使用 uv 与 PyTorch 搭建一个极简 CLI/Gradio 交互应用，集成 v1-Small 模型，实现上传 MP3/WAV 在 4GB 显存设备上单键导出 4 轨无损分轨的 2 小时最小原型。",
+      "前沿跨界进阶：结合多模态 Agent 与 MCP 工具协议，构建一个**智能采样师工作流**。Agent 自动爬取指定曲目，调用 Stem Fission 分离干音，并利用 Web Audio API / WebGPU 实时将鼓点与贝斯切片生成 MIDI 伴奏与可视化波形。",
+      "真实场景延伸：落地专业音频母带去混响与卡拉 OK 伴奏提取系统，利用其 dereverb 专项模型为播客录音、老歌修复及舞台翻唱实时提取超纯净干声，构建本地化端到端音频处理工作台。"
+    ],
+    "learning_outcomes": [
+      "掌握深度学习音频声源分离（Source Separation）的最新架构与评测基准（MUSDB18-HQ）",
+      "学会使用 TorchCodec 与 PyTorch 进行高性能音频解码及张量预处理",
+      "掌握针对大型音频模型在 bfloat16 显存限制下的推理配置与性能调优技巧",
+      "理解干声提取（Dry Vocals）与混响剥离（Dereverberation）的技术原理"
+    ],
+    "hn_score": 81,
+    "hn_comments": 27,
+    "hn_url": "https://news.ycombinator.com/item?id=51094636",
+    "project_url": "https://github.com/facebookresearch/stem-fission",
+    "github_repo": "facebookresearch/stem-fission",
+    "github_stars": 128
+  },
+  {
     "item_id": "51036693",
     "hn_id": 51036693,
     "sources": [
