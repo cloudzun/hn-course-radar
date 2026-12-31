@@ -770,46 +770,88 @@ async function collectGitHubSearchCandidates() {
 
   const specs = [
     {
-      label: "GitHub Frontier Agent",
+      label: "GitHub 创意仿真与可视化",
       sourceName: "GitHub",
       region: "global",
-      q: `agent OR computer-use in:name,description,topics created:>${daysAgo(14)} stars:>=80 archived:false`,
+      q: `threejs OR webgl OR maplibre OR simulator OR visualizer in:name,description,topics created:>${daysAgo(21)} stars:>=30 archived:false`,
       limit: 6,
     },
     {
-      label: "GitHub Creative/MCP",
+      label: "GitHub 交互教程与沙盒",
       sourceName: "GitHub",
       region: "global",
-      q: `mcp OR webgpu OR webgl OR simulator OR visualizer in:name,description,topics created:>${daysAgo(14)} stars:>=50 archived:false`,
+      q: `interactive OR explainer OR playground OR sandbox in:name,description,topics created:>${daysAgo(21)} stars:>=40 archived:false`,
       limit: 6,
     },
     {
-      label: "GitHub Hardcore Systems",
+      label: "GitHub Agent/MCP/Skill 应用",
       sourceName: "GitHub",
       region: "global",
-      q: `rust OR wasm OR compiler OR engine in:name,description,topics created:>${daysAgo(14)} stars:>=80 archived:false`,
+      q: `mcp OR claude-code OR agent-skill OR vibe-coding in:name,description,topics created:>${daysAgo(14)} stars:>=60 archived:false`,
       limit: 6,
     },
     {
-      label: "GitHub Frontier AI Infra",
+      label: "GitHub Edge全栈与微应用",
       sourceName: "GitHub",
       region: "global",
-      q: `deepseek OR qwen OR vllm OR sglang OR kernel in:name,description,topics created:>${daysAgo(21)} stars:>=50 archived:false`,
-      limit: 5,
+      q: `cloudflare-workers OR hono OR local-first OR self-hosted in:name,description,topics created:>${daysAgo(21)} stars:>=40 archived:false`,
+      limit: 6,
     },
   ];
 
+  const isLowQualityOrSpamRepo = (r) => {
+    const name = String(r?.name || "");
+    const fullName = String(r?.full_name || "");
+    const desc = String(r?.description || "");
+    const lang = String(r?.language || "");
+    // 跳过纯合集清单类 awesome- 仓库以及无简介的空仓库
+    if (/^awesome[-_]/i.test(name)) return true;
+    if (!desc || desc.trim().length < 8) return true;
+    // 反刷星 / 商业桌面软件破解引流及仿冒垃圾库过滤
+    if (
+      /\b(snapgene|altair-hyperview|autodesk-|chaos-phoenix|chaos-vray|chaos-cosmos|jmp-pro|solidworks|ansys|comsol|catia|cinema-4d|keyshot|crack|keygen|activator|license[-_ ]?key)\b/i.test(
+        `${name} ${fullName} ${desc}`
+      )
+    ) {
+      return true;
+    }
+    if (
+      /for Windows desktop|is Autodesk's|from JMP, a SAS company|Chaos Group's|Windows post-processing tool|brings V-Ray to Revit|asset library for 3D content management/i.test(
+        desc
+      )
+    ) {
+      return true;
+    }
+    // 识别近期刷星仿冒库统一模板: "<RepoName>; <lowercase>; <lowercase>"
+    if (/^[A-Za-z0-9][A-Za-z0-9 .-]{1,32};\s+[a-z].*;\s+[a-z]/.test(desc)) {
+      return true;
+    }
+    // 过滤明显仿冒知名开源项目的非官方同名仓库
+    const owner = fullName.split("/")[0]?.toLowerCase() || "";
+    const lowerName = name.toLowerCase();
+    if (
+      (lowerName === "smolagents" && owner !== "huggingface") ||
+      (lowerName === "plandex" && owner !== "plandex-ai") ||
+      (lowerName === "opendevin" && !["all-hands-ai", "opendevin"].includes(owner))
+    ) {
+      return true;
+    }
+    // 过滤明显纯底层系统/驱动语言（HN 通道仍保留，由 Stage 2 把关）
+    if (["C", "C++", "CUDA", "Assembly", "Objective-C++"].includes(lang)) {
+      return true;
+    }
+    return false;
+  };
+
   const settled = await Promise.allSettled(
     specs.map(async (sp) => {
-      const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(sp.q)}&sort=stars&order=desc&per_page=10`;
+      const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(sp.q)}&sort=stars&order=desc&per_page=15`;
       const data = await fetchJsonWithRetry(url, { headers, timeoutMs: 10000 }, 1);
       const items = Array.isArray(data?.items) ? data.items : [];
       const out = [];
       for (const r of items) {
         if (!r || !r.full_name || r.archived || r.fork) continue;
-        // 跳过纯合集清单类 awesome- 仓库以及无简介的空仓库
-        if (/^awesome[-_]/i.test(r.name || "")) continue;
-        if (!r.description || r.description.trim().length < 8) continue;
+        if (isLowQualityOrSpamRepo(r)) continue;
         out.push({
           id: `gh:${r.full_name}`,
           hnId: null,
@@ -980,7 +1022,7 @@ async function collectDomesticRssCandidates() {
   const xml = await fetchTextDirect("https://www.qbitai.com/feed", { timeoutMs: 10000 });
   if (!xml) return { items: [], counts: ["量子位:0"] };
 
-  const filterRe = /开源|GitHub|算子|内核|具身|定理|引擎|模型/i;
+  const filterRe = /开源|GitHub|Agent|智能体|MCP|Skill|可视化|工作流|交互|应用/i;
   const parsed = parseFeedXml(xml);
   const out = [];
   for (const item of parsed) {
@@ -1011,11 +1053,10 @@ async function collectDomesticRssCandidates() {
 }
 
 async function collectCandidates(seenIds) {
-  const [hnRes, ghRes, hfRes, paperRes, lbRes, cnRes] = await Promise.allSettled([
+  const [hnRes, ghRes, hfRes, lbRes, cnRes] = await Promise.allSettled([
     collectHNCandidates(),
     collectGitHubSearchCandidates(),
     collectHFSpaceCandidates(),
-    collectHFPapersCandidates(),
     collectLobstersShowCandidates(),
     collectDomesticRssCandidates(),
   ]);
@@ -1040,12 +1081,6 @@ async function collectCandidates(seenIds) {
     rawAll.push(...hfRes.value);
   } else {
     sourceStats.push("HF Spaces:0");
-  }
-  if (paperRes.status === "fulfilled") {
-    sourceStats.push(`HF Papers:${paperRes.value.length}`);
-    rawAll.push(...paperRes.value);
-  } else {
-    sourceStats.push("HF Papers:0");
   }
   if (lbRes.status === "fulfilled") {
     sourceStats.push(`Lobste.rs:${lbRes.value.length}`);
@@ -1530,21 +1565,24 @@ const DEEP_CARD_SCHEMA = {
 };
 
 async function screenCandidates(enriched) {
-  const systemPrompt = `你是一位以技术品味与前瞻性著称的一线极客讲师与开源项目策展人。你的任务是从多源候选中甄选出"真正酷炫、代表前沿工程范式、能点燃工程师和学生想象力"的开源项目、交互 Demo 或底层系统。
+  const systemPrompt = `你是一位面向 AI-Native 独立产品架构师与企业交互式课程设计师的前沿开源项目策展人。你的任务是从多源候选中甄选出"视觉与交互惊艳、应用范式前瞻、且适合用 Web/TS/Python + Cloudflare + Vibe Coding 快速复刻魔改或拆进互动课程"的开源项目、交互 Demo 或轻量工具。
 
-品味与打分准则（国内外项目一视同仁，纯看技术含金量与创造力）：
-- **cool_factor (1-5) — 酷炫与前瞻性（最核心指标）**：
-  - **5 分（惊艳前瞻）**：打破常规想象力或代表下一代工程/人机交互范式——如浏览器 WebAssembly 内核级虚拟机（如 wasmdroid）、Agent 驱动 3D 渲染/逆向工程/定理证明/GPU 算子自进化（如 baku、zword、TruTuring、EvoInf）、本地超实时音乐或语音生成（如 ACE-Music）、极具巧思的新编程语言/编译器/物理交互仿真（如 blood、explainer-video）。
-  - **4 分（硬核有趣）**：架构精巧、有明确技术突破或极佳工程手感（如 <6ms Rust 桌面 Agent、轻量纯代码渲染、SIMD 极速压缩引擎）。
-  - **1-2 分（严厉淘汰低品味/噱头项目）**：
-    - 传统企业低代码平台、API 网关、数据中台、CRUD 后台（如企业治理/表单工具）；
-    - 流量变现/营销噱头包装（如“$100K 短剧/可玩广告模板包”、“662 个提示词大合集”、套壳聊天界面）；
-    - 纯新闻资讯或缺少真实技术壁垒的换皮壳子项目。
-- **is_project**：只有真正是开源仓库、可运行系统、交互 Demo 或底层工具才为 true；纯新闻、融资、软文设为 false。
-- **archetype**：用 1 个简洁英文短词标识技术赛道原型，用于同类去重（例如 "computer-use"、"wasm-runtime"、"3d-creative"、"audio-gen"、"systems-lang"、"ai-science"、"reverse-eng"、"mcp-tool"、"video-gen"、"kernel-infra"）。
-- **category**（必须选其一）："AI与Agent"、"创意可视化"、"系统与架构"、"开发工具与CLI"、"Web交互应用"、"数据与仿真"、"其他"。
-- **collection**：推荐归入的课程合集名称，如 "前沿 Agent 范式"、"创意可视化与仿真"、"硬核系统与编译器"、"Vibe Coding 实战案例"。
-- **reproducibility (1-5)** & **teaching_value (1-5)**：可拆解复刻性（1-5）与前沿课程启发价值（1-5）。
+品味与打分准则（国内外项目一视同仁，聚焦产品力、交互美学与可复刻性）：
+- **cool_factor (1-5) — 创意前瞻与契合度（最核心指标）**：
+  - **5 分（惊艳前瞻 × 高度契合）**：
+    1. **微缩仿真 / 空间地图 / 创意可视化**：Three.js / WebGL / Canvas / SVG / 实时公共数据驱动的数字孪生、交通/气象/金融可视化（如 TinySFO、melb.now、Claymation、Cloud Lab）；
+    2. **交互式教程 / 概念可视化解释器 / 教学沙盒**：浏览器内可拖拽可闯关的互动课程与模拟演练（如 Yacht Simulator、OpenSurgery、explainer-video）；
+    3. **前沿可落地的 AI Agent / MCP / \`SKILL.md\` 工作流与多 Agent 协作范式**（如 OpenFactory、Superdesk MCP）；
+    4. **有灵魂的单人 Edge / Serverless 全栈微产品**：Cloudflare Workers / D1 / 本地优先即可复刻的垂类生活工具、量化终端或有传播感的小网站（如 A7s Builder、Starposure）。
+  - **4 分（优质可复刻）**：架构干净、交互或工作流有巧思，适合用 Web/TS/Python + Vibe Coding 在周末复刻或改造进企业 AI/云原生课程。
+  - **1-2 分（严厉淘汰）**：
+    - **底层系统内核与重算力学术论文**：OS 内核/移植、编译器/汇编、C/C++/CUDA 算子与量化压缩（如 BF16/KV-Cache）、需多卡 GPU/RDMA 的大模型预训练或纯顶会论文 benchmark、ESP32/嵌入式硬件驱动、纯系统底层工具、盗版/商业软件破解引流库；
+    - **低品味壳子与噱头**：传统企业低代码/CRUD 后台、短剧/流量变现噱头模板包（如“$100K drama”）、纯 Prompt 合集清单、纯资讯软文。
+- **is_project**：只有真正是开源仓库、可运行系统、交互 Demo 或轻量工具才为 true；纯新闻、融资、软文、商业软件破解/引流库设为 false。
+- **archetype**：用 1 个简洁英文短词标识技术赛道原型，用于同类去重（例如 "3d-sim"、"map-viz"、"interactive-course"、"agent-skill"、"mcp-app"、"multi-agent-workflow"、"edge-starter"、"solo-micro-app"、"creative-coding"）。
+- **category**（必须选其一）："微缩仿真与可视化"、"交互课件与沙盒"、"AI与Agent应用"、"Edge全栈微产品"、"开发与效率工具"、"其他"。
+- **collection**：推荐归入的课程合集名称，如 "创意仿真与可视化"、"交互式课件与沙盒"、"Agent/MCP 实战范式"、"Edge 全栈微产品"。
+- **reproducibility (1-5)** & **teaching_value (1-5)**：Web/Vibe Coding 可复刻性（1-5）与交互课程/企业内训启发价值（1-5）。
 - **严格只依据给定上下文，原样保留 item_id 字符串**。返回合法 JSON 对象 { "items": [...] }。`;
 
   const allScreened = [];
@@ -1573,15 +1611,15 @@ async function screenCandidates(enriched) {
 }
 
 async function generateDeepCard(candidate, screening) {
-  const systemPrompt = `你是极具技术品味的前沿课程架构师，正在把全球高水准开源与创意项目拆解为"可借鉴、可复刻、极具启发性的前沿项目案例卡"。
+  const systemPrompt = `你是擅长 Cloudflare Edge 架构与交互式教学的 AI-Native 产品架构师，正在把高品味开源与创意项目拆解为"可借鉴、可用 Vibe Coding 快速魔改、适合企业内训与个人作品的案例卡"。
 输出要求：
-1. 全部使用简体中文，技术名词保留英文原称（如 WebAssembly、WebGPU、MCP、DiT、Blender bpy、SIMD）。
+1. 全部使用简体中文，技术名词保留英文原称（如 Three.js、WebGL、Cloudflare Workers、D1、MCP、SKILL.md、Canvas）。
 2. 严禁输出 Markdown 标题 (# ## ###) 或 HTML 标签，在段落中用 **粗体** 强调关键点即可。
 3. 严禁编造上下文未提及的数字、作者名或技术细节；严格基于给定的 GitHub/HF/HN/官网上下文分析。
-4. remix_ideas 必须给出 3 个自然贴切、富有极客品味与前瞻性的实验拓展方向（不要生硬硬套政务/短剧/营销话术）：
-   - 第 1 条（极简核心复刻）：如何把该项目最酷的技术内核抽离出来，做成 2–4 小时可跑通的课程最小原型；
-   - 第 2 条（前沿跨界进阶）：如何结合 Agent / MCP / WebGPU / 多模态 / 本地推理等前沿技术延展其边界；
-   - 第 3 条（真实场景延伸）：自然落地到有价值的工程研发、个人工具或教学科研场景。
+4. remix_ideas 必须给出 3 个自然贴切、符合独立产品与课程研发场景的拓展方向：
+   - 第 1 条（**CF + Vibe Coding 极简复刻**）：如何用 Cloudflare Workers/Pages + D1 / 现代 Web（Vite/TS/Canvas/Three.js）在 2–6 小时内做出中文/本土化魔改版；
+   - 第 2 条（**企业 AI / 技术课程案例化**）：如何拆解成 FDE / AI 智能体 / 云原生企业内训的互动实验关、沙盒演练或方法论案例；
+   - 第 3 条（**前沿跨界叠加**）：如何结合 MCP / SKILL.md / 实时公共 API / 多模态能力延展成有传播力的个人微产品。
 5. difficulty 只能是 "入门"、"进阶" 或 "挑战"；estimated_hours 例如 "2-4 小时" 或 "1-2 天"。
 6. tags 给出 3-6 个简洁英文或中文标签（不含 # 号）。
 返回合法 JSON 对象。`;
@@ -1607,7 +1645,7 @@ ${buildContextSummary(candidate, false)}`;
 
 async function generateDailyOverview(deepEntries, watchlist, candidates) {
   const systemPrompt =
-    "你是具备一流技术审美的 AI 前沿策展主编。请基于以下今天已完成拆解的精选酷炫项目，用简体中文写一段 3-5 句的「今日看点」总览（160-260 字），重点点出其中最令人眼前一亮的技术突破、跨界范式与前沿趋势，直接输出一段连贯文字，不要标题、列表或 HTML。严禁编造未提及的信息。";
+    "你是聚焦创意交互、教学沙盒、Agent/MCP 应用与轻量 Edge 实践的 AI 策展主编。请基于以下今天已完成拆解的精选项目，用简体中文写一段 3-5 句的「今日看点」总览（160-260 字），重点点出其中最令人眼前一亮的创意交互、教学沙盒、Agent/MCP 应用与轻量 Edge 实践主线，直接输出一段连贯文字，不要标题、列表或 HTML。严禁编造未提及的信息。";
 
   const deepSummaryLines = deepEntries.map((e, i) => {
     const src = (e.candidate.sources || []).join("+");
@@ -1794,13 +1832,19 @@ function buildProjectMarkdown({ candidate, screening, card, timeInfo, slug }) {
 
 function classifyDigestSection(entry) {
   const cat = entry.screening.category || "";
-  if (cat === "AI与Agent") {
-    return "frontier_agents";
-  }
-  if (cat === "创意可视化" || cat === "数据与仿真" || cat === "Web交互应用") {
+  if (
+    cat === "微缩仿真与可视化" ||
+    cat === "交互课件与沙盒" ||
+    cat === "创意可视化" ||
+    cat === "数据与仿真" ||
+    cat === "Web交互应用"
+  ) {
     return "creative_labs";
   }
-  return "hardcore_eng";
+  if (cat === "AI与Agent应用" || cat === "AI与Agent") {
+    return "frontier_agents";
+  }
+  return "edge_tools";
 }
 
 function renderDigestSection(heading, entries, startNum) {
@@ -1844,7 +1888,7 @@ function renderDigestSection(heading, entries, startNum) {
       links.push(`[GitHub (${candidate.githubInfo.stars || 0}⭐)](https://github.com/${candidate.githubInfo.repo})`);
     }
     if (candidate.hfSpaceUrl && candidate.hfSpaceUrl !== safeUrl) {
-      links.push(`[在线 Demo (HF Space)](${safeLink(candidate.hfSpaceUrl)})`);
+      links.push(`[在线 Demo (HF Space)](${String(candidate.hfSpaceUrl || "").replace(/[()]/g, "")})`);
     }
 
     lines.push(
@@ -1912,7 +1956,7 @@ function buildDigestMarkdown({
   const lines = [
     frontmatter,
     `**生成时间**: ${displayTime}  `,
-    `**信息源覆盖**: GitHub 前沿高星 · Hacker News (Show HN) · Hugging Face Spaces & Papers · Lobste.rs · 量子位开源前沿  `,
+    `**信息源覆盖**: GitHub 创意与AI应用 · Hacker News (Show HN) · Hugging Face Spaces · Lobste.rs · 量子位  `,
     `**AI 编排**: ${modelLabel}`,
     "",
     "## 📝 今日看点",
@@ -1924,9 +1968,9 @@ function buildDigestMarkdown({
   ];
 
   const grouped = {
-    frontier_agents: [],
     creative_labs: [],
-    hardcore_eng: [],
+    frontier_agents: [],
+    edge_tools: [],
   };
   for (const entry of deepEntries) {
     grouped[classifyDigestSection(entry)].push(entry);
@@ -1934,9 +1978,9 @@ function buildDigestMarkdown({
 
   let nextNum = 1;
   for (const [heading, list] of [
-    ["⚡ 前沿智能体与人机交互新范式", grouped.frontier_agents],
-    ["🎨 创意仿真、多模态与交互实验", grouped.creative_labs],
-    ["🛠️ 硬核工程、底层架构与极客工具", grouped.hardcore_eng],
+    ["🎨 创意仿真、可视化与交互课件", grouped.creative_labs],
+    ["⚡ 前沿 Agent、MCP 与 AI 应用范式", grouped.frontier_agents],
+    ["🚀 轻量 Edge 全栈与个人微产品", grouped.edge_tools],
   ]) {
     const rendered = renderDigestSection(heading, list, nextNum);
     lines.push(...rendered.lines);
@@ -2266,9 +2310,12 @@ function runMockTest() {
     const digestFile = path.join(tmpDir, "content", "digests", `${timeInfo.dateStr}-course-radar.md`);
     const digestText = fs.readFileSync(digestFile, "utf8");
     const moreIdx = digestText.indexOf("<!--more-->");
-    const secIdx = digestText.indexOf("## ⚡ 前沿智能体");
+    const secIdx = digestText.indexOf("## ⚡ 前沿 Agent");
     if (moreIdx < 0 || secIdx < 0 || moreIdx > secIdx || !digestText.includes("酷炫 5/5")) {
       throw new Error("<!--more--> 摘要截断位置或新版字段异常");
+    }
+    if (!digestText.includes("## 🎨 创意仿真、可视化与交互课件")) {
+      throw new Error("新版创意仿真分组标题缺失");
     }
     const apiJson = JSON.parse(fs.readFileSync(path.join(tmpDir, "static", "api", "projects.json"), "utf8"));
     if (!Array.isArray(apiJson) || apiJson.length !== 2) {
