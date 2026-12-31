@@ -1854,5 +1854,104 @@
   "url:https://kol-ot.org/en": {
     "date": "2026-12-31",
     "shortlisted": false
+  },
+  "gh:ConnorAILaurent/PawMuse": {
+    "date": "2026-12-31",
+    "shortlisted": true,
+    "url": "https://github.com/ConnorAILaurent/PawMuse"
+  },
+  "url:https://github.com/ConnorAILaurent/PawMuse": {
+    "date": "2026-12-31",
+    "shortlisted": true
+  },
+  "gh:udaytran6/vir2-world-impact": {
+    "date": "2026-12-31",
+    "shortlisted": false,
+    "url": "https://github.com/udaytran6/vir2-world-impact"
+  },
+  "url:https://github.com/udaytran6/vir2-world-impact": {
+    "date": "2026-12-31",
+    "shortlisted": false
+  },
+  "gh:jidouqie/goldcage": {
+    "date": "2026-12-31",
+    "shortlisted": false,
+    "url": "https://github.com/jidouqie/goldcage"
+  },
+  "url:https://github.com/jidouqie/goldcage": {
+    "date": "2026-12-31",
+    "shortlisted": false
+  },
+  "gh:Motionsites-AI/cinematic-scroll": {
+    "date": "2026-12-31",
+    "shortlisted": true,
+    "url": "https://github.com/Motionsites-AI/cinematic-scroll"
+  },
+  "url:https://github.com/Motionsites-AI/cinematic-scroll": {
+    "date": "2026-12-31",
+    "shortlisted": true
+  },
+  "gh:LiteLoaderCC/LiteloaderCC": {
+    "date": "2026-12-31",
+    "shortlisted": false,
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC"
+  },
+  "url:https://github.com/LiteLoaderCC/LiteloaderCC": {
+    "date": "2026-12-31",
+    "shortlisted": false
+  },
+  "gh:CMToolbox/WARP.yaml": {
+    "date": "2026-12-31",
+    "shortlisted": true,
+    "url": "https://github.com/CMToolbox/WARP.yaml"
+  },
+  "url:https://github.com/CMToolbox/WARP.yaml": {
+    "date": "2026-12-31",
+    "shortlisted": true
+  },
+  "gh:RitOnchain/opentick": {
+    "date": "2026-12-31",
+    "shortlisted": false,
+    "url": "https://github.com/RitOnchain/opentick"
+  },
+  "url:https://github.com/RitOnchain/opentick": {
+    "date": "2026-12-31",
+    "shortlisted": false
+  },
+  "gh:Itskorrah/system-lens": {
+    "date": "2026-12-31",
+    "shortlisted": false,
+    "url": "https://github.com/Itskorrah/system-lens"
+  },
+  "url:https://github.com/Itskorrah/system-lens": {
+    "date": "2026-12-31",
+    "shortlisted": false
+  },
+  "gh:dxu/wobble-fx": {
+    "date": "2026-12-31",
+    "shortlisted": true,
+    "url": "https://github.com/dxu/wobble-fx"
+  },
+  "url:https://github.com/dxu/wobble-fx": {
+    "date": "2026-12-31",
+    "shortlisted": true
+  },
+  "gh:Motionsites-AI/walk-in-skill": {
+    "date": "2026-12-31",
+    "shortlisted": false,
+    "url": "https://github.com/Motionsites-AI/walk-in-skill"
+  },
+  "url:https://github.com/Motionsites-AI/walk-in-skill": {
+    "date": "2026-12-31",
+    "shortlisted": false
+  },
+  "gh:ftooling/fcode": {
+    "date": "2026-12-31",
+    "shortlisted": true,
+    "url": "https://github.com/ftooling/fcode"
+  },
+  "url:https://github.com/ftooling/fcode": {
+    "date": "2026-12-31",
+    "shortlisted": true
   }
 }

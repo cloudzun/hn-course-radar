@@ -1,5 +1,56 @@
 [
   {
+    "item_id": "gh:CMToolbox/WARP.yaml",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-31",
+    "slug": "2026-12-31-gh-cmtoolbox-warp-yaml",
+    "permalink": "/projects/2026-12-31-gh-cmtoolbox-warp-yaml/",
+    "title": "CMToolbox/WARP.yaml — 把 Cloudflare WARP 变成可直接导入 mihomo / Clash Meta 与小火箭的订阅链接：单文件 Worker 后端 + 管理面板，支持 AmneziaWG、",
+    "title_cn": "WARP.yaml：基于 Cloudflare Workers 的全功能 WARP 订阅分发与管理面板",
+    "one_liner": "单文件 Worker 将 Cloudflare WARP 与住宅出口封装为 Mihomo 与 Clash 订阅服务",
+    "category": "Edge全栈微产品",
+    "collection": "Edge 全栈微产品",
+    "archetype": "edge-starter",
+    "cool_factor": 5,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "2-4 小时",
+    "tech_stack": [
+      "JavaScript",
+      "Cloudflare Workers",
+      "Serverless"
+    ],
+    "tags": [
+      "Cloudflare Workers",
+      "Serverless",
+      "WARP",
+      "Edge Computing",
+      "JavaScript",
+      "YAML"
+    ],
+    "remix_ideas": [
+      "CF + Vibe Coding 极简复刻：使用 Vite + TypeScript + Hono 构建微前端管理面板，后端通过 Cloudflare Workers 搭配 D1 替代 KV 来持久化多租户配置，在 2-4 小时内快速搭建出支持中文与国旗排序的自定义订阅转化代理站。",
+      "企业 AI / 技术课程案例化：在 FDE 或云原生出海培训中，作为「边缘计算无状态路由与会话控制」教学沙盒，演示如何在单文件内处理 HTTP Cookie 状态管理、IP 防暴力破解锁定逻辑以及动态模板渲染（YAML/JSON）等工程实践。",
+      "前沿跨界叠加：结合 MCP 协议开发本地 CLI 工具或 Claude Desktop 插件，让 AI Agent 读取本地网络诊断数据并调用 WARP.yaml 提供的 API 自动化巡检住宅落地节点延迟，自适应切换最佳出口路由。"
+    ],
+    "learning_outcomes": [
+      "掌握 Cloudflare Workers 与 KV 的高并发低延迟读写模式",
+      "理解单文件架构下结合 Web API 实现安全鉴权与防爆破机制",
+      "学会动态生成并分发符合各类客户端规范的 YAML 复杂配置文本",
+      "熟悉边缘网络调用第三方 API 自动化注册网络凭证的闭环逻辑"
+    ],
+    "hn_score": 2339,
+    "hn_comments": 10,
+    "hn_url": null,
+    "project_url": "https://github.com/CMToolbox/WARP.yaml",
+    "github_repo": "CMToolbox/WARP.yaml",
+    "github_stars": 2339
+  },
+  {
     "item_id": "gh:DeadInternetStudios/wet-pixels",
     "sources": [
       "GitHub"
@@ -49,6 +100,208 @@
     "project_url": "https://github.com/DeadInternetStudios/wet-pixels",
     "github_repo": "DeadInternetStudios/wet-pixels",
     "github_stars": 2189
+  },
+  {
+    "item_id": "gh:ConnorAILaurent/PawMuse",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-31",
+    "slug": "2026-12-31-gh-connorailaurent-pawmuse",
+    "permalink": "/projects/2026-12-31-gh-connorailaurent-pawmuse/",
+    "title": "ConnorAILaurent/PawMuse — 🐾 PawMuse 爪语 v2.2.4 — 40 款 3D/2D 活体键鼠同步桌宠 × 47 首 Yamaha C5 四手联弹 × 318px 苹果磨砂悬浮坞与信使递信 × 原生",
+    "title_cn": "PawMuse 爪语：键鼠联动 3D AI 桌面伴宠与虚拟同居空间",
+    "one_liner": "支持键鼠动作活体同步、钢琴四手联弹与多人 3D 同居小屋的 Local-First 伴宠系统",
+    "category": "Edge全栈微产品",
+    "collection": "Edge 全栈微产品",
+    "archetype": "solo-micro-app",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Web",
+      "TypeScript",
+      "Local-First"
+    ],
+    "tags": [
+      "Three.js",
+      "Local-First",
+      "Desktop Companion",
+      "AI Agent",
+      "Canvas",
+      "Web3D"
+    ],
+    "remix_ideas": [
+      "**CF + Vibe Coding 极简复刻**：使用 Vite + Three.js/Canvas 抽取单只核心桌宠，利用 Cloudflare Pages 托管静态 3D 资产与音频，并结合 Cloudflare Workers + D1 打造轻量级信使留言板，实现浏览器端打开即用的键鼠注视跟随与每日便签伴侣。",
+      "**企业 AI / 技术课程案例化**：将其作为 AI 智能体跨平台 UI 交互与 Local-First 架构设计的演练沙盒，教学员如何在客户端实现轻量化 3D 骨骼与键鼠事件解耦，并把智能体状态（提醒、闲聊、同居多角色同步）抽象为可插拔的状态机模块。",
+      "**前沿跨界叠加**：通过 MCP 协议将桌面伴宠接入本地 AI Agent 或外部开发环境，让桌宠扮演代码审查员或日程信使，在 Git 提交或任务到期时触发特定的递信、弹琴动画与语音播报，形成具身化的生产力伴侣。"
+    ],
+    "learning_outcomes": [
+      "掌握基于 Web 技术的实时键鼠事件捕获与 3D/Canvas 视线注视映射",
+      "学会构建符合 Local-First 理念的透明桌面悬浮坞与轻量状态持久化架构",
+      "理解多角色 3D 空间协同交互与程序化音频联弹逻辑的设计模式"
+    ],
+    "hn_score": 815,
+    "hn_comments": 0,
+    "hn_url": null,
+    "project_url": "https://github.com/ConnorAILaurent/PawMuse",
+    "github_repo": "ConnorAILaurent/PawMuse",
+    "github_stars": 815
+  },
+  {
+    "item_id": "gh:Motionsites-AI/cinematic-scroll",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-31",
+    "slug": "2026-12-31-gh-motionsites-ai-cinematic-scroll",
+    "permalink": "/projects/2026-12-31-gh-motionsites-ai-cinematic-scroll/",
+    "title": "Motionsites-AI/cinematic-scroll — Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you sc",
+    "title_cn": "Cinematic Scroll：面向 AI 编码智能体的电影级滚动动效 Skill 库",
+    "one_liner": "把网页滚动条变成播放键，让 Claude Code 与 Cursor 一键生成可交互电影级着陆页的 Agent 提示词技能集。",
+    "category": "AI与Agent应用",
+    "collection": "Agent/MCP 实战范式",
+    "archetype": "agent-skill",
+    "cool_factor": 5,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "2-4 小时",
+    "tech_stack": [
+      "JavaScript",
+      "HTML",
+      "Claude Code"
+    ],
+    "tags": [
+      "Claude Code",
+      "Agent Skill",
+      "Scrollytelling",
+      "Creative Web",
+      "Vibe Coding",
+      "Cloudflare Pages"
+    ],
+    "remix_ideas": [
+      "CF + Vibe Coding 极简复刻：使用 Cloudflare Pages 静态托管重构前端，将项目中的汉堡分解或茶叶研磨动效转译为 Vite + Tailwind CSS + 原生 Canvas/CSS 驱动交互；搭配 Cloudflare Workers 充当 AI 叙事生成后端，用户输入产品特点后由 Workers 结合 Skill 模板实时输出单文件电影级落地页，2-4 小时内完成可一键分享的中文版动效生成器。",
+      "企业 AI / 技术课程案例化：在企业内训与 FDE 培养中，将其作为 Agent Skill 工程化与 Prompt 逆向工程实战关卡。学员通过解构这 10 个动效提示词结构，学习如何给 Claude Code 编写严密的视效设计约束与滚动状态机，练习从零构建专属企业的 Dynamic Scrollytelling Skill 资产包。",
+      "前沿跨界叠加：结合 Model Context Protocol (MCP) 与本地多模态能力，构建 MCP 电影化网页生成服务器。智能体自动读取产品图片与品牌手册，通过视觉大模型解析关键图层，再由该 Skill 自动拼装生成具有叙事驱动的交互式 3D 品牌展厅或动态财报看板。"
+    ],
+    "learning_outcomes": [
+      "掌握如何为 Claude Code、Cursor 与 Codex 编写结构化 Agent 技能（Skill）与提示词",
+      "理解基于滚动驱动（Scroll-driven Animation）的电影级交互叙事与状态映射原理",
+      "学会利用 AI-Native 工具将复杂动画规范转化为可复用的代码生成模板",
+      "掌握在 Cloudflare Pages 等边缘平台极速交付高表现力交互式单页产品的全流程"
+    ],
+    "hn_score": 617,
+    "hn_comments": 1,
+    "hn_url": null,
+    "project_url": "https://github.com/Motionsites-AI/cinematic-scroll",
+    "github_repo": "Motionsites-AI/cinematic-scroll",
+    "github_stars": 617
+  },
+  {
+    "item_id": "gh:dxu/wobble-fx",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-31",
+    "slug": "2026-12-31-gh-dxu-wobble-fx",
+    "permalink": "/projects/2026-12-31-gh-dxu-wobble-fx/",
+    "title": "dxu/wobble-fx — interactive breakdowns of game effects & mechanics, recreated in three.js",
+    "title_cn": "wobble-fx：基于 Three.js 的游戏特效交互式解构实验室",
+    "one_liner": "用可交互的 WebGL 场景与着色器，一步步拆解逼真水体、烟花与雪地轨迹等高阶游戏特效。",
+    "category": "微缩仿真与可视化",
+    "collection": "创意仿真与可视化",
+    "archetype": "creative-coding",
+    "cool_factor": 5,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "3-5 小时",
+    "tech_stack": [
+      "JavaScript",
+      "Three.js",
+      "WebGL"
+    ],
+    "tags": [
+      "Three.js",
+      "WebGL",
+      "Shader",
+      "GLSL",
+      "GameFX",
+      "CreativeCoding"
+    ],
+    "remix_ideas": [
+      "**CF + Vibe Coding 极简复刻**：利用 Cloudflare Pages 部署静态站点，配合 Vite + Three.js 重构为统一的中文交互式着色器调参平台；结合 Cloudflare KV 存储用户自定义的 Shader 参数预设，实现免后端的‘3D 特效调色板’分享工坊，2–4 小时内即可快速上线。",
+      "**企业 AI / 技术课程案例化**：将其作为前端高级渲染或技术美术（TA）企业培训的互动关卡；设计‘逐层解构 Shader’实验任务，让学员在沙盒中依次开启法线扰动、次表面散射、折射等特效层，建立系统化的 WebGL 与物理渲染（PBR）认知模型。",
+      "**前沿跨界叠加**：结合 MCP（Model Context Protocol）与 SKILL.md，构建一个‘Shader 视觉调试智能体’；通过 MCP 暴露场景参数与着色器代码，让用户直接用自然语言（如‘让雪地呈现出刚融化的泥泞质感’）驱动 AI 自动修改 GLSL 并在 Canvas 中实时热重载反馈。"
+    ],
+    "learning_outcomes": [
+      "掌握 Three.js 场景构建、光照系统与基础渲染管线工作流",
+      "理解水体反射、折射、粒子爆炸及顶点位移（雪地痕迹）等着色器核心原理",
+      "学会将复杂图形学黑盒拆解为模块化、可渐进式调试的交互式实验结构"
+    ],
+    "hn_score": 411,
+    "hn_comments": 1,
+    "hn_url": null,
+    "project_url": "https://github.com/dxu/wobble-fx",
+    "github_repo": "dxu/wobble-fx",
+    "github_stars": 411
+  },
+  {
+    "item_id": "gh:ftooling/fcode",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-31",
+    "slug": "2026-12-31-gh-ftooling-fcode",
+    "permalink": "/projects/2026-12-31-gh-ftooling-fcode/",
+    "title": "ftooling/fcode — Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, OS sandboxes, MCP/AC",
+    "title_cn": "fcode：原生 Rust 驱动的本地优先 AI 编程智能体 Harness",
+    "one_liner": "集成 CLI、Ratatui 终端 UI、Tauri v2 桌面端及操作系统沙盒的全功能 Rust 编码智能体运行底座",
+    "category": "AI与Agent应用",
+    "collection": "Agent/MCP 实战范式",
+    "archetype": "multi-agent-workflow",
+    "cool_factor": 4,
+    "reproducibility": 3,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust",
+      "Tauri",
+      "MCP",
+      "TUI"
+    ],
+    "tags": [
+      "Rust",
+      "CodingAgent",
+      "MCP",
+      "Tauri",
+      "Ratatui",
+      "Sandbox"
+    ],
+    "remix_ideas": [
+      "**CF + Vibe Coding 极简复刻**：在 2–4 小时内使用 Vite + TypeScript 搭建类 fcode Web 版控制台，前端使用 xterm.js 模拟终端与 diff 视图，后端通过 Cloudflare Workers 提供 API 路由与 LLM 流式中转，利用 Cloudflare D1 存储会话历史与任务日志，打造轻量级在线 Agent Playground。",
+      "**企业 AI / 技术课程案例化**：将项目拆解为企业内部 Agent 安全与协议演练实战。以 Landlock 操作系统级沙盒与 MCP / ACP 工具链对接为教学主题，带领研发人员模拟智能体自主执行 Bash 命令、自动生成测试与修复代码的合规拦截流程，沉淀企业本地安全智能体标准。",
+      "**前沿跨界叠加**：通过结合 MCP 与 SKILL.md 规范，将 fcode 的后端任务调度逻辑暴露为标准化 MCP Server，允许远程大模型通过特定 Skill 指令下发给受沙盒保护的本地 Rust CLI 执行系统巡检与复杂构建，形成高可用多端 Agent 矩阵。"
+    ],
+    "learning_outcomes": [
+      "理解如何用 Rust 和 Ratatui/Tauri 构建本地优先的高性能 Agent 客户端交互",
+      "掌握 Linux Landlock 等 OS 级沙盒在 AI 自主编码执行时的权限限制与安全隔离机制",
+      "深入实践 MCP（Model Context Protocol）与 ACP 智能体客户端协议的标准对接与工具调用流程"
+    ],
+    "hn_score": 363,
+    "hn_comments": 39,
+    "hn_url": null,
+    "project_url": "https://github.com/ftooling/fcode",
+    "github_repo": "ftooling/fcode",
+    "github_stars": 363
   },
   {
     "item_id": "gh:Xxxxxsun/weight-space-programming",
