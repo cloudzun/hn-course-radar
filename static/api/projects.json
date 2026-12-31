@@ -1,5 +1,260 @@
 [
   {
+    "item_id": "gh:DeadInternetStudios/wet-pixels",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2026-12-31",
+    "slug": "2026-12-31-gh-deadinternetstudios-wet-pixels",
+    "permalink": "/projects/2026-12-31-gh-deadinternetstudios-wet-pixels/",
+    "title": "DeadInternetStudios/wet-pixels — Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any gam",
+    "title_cn": "Wet Pixels：面向智能体的高保真动态光照像素艺术生成工具箱",
+    "one_liner": "将 AI 智能体指令直连 2D 像素创作与 Godot 实时 3D 光影天气管线。",
+    "category": "创意可视化",
+    "collection": "创意可视化与仿真",
+    "archetype": "3d-creative",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "3-5 小时",
+    "tech_stack": [
+      "Python",
+      "Godot",
+      "Claude Code"
+    ],
+    "tags": [
+      "Pixel Art",
+      "Godot",
+      "Claude Code",
+      "Shader",
+      "Dynamic Lighting",
+      "Agent Skills"
+    ],
+    "remix_ideas": [
+      "**极简法线像素管线原型**：抽离核心逻辑，用 Python Pillow/OpenCV 编写一个轻量 CLI 脚本，读取单张 2D 像素精灵，通过边缘与色彩拓扑自动估算法线图（Normal Map），并在本地 Web 页面中使用简短 Shader 演示鼠标移动时的动态点光源投射效果。",
+      "**MCP 驱动的端到端资产管线**：将 Python 工具库封装为标准 MCP（Model Context Protocol）服务，使 Claude Code 或桌面 Agent 能够直接调取 Aseprite 脚本导出图层，自动完成切片、法线渲染并热重载到正在运行的 Godot/Bevy 实例中进行实时漫游测试。",
+      "**程序化天气与昼夜场景实验台**：结合 Godot 4 的 2D 动态着色器与环境贴图，构建一个完全由文字驱动的天气演化沙盒；根据游戏内事件或真实天气 API，联动像素场景中的积水反射、雨滴遮蔽碰撞以及动态黄昏晨曦光影变化。"
+    ],
+    "learning_outcomes": [
+      "掌握将 AI Agent Skill（如 Claude Code 指令）集成到多媒体开发流程中的工程实践",
+      "理解 2D 像素艺术结合法线贴图（Normal Mapping）实现实时 3D 光照的核心着色器原理",
+      "学会处理像素资产中的色彩量化、网格防混叠（Pixel Consistency）及通道分离技术",
+      "熟悉 Godot 引擎中 2D/3D 混合管线及动态光照天气的集成工作流"
+    ],
+    "hn_score": 2189,
+    "hn_comments": 0,
+    "hn_url": null,
+    "project_url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "github_repo": "DeadInternetStudios/wet-pixels",
+    "github_stars": 2189
+  },
+  {
+    "item_id": "gh:Xxxxxsun/weight-space-programming",
+    "sources": [
+      "HF Papers"
+    ],
+    "region": "global",
+    "date": "2026-12-31",
+    "slug": "2026-12-31-gh-xxxxxsun-weight-space-programming",
+    "permalink": "/projects/2026-12-31-gh-xxxxxsun-weight-space-programming/",
+    "title": "When Agents Can Rewrite Model Weights (Xxxxxsun/weight-space-programming)",
+    "title_cn": "权重空间编程：当 Agent 开始直接重写神经网络参数",
+    "one_liner": "探索前沿编码 Agent 脱离反向传播梯度、直接改写大模型权重参数以调控行为与修复故障的全新范式",
+    "category": "AI与Agent",
+    "collection": "前沿 Agent 范式",
+    "archetype": "ai-science",
+    "cool_factor": 5,
+    "reproducibility": 3,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "PyTorch"
+    ],
+    "tags": [
+      "Weight Space",
+      "PyTorch",
+      "AI Agent",
+      "Mechanistic Interpretability",
+      "Model Alignment",
+      "Triton"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：抽离项目中的稀疏定位与权重修改逻辑，设计一个 2-4 小时的'模型消歧外科手术'实验。选取小型开源模型（如 Qwen 或 Llama 小参数版），让 Agent 通过脚本直接修改输出层/特定注意力头的若干权重，使模型在特定指令下的高频重复 Bug 被定向移除，体验纯无梯度的参数重写。",
+      "前沿跨界进阶：结合 MCP（Model Context Protocol）协议与本地调试工具，构建一个'Checkpoint 自动化巡检与热修补 Agent'。当本地监控探测到强化学习训练出现 collapse 或特定幻觉模式时，Agent 自动调用 Triton / PyTorch 检查工具定位病态神经元，并在后台以无梯度方式实施权重修复与能力回退验证。",
+      "真实场景延伸：落地到企业级私有化模型的'安全红线强行封堵'。针对传统微调极易遗忘且微调代价高的痛点，开发一套模型安全补丁引擎，通过 Agent 直接在模型权重空间注入安全抑制向量或改写关键路由权重，无需消耗 GPU 资源重新微调即可低成本阻断特定高风险输出。"
+    ],
+    "learning_outcomes": [
+      "理解无梯度权重空间编程（Weight-Space Programming）的底层原理与边界",
+      "掌握使用 safetensors 与 PyTorch 直接检视、定位并外科手术式修改模型参数的技术",
+      "掌握利用 Agent 自动化评估模型行为漂移与 Checkpoint 损坏恢复的工程方法",
+      "深入理解大语言模型输出格式约束、循环重复等行为在参数矩阵中的对应表征"
+    ],
+    "hn_score": 88,
+    "hn_comments": 4,
+    "hn_url": null,
+    "project_url": "https://github.com/Xxxxxsun/weight-space-programming",
+    "github_repo": "Xxxxxsun/weight-space-programming",
+    "github_stars": 3
+  },
+  {
+    "item_id": "51122864",
+    "hn_id": 51122864,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-31",
+    "slug": "2026-12-31-hn-51122864-strict-peer-to-peer-mac-screen-sharing-powered-b",
+    "permalink": "/projects/2026-12-31-hn-51122864-strict-peer-to-peer-mac-screen-sharing-powered-b/",
+    "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+    "title_cn": "Strict：基于 Tailscale 与 Apple Silicon 原生硬件流水线的点对点 Mac 屏幕共享",
+    "one_liner": "抛弃传统 VNC 与中心化中继，利用 ScreenCaptureKit 与 VideoToolbox 打造低延迟 P2P 远程桌面",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "kernel-infra",
+    "cool_factor": 4,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Swift",
+      "Tailscale",
+      "ScreenCaptureKit",
+      "VideoToolbox"
+    ],
+    "tags": [
+      "macOS",
+      "Swift",
+      "ScreenCaptureKit",
+      "VideoToolbox",
+      "Tailscale",
+      "P2P"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：使用 Swift 构建一个微型 CLI/GUI 演示原型，调用 ScreenCaptureKit 捕获实时画面，通过 VideoToolbox 进行硬编并在本地通过 TCP Socket 推流给对端解码，体验纯原生 60FPS 零拷贝显示流程。",
+      "前沿跨界进阶：结合 Claude 或本地大模型的 Computer Use MCP 规范，将低延迟截屏流水线与无头 Mac 绑定，让 AI Agent 能实时感知屏幕并调用操作接口完成 Xcode 签名或证书确认等繁琐图形任务。",
+      "真实场景延伸：打造一套专门面向团队私有 Mac 构建集群（Mac Studio / Mac mini）的集中化诊断运维看板，搭配 WebCodecs 网页端免客户端查看，实现安全且无需配置公网端口的自托管私有云桌面。"
+    ],
+    "learning_outcomes": [
+      "掌握 ScreenCaptureKit 的低延迟屏幕与系统音频捕获最佳实践",
+      "理解 VideoToolbox 硬件加速 HEVC/H.264 的低延迟率控与 IOSurface 零拷贝显存渲染原理",
+      "学会结合 WireGuard/Tailscale 点对点网络与身份验证机制构建零信任远程交互服务"
+    ],
+    "hn_score": 56,
+    "hn_comments": 27,
+    "hn_url": "https://news.ycombinator.com/item?id=51122864",
+    "project_url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+    "github_repo": null,
+    "github_stars": null
+  },
+  {
+    "item_id": "51102408",
+    "hn_id": 51102408,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2026-12-31",
+    "slug": "2026-12-31-hn-51102408-running-qwen4-35b-a3b-without-quantization-on-a",
+    "permalink": "/projects/2026-12-31-hn-51102408-running-qwen4-35b-a3b-without-quantization-on-a/",
+    "title": "Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU",
+    "title_cn": "AmaFloat：基于熵编码的无损 BF16 权重压缩与极速推理运行时",
+    "one_liner": "利用 Huffman 熵编码实现 33% 无损显存压缩，在消费级轻薄本上实现超高吞吐的 BF16 LLM 推理。",
+    "category": "系统与架构",
+    "collection": "硬核系统与编译器",
+    "archetype": "systems-lang",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust",
+      "CUDA",
+      "Huffman Coding"
+    ],
+    "tags": [
+      "Rust",
+      "CUDA",
+      "Huffman Coding",
+      "LLM Inference",
+      "BF16",
+      "Lossless Compression"
+    ],
+    "remix_ideas": [
+      "极简核心复刻：抽离出核心思想，使用 Rust 编写一个小型 CLI 工具，提取真实 Hugging Face 权重的 BF16 浮点张量，统计其指数和高位尾数的频次分布并生成 Huffman Codebook，实现一个 2-4 小时即可跑通的权重压缩率分析器与 CPU 解压验证脚本。",
+      "前沿跨界进阶：结合 WebAssembly 与 WebGPU 构建浏览器端即时解压引擎。参考社区开发者提出的浏览器 ML Playground 需求，将 `.amaf` 格式解码器编译为 Wasm/WebGPU Shader，让网页端运行大模型时模型下载体积缩减 33%，并实现显卡端零延迟流式显存灌载。",
+      "真实场景延伸：将无损 Huffman 权重解压管线深度嵌入到私有化代码审计或严苛金融分析的边缘推理节点（如配备 16GB 显存显卡的工程师工作站），在杜绝任何有损量化导致的幻觉/精度退化的前提下，提升单卡批量推理的上下文承载力与 Token 吞吐速度。"
+    ],
+    "learning_outcomes": [
+      "深入理解 BF16 浮点数表示规范及大模型权重张量的统计分布特征与信息熵边界。",
+      "掌握 Huffman 熵编码在二进制权重流压缩与解压中的系统级工程实现。",
+      "学会用 Rust 结合 GPU 底层 API（CUDA/Vulkan/Metal）编写高效的流式解压算子以突破显存带宽瓶颈。",
+      "理解大语言模型推理中的带宽受限（Memory Bound）瓶颈及利用计算换吞吐的设计取舍。"
+    ],
+    "hn_score": 26,
+    "hn_comments": 13,
+    "hn_url": "https://news.ycombinator.com/item?id=51102408",
+    "project_url": "https://github.com/AmaLS367/AmaFloat",
+    "github_repo": "AmaLS367/AmaFloat",
+    "github_stars": 209
+  },
+  {
+    "item_id": "gh:Sphere-AI-Lab/PixelWorld",
+    "sources": [
+      "HF Papers"
+    ],
+    "region": "global",
+    "date": "2026-12-31",
+    "slug": "2026-12-31-gh-sphere-ai-lab-pixelworld",
+    "permalink": "/projects/2026-12-31-gh-sphere-ai-lab-pixelworld/",
+    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming (Sphere-AI-Lab/PixelWorld)",
+    "title_cn": "PixelWorld：基于大模型像素编程的物理一致性视频生成框架",
+    "one_liner": "无需物理引擎与扩散模型，让大模型直接编写 Python 像素渲染代码生成物理一致的动态视频",
+    "category": "AI与Agent",
+    "collection": "创意可视化与仿真",
+    "archetype": "video-gen",
+    "cool_factor": 5,
+    "reproducibility": 3,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "PyTorch",
+      "Diffusion Models"
+    ],
+    "tags": [
+      "Video Generation",
+      "World Models",
+      "Pixel Programming",
+      "Embodied AI",
+      "Python",
+      "LLM Code Generation"
+    ],
+    "remix_ideas": [
+      "**极简核心复刻**：搭建轻量沙箱环境，提示 LLM 编写仅包含 NumPy 矩阵计算的 2D 物理运动（如弹性碰撞、重力单摆或流体粒子），将计算结果直接转为 MP4 视频，实现一个 2-4 小时即可跑通的“代码物理视频生成”原型。",
+      "**前沿跨界进阶**：结合 WebGPU 与 MCP（Model Context Protocol），让大语言模型 Agent 能够调用浏览器的计算着色器（Compute Shader）实时执行像素编程逻辑，实现在线零延迟渲染与交互式物理沙盒探索。",
+      "**真实场景延伸**：落地于具身智能（Embodied AI）中的零成本合成数据生成管线，自动生成带有精确力学参数（质量、摩擦力、重力矢量）标注的机械臂抓取与避障视频数据集，辅助机器人策略预训练。"
+    ],
+    "learning_outcomes": [
+      "理解物理一致性视频生成中扩散模型与像素编程范式的根本差异",
+      "掌握引导大语言模型进行物理动力学推导与底层像素渲染的代码合成 Prompt 工程",
+      "掌握构建安全可控的 Python 动态代码执行沙箱与帧序列流式编码技术"
+    ],
+    "hn_score": 20,
+    "hn_comments": 3,
+    "hn_url": null,
+    "project_url": "https://github.com/Sphere-AI-Lab/PixelWorld",
+    "github_repo": "Sphere-AI-Lab/PixelWorld",
+    "github_stars": 34
+  },
+  {
     "item_id": "gh:everettjf/PocketNT",
     "sources": [
       "GitHub"

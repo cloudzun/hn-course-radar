@@ -429,6 +429,11 @@
     "shortlisted": false,
     "url": "https://melb.now/"
   },
+  "51102057": {
+    "date": "2026-12-31",
+    "shortlisted": false,
+    "url": "https://starposure.com/"
+  },
   "51102137": {
     "date": "2026-12-30",
     "shortlisted": false,
@@ -438,6 +443,11 @@
     "date": "2026-12-30",
     "shortlisted": false,
     "url": "https://github.com/constantterm/gln"
+  },
+  "51102408": {
+    "date": "2026-12-31",
+    "shortlisted": true,
+    "url": "https://github.com/AmaLS367/AmaFloat"
   },
   "51104266": {
     "date": "2026-12-30",
@@ -453,6 +463,21 @@
     "date": "2026-12-30",
     "shortlisted": true,
     "url": "https://github.com/simeronAI/marlin"
+  },
+  "51115721": {
+    "date": "2026-12-31",
+    "shortlisted": false,
+    "url": "https://trexgamestudio.com/games/immortal-rex-chess"
+  },
+  "51120843": {
+    "date": "2026-12-31",
+    "shortlisted": false,
+    "url": "https://github.com/xraymemory/shrooms.md"
+  },
+  "51122864": {
+    "date": "2026-12-31",
+    "shortlisted": true,
+    "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing"
   },
   "gh:walidboulanouar/freefall": {
     "date": "2026-12-18",
@@ -1746,5 +1771,88 @@
   "url:https://qbitai.com/2026/12/520025.html": {
     "date": "2026-12-30",
     "shortlisted": true
+  },
+  "gh:DeadInternetStudios/wet-pixels": {
+    "date": "2026-12-31",
+    "shortlisted": true,
+    "url": "https://github.com/DeadInternetStudios/wet-pixels"
+  },
+  "url:https://github.com/DeadInternetStudios/wet-pixels": {
+    "date": "2026-12-31",
+    "shortlisted": true
+  },
+  "url:https://github.com/xraymemory/shrooms.md": {
+    "date": "2026-12-31",
+    "shortlisted": false
+  },
+  "url:https://strict.ai/blog/peer-to-peer-mac-screen-sharing": {
+    "date": "2026-12-31",
+    "shortlisted": true
+  },
+  "url:https://trexgamestudio.com/games/immortal-rex-chess": {
+    "date": "2026-12-31",
+    "shortlisted": false
+  },
+  "url:https://github.com/AmaLS367/AmaFloat": {
+    "date": "2026-12-31",
+    "shortlisted": true
+  },
+  "url:https://starposure.com/": {
+    "date": "2026-12-31",
+    "shortlisted": false
+  },
+  "gh:Xxxxxsun/weight-space-programming": {
+    "date": "2026-12-31",
+    "shortlisted": true,
+    "url": "https://github.com/Xxxxxsun/weight-space-programming"
+  },
+  "url:https://github.com/Xxxxxsun/weight-space-programming": {
+    "date": "2026-12-31",
+    "shortlisted": true
+  },
+  "gh:Aixio-AI/DesignX": {
+    "date": "2026-12-31",
+    "shortlisted": false,
+    "url": "https://github.com/Aixio-AI/DesignX"
+  },
+  "url:https://github.com/Aixio-AI/DesignX": {
+    "date": "2026-12-31",
+    "shortlisted": false
+  },
+  "gh:Sphere-AI-Lab/PixelWorld": {
+    "date": "2026-12-31",
+    "shortlisted": true,
+    "url": "https://github.com/Sphere-AI-Lab/PixelWorld"
+  },
+  "url:https://github.com/Sphere-AI-Lab/PixelWorld": {
+    "date": "2026-12-31",
+    "shortlisted": true
+  },
+  "gh:ACEEE-1222/LossSlice": {
+    "date": "2026-12-31",
+    "shortlisted": false,
+    "url": "https://github.com/ACEEE-1222/LossSlice"
+  },
+  "url:https://github.com/ACEEE-1222/LossSlice": {
+    "date": "2026-12-31",
+    "shortlisted": false
+  },
+  "gh:KainingLiu/MemGist": {
+    "date": "2026-12-31",
+    "shortlisted": false,
+    "url": "https://github.com/KainingLiu/MemGist"
+  },
+  "url:https://github.com/KainingLiu/MemGist": {
+    "date": "2026-12-31",
+    "shortlisted": false
+  },
+  "lb:qhmynj": {
+    "date": "2026-12-31",
+    "shortlisted": false,
+    "url": "https://kol-ot.org/en"
+  },
+  "url:https://kol-ot.org/en": {
+    "date": "2026-12-31",
+    "shortlisted": false
   }
 }
