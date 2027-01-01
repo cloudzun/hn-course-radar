@@ -2025,5 +2025,122 @@
   "url:https://github.com/eisbaw/rustc-brr": {
     "date": "2027-01-01",
     "shortlisted": false
+  },
+  "gh:future-agi/trajectdb": {
+    "date": "2027-01-01",
+    "shortlisted": false,
+    "url": "https://github.com/future-agi/trajectdb"
+  },
+  "url:https://github.com/future-agi/trajectdb": {
+    "date": "2027-01-01",
+    "shortlisted": false
+  },
+  "gh:priyankavergadia/fde-cookbook": {
+    "date": "2027-01-01",
+    "shortlisted": true,
+    "url": "https://github.com/priyankavergadia/fde-cookbook"
+  },
+  "url:https://github.com/priyankavergadia/fde-cookbook": {
+    "date": "2027-01-01",
+    "shortlisted": true
+  },
+  "gh:AgentlyLabs/OpenFactory": {
+    "date": "2027-01-01",
+    "shortlisted": true,
+    "url": "https://github.com/AgentlyLabs/OpenFactory"
+  },
+  "url:https://github.com/AgentlyLabs/OpenFactory": {
+    "date": "2027-01-01",
+    "shortlisted": true
+  },
+  "gh:adaptyteam/paywall-expert": {
+    "date": "2027-01-01",
+    "shortlisted": false,
+    "url": "https://github.com/adaptyteam/paywall-expert"
+  },
+  "url:https://github.com/adaptyteam/paywall-expert": {
+    "date": "2027-01-01",
+    "shortlisted": false
+  },
+  "gh:realMatthewhsu/folkbench-mcp": {
+    "date": "2027-01-01",
+    "shortlisted": true,
+    "url": "https://github.com/realMatthewhsu/folkbench-mcp"
+  },
+  "url:https://github.com/realMatthewhsu/folkbench-mcp": {
+    "date": "2027-01-01",
+    "shortlisted": true
+  },
+  "gh:dream-num/openworkspace": {
+    "date": "2027-01-01",
+    "shortlisted": true,
+    "url": "https://github.com/dream-num/openworkspace"
+  },
+  "url:https://github.com/dream-num/openworkspace": {
+    "date": "2027-01-01",
+    "shortlisted": true
+  },
+  "gh:corpdock-ai/corpdock": {
+    "date": "2027-01-01",
+    "shortlisted": true,
+    "url": "https://github.com/corpdock-ai/corpdock"
+  },
+  "url:https://github.com/corpdock-ai/corpdock": {
+    "date": "2027-01-01",
+    "shortlisted": true
+  },
+  "gh:spytensor/muster": {
+    "date": "2027-01-01",
+    "shortlisted": false,
+    "url": "https://github.com/spytensor/muster"
+  },
+  "url:https://github.com/spytensor/muster": {
+    "date": "2027-01-01",
+    "shortlisted": false
+  },
+  "gh:bigww41/xiaogit": {
+    "date": "2027-01-01",
+    "shortlisted": false,
+    "url": "https://github.com/bigww41/xiaogit"
+  },
+  "url:https://github.com/bigww41/xiaogit": {
+    "date": "2027-01-01",
+    "shortlisted": false
+  },
+  "gh:corpdock-ai/tencent-fde-tccp-prep": {
+    "date": "2027-01-01",
+    "shortlisted": false,
+    "url": "https://github.com/corpdock-ai/tencent-fde-tccp-prep"
+  },
+  "url:https://github.com/corpdock-ai/tencent-fde-tccp-prep": {
+    "date": "2027-01-01",
+    "shortlisted": false
+  },
+  "gh:felixpy/tailfin": {
+    "date": "2027-01-01",
+    "shortlisted": false,
+    "url": "https://github.com/felixpy/tailfin"
+  },
+  "url:https://github.com/felixpy/tailfin": {
+    "date": "2027-01-01",
+    "shortlisted": false
+  },
+  "gh:Ade-Adeleke/judge-checker": {
+    "date": "2027-01-01",
+    "shortlisted": true,
+    "url": "https://github.com/Ade-Adeleke/judge-checker"
+  },
+  "url:https://github.com/Ade-Adeleke/judge-checker": {
+    "date": "2027-01-01",
+    "shortlisted": true
+  },
+  "gh:XHToken/spark-ace-harness": {
+    "date": "2027-01-01",
+    "shortlisted": false,
+    "url": "https://github.com/XHToken/spark-ace-harness"
+  },
+  "url:https://github.com/XHToken/spark-ace-harness": {
+    "date": "2027-01-01",
+    "shortlisted": false
   }
 }

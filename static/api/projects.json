@@ -1,5 +1,107 @@
 [
   {
+    "item_id": "gh:dream-num/openworkspace",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-gh-dream-num-openworkspace",
+    "permalink": "/projects/2027-01-01-gh-dream-num-openworkspace/",
+    "title": "dream-num/openworkspace — An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, Pro",
+    "title_cn": "OpenWorkspace: 面向企业与 AI Agent 的全功能开源协同工作空间",
+    "one_liner": "把文档、网盘、即时通信、会议与邮件统一接入共享上下文与本体知识图谱的开源 Agentic 办公套件",
+    "category": "WorkBuddy与办公提效",
+    "collection": "WorkBuddy 办公提效",
+    "archetype": "office-automation",
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "TypeScript",
+      "AI Ops",
+      "Google Workspace",
+      "LLMOps"
+    ],
+    "tags": [
+      "OpenWorkspace",
+      "MCP",
+      "TypeScript",
+      "LLMOps",
+      "AIOps",
+      "Agentic Workspace"
+    ],
+    "remix_ideas": [
+      "**FDE / AI Coding / WorkBuddy 课程案例化**：将 OpenWorkspace 的 MCP 与 A2A 协议层抽取为学员实战沙盒，编写 SKILL.md 指引学员开发一个可同时跨 Chat、Mail 与 Drive 调度的'虚拟项目经理 Agent'，演练 Agentic 办公系统的上下文权限控制与状态流转。",
+      "**CF + Vibe Coding 轻量复刻**：使用 Cloudflare Workers + D1 数据库搭配 Tailwind CSS 打造一个轻量化'个人 Agent 工作台'，用 Workers 部署轻量 MCP 聚合接口，将个人便签、日历与任务抽象为微型知识本体并在边缘侧极速运行。",
+      "**办公/企业场景工作流叠加**：利用 OpenWorkspace 的 CLI 和 MCP 接口，与飞书或企微工作流打通，搭建跨办公生态的 WorkBuddy Connector，实现外部即时通知拉取 OpenWorkspace 知识图谱事实、执行自动化报表并触发决策闸门核准。"
+    ],
+    "learning_outcomes": [
+      "掌握 MCP 与 A2A 协议在复杂办公多应用场景下的统一接入与调用机制",
+      "理解如何为 AI 协作系统设计共享上下文模型与业务本体（Ontology）知识图谱",
+      "学习构建同时服务于人类 UI 交互与 Agent 自动化执行的全栈 Agentic 系统架构"
+    ],
+    "hn_score": 2670,
+    "hn_comments": 81,
+    "hn_url": null,
+    "project_url": "https://github.com/dream-num/openworkspace",
+    "github_repo": "dream-num/openworkspace",
+    "github_stars": 2670
+  },
+  {
+    "item_id": "gh:AgentlyLabs/OpenFactory",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-gh-agentlylabs-openfactory",
+    "permalink": "/projects/2027-01-01-gh-agentlylabs-openfactory/",
+    "title": "AgentlyLabs/OpenFactory — The open standard for AI factories, running on the AI plans you already pay for. Connect C",
+    "title_cn": "OpenFactory：多Agent软件制造工厂与多模型协同终端",
+    "one_liner": "统一连接Claude Code、Codex等已有订阅，实现一个AI写代码、另一个AI做审查的流水线软件工厂",
+    "category": "AI Coding工程",
+    "collection": "AI Coding 工程实战",
+    "archetype": "ai-coding-workflow",
+    "cool_factor": 5,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "JavaScript",
+      "Claude Code",
+      "Codex",
+      "Agents"
+    ],
+    "tags": [
+      "Claude Code",
+      "Codex",
+      "Coding Agents",
+      "Software Factory",
+      "JavaScript",
+      "CLI"
+    ],
+    "remix_ideas": [
+      "FDE / AI Coding / WorkBuddy 课程案例化：将其流水线规范拆解为教学实验，引导学员基于 SKILL.md 编写多智能体规约，在终端演练'Claude Code 生成业务逻辑 + Codex 自动编写对抗性单元测试'的标准工单闭环。",
+      "CF + Vibe Coding 轻量复刻：使用 Cloudflare Pages + Workers + D1 构建中文可视化 Web 看板，结合现代 Web 终端组件模拟 OpenFactory 的配额监控与流水线流转，利用 D1 存储流水线任务状态与审核记录。",
+      "办公/企业场景工作流叠加：结合飞书或企微 Webhook 与 MCP 评测闸门，将流水线中的 Review 环节挂接到企业即时通讯群，在关键代码合并时触发双模型交叉审计，未通过则自动阻断部署并推送告警。"
+    ],
+    "learning_outcomes": [
+      "掌握多 AI Coding 命令行工具的统一整合与会话管道串联技巧",
+      "理解零依赖 CLI 架构与以文件夹规范（Spec）定义工程流水线的设计思路",
+      "掌握双模型协同校验模式（一个构建、一个审查、人类裁决）的落地实施规范"
+    ],
+    "hn_score": 1520,
+    "hn_comments": 3,
+    "hn_url": null,
+    "project_url": "https://github.com/AgentlyLabs/OpenFactory",
+    "github_repo": "AgentlyLabs/OpenFactory",
+    "github_stars": 1520
+  },
+  {
     "item_id": "gh:AliSharjeell/BUADive",
     "sources": [
       "GitHub"
@@ -47,6 +149,110 @@
     "project_url": "https://github.com/AliSharjeell/BUADive",
     "github_repo": "AliSharjeell/BUADive",
     "github_stars": 1453
+  },
+  {
+    "item_id": "gh:realMatthewhsu/folkbench-mcp",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-gh-realmatthewhsu-folkbench-mcp",
+    "permalink": "/projects/2027-01-01-gh-realmatthewhsu-folkbench-mcp/",
+    "title": "realMatthewhsu/folkbench-mcp — Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、",
+    "title_cn": "Folkbench MCP：为编程助手植入实时 AI 中转比价与可用性评测",
+    "one_liner": "连接 Claude Code 与 Cursor 的 AI API 中转站实时延迟、可用率与计费比价 MCP 服务器",
+    "category": "WorkBuddy与办公提效",
+    "collection": "WorkBuddy 办公提效",
+    "archetype": "workspace-mcp",
+    "cool_factor": 5,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "入门",
+    "estimated_hours": "2-4 小时",
+    "tech_stack": [
+      "TypeScript",
+      "MCP",
+      "Claude API"
+    ],
+    "tags": [
+      "MCP",
+      "TypeScript",
+      "Claude API",
+      "Cursor",
+      "API Routing",
+      "Benchmarking"
+    ],
+    "remix_ideas": [
+      "**FDE / AI Coding 课程案例化**：将 Folkbench 作为《AI Agent 生产级集成与路由容灾》实验案例，指导学员编写 SKILL.md 规则，训练 Claude Code 在遇到 API 429 或高延迟时，自动通过 MCP 工具调用比价榜单，实现动态重试并热切换兜底 API。",
+      "**CF + Vibe Coding 轻量复刻**：使用 Cloudflare Workers + D1 数据库快速复刻一套微型 API 监控中转测速服务。利用 Workers Cron 定时对常用中转站执行 Ping/TTFT 与降智探测，边缘就近缓存评分结果，以 Server-Sent Events (SSE) 协议暴露给本地 Cursor / VS Code。",
+      "**办公/企业场景工作流叠加**：结合企业内部的 WorkBuddy Connector 与飞书/企微机器人，搭建**大模型采购与成本审计闸门**。每当业务线申请接入新的大模型中转商时，机器人自动触发 MCP 工具生成包含可用率、首字延迟和单 Token 综合成本的比对报告，拦截劣质掺水中转站。"
+    ],
+    "learning_outcomes": [
+      "掌握标准 Model Context Protocol (MCP) 的 stdio 与 Streamable HTTP 通信规范与开发",
+      "理解大模型中转站可用率、首字延迟（TTFT）与掺水降智检测的评测原理",
+      "学会通过 Agent Skills 与 SKILL.md 引导编码助手实现动态 API 选型与容灾切换",
+      "构建基于 TypeScript 的外部运维数据检索与比价工具链"
+    ],
+    "hn_score": 1226,
+    "hn_comments": 2,
+    "hn_url": null,
+    "project_url": "https://github.com/realMatthewhsu/folkbench-mcp",
+    "github_repo": "realMatthewhsu/folkbench-mcp",
+    "github_stars": 1226
+  },
+  {
+    "item_id": "gh:corpdock-ai/corpdock",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-gh-corpdock-ai-corpdock",
+    "permalink": "/projects/2027-01-01-gh-corpdock-ai-corpdock/",
+    "title": "corpdock-ai/corpdock — CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Olla",
+    "title_cn": "CorpDock (企坞)：轻量开源企业级 AI Agent 交付工作台",
+    "one_liner": "2C4G 单机秒级拉起的轻量企业 AI 工作台，无缝打通飞书、钉钉与企微生态及本地沙箱审批流",
+    "category": "FDE与企业交付",
+    "collection": "FDE 企业智能体交付",
+    "archetype": "enterprise-workbench",
+    "cool_factor": 5,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "TypeScript",
+      "Golang",
+      "Docker",
+      "Feishu",
+      "DingTalk",
+      "Ollama"
+    ],
+    "tags": [
+      "Enterprise AI",
+      "Agent Workbench",
+      "Golang",
+      "Docker",
+      "Feishu",
+      "HITL"
+    ],
+    "remix_ideas": [
+      "在 FDE / AI Coding 课程中，以 CorpDock 为基座开发'企业智能报销与审批 Agent'实战沙盒，学员通过编写自定义 SKILL.md 插件与 HITL 审批策略，练习在离线沙箱中调试真实的企业业务流程。",
+      "基于 Cloudflare Workers + D1 + Workers AI / Pages 进行边缘架构轻量复刻，重构一套无服务器版本的'微型企业 Bot 路由网关'，在边缘节点实现飞书/企微 Webhook 验签、KV 缓存与轻量对话调度。",
+      "将系统中的 HITL 人机审批流与飞书审批/企微待办深度集成，结合 MCP 协议打通企业 ERP/CRM 数据接口，构建从'群内 @ 提问 -> 调取业务数据 -> 触发企业审批卡片 -> 执行写入'的全链路评测闸门。"
+    ],
+    "learning_outcomes": [
+      "掌握轻量级企业私有化 AI Agent 工作台的容器编排与全栈架构设计（Go + React 19 + pgvector）",
+      "学会飞书、钉钉、企业微信三端统一消息事件接入与人机协同审批（HITL）流控实现",
+      "理解企业知识库与本地断网沙箱的安全隔离机制，掌握 KV 缓存与本地模型（Ollama/DeepSeek）的集成优化"
+    ],
+    "hn_score": 1030,
+    "hn_comments": 10,
+    "hn_url": null,
+    "project_url": "https://github.com/corpdock-ai/corpdock",
+    "github_repo": "corpdock-ai/corpdock",
+    "github_stars": 1030
   },
   {
     "item_id": "gh:gmidave/ai-motion-studio",
@@ -101,6 +307,57 @@
     "github_stars": 748
   },
   {
+    "item_id": "gh:priyankavergadia/fde-cookbook",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-gh-priyankavergadia-fde-cookbook",
+    "permalink": "/projects/2027-01-01-gh-priyankavergadia-fde-cookbook/",
+    "title": "priyankavergadia/fde-cookbook — How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnabl",
+    "title_cn": "FDE 智能体实战料理手册：30 天工程落地与交付兵法",
+    "one_liner": "专为 AI 前线交付工程师打造的 30 套系统设计菜谱与免 API Key 运行沙盒",
+    "category": "FDE与企业交付",
+    "collection": "FDE 企业智能体交付",
+    "archetype": "fde-cookbook",
+    "cool_factor": 5,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "Agents",
+      "Claude"
+    ],
+    "tags": [
+      "FDE",
+      "AIAgents",
+      "SystemDesign",
+      "Claude",
+      "Python",
+      "Evals"
+    ],
+    "remix_ideas": [
+      "**FDE / AI Coding / WorkBuddy 课程案例化**：将 30 个系统设计案例转化为企业级实战实验包，提取其中的七步设计法作为每个教学模块的验收模板，编写统一的 SKILL.md 交付标准规范，使学员在沙盒中掌握从需求拆解到 Evals 评测闸门的完整落地流程。",
+      "**CF + Vibe Coding 轻量复刻**：利用 Cloudflare Workers + D1 将 30 个 Python 纯本地 Demo 转换为全球边缘部署的交互式 AI 系统设计可视化看板，前端结合现代 Web 画布动态展示系统拓扑架构，打造适合国内开发者的极速免翻墙学习与复刻工作台。",
+      "**办公/企业场景工作流叠加**：将 FDE 的需求收集与评估闭环封装为标准的 MCP 工具协议，无缝接入飞书与企业微信群聊机器人或 WorkBuddy Connector，在客户提出定制 AI 诉求时，自动调用 CRAZY 框架生成架构设计草案与风险评测矩阵。"
+    ],
+    "learning_outcomes": [
+      "掌握企业级 FDE 前线部署工程师的七步系统设计框架与交付闭环",
+      "理解如何通过免 API Key 沙盒与 Evals 机制快速构建 AI 验证原型",
+      "掌握面向客户交付时的 CRAZY 沟通方法论与系统风险防御策略",
+      "具备在 90 天内规划落地高可用 AI Agents 交付体系的方法论储备"
+    ],
+    "hn_score": 504,
+    "hn_comments": 9,
+    "hn_url": null,
+    "project_url": "https://github.com/priyankavergadia/fde-cookbook",
+    "github_repo": "priyankavergadia/fde-cookbook",
+    "github_stars": 504
+  },
+  {
     "item_id": "gh:boraiks/illustrate",
     "sources": [
       "GitHub"
@@ -148,6 +405,56 @@
     "project_url": "https://github.com/boraiks/illustrate",
     "github_repo": "boraiks/illustrate",
     "github_stars": 387
+  },
+  {
+    "item_id": "gh:Ade-Adeleke/judge-checker",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-gh-ade-adeleke-judge-checker",
+    "permalink": "/projects/2027-01-01-gh-ade-adeleke-judge-checker/",
+    "title": "Ade-Adeleke/judge-checker — Every eval tool asks an LLM for a score. judge-checker tells you whether to believe it, an",
+    "title_cn": "judge-checker: LLM 评测裁判的校准与可信度质检器",
+    "one_liner": "给 AI 裁判做体检：量化 LLM-as-a-Judge 可信度并校正评估偏差",
+    "category": "FDE与企业交付",
+    "collection": "FDE 企业智能体交付",
+    "archetype": "fde-eval",
+    "cool_factor": 5,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "2-4 小时",
+    "tech_stack": [
+      "Python",
+      "LLM",
+      "Evaluations",
+      "Agents"
+    ],
+    "tags": [
+      "LLM Evaluation",
+      "LLM-as-a-Judge",
+      "FDE",
+      "Python",
+      "AI Quality Gate"
+    ],
+    "remix_ideas": [
+      "**FDE / AI Coding / WorkBuddy 课程案例化**：将 judge-checker 封装为评测阶段的核心实战 Lab。在 SKILL.md 中定义‘AI 裁判校准与纠偏工作流’，指导学员在使用 Claude/GPT 评估客服智能体对话质量时，先采集 50 条人工标注样本运行 validate，推导打分置信区间并纠偏，作为毕业项目交付的必备 Quality Gate。",
+      "**CF + Vibe Coding 轻量复刻**：利用 Cloudflare Workers + D1 搭建轻量无服务器版“评测裁判体检台”。前端采用 React/Tailwind 拖拽上传 JSONL 评测文件，Edge 端通过轻量统计库实时计算 Kappa 系数与偏见指数，渲染可视化 Judge Card 并持久化至 D1，提供类似 Shields.io 的动态 SVG 徽章托管服务。",
+      "**办公/企业场景工作流叠加**：作为 MCP（Model Context Protocol）服务或 GitHub Action 门禁接入飞书/企微流水线。当企业知识库智能体或自动化交付 PR 提交时，自动触发评测；若 LLM-Judge 的 Kappa 值低于 0.6 或误判率超过阈值，直接在企微告警拦截，并推送 HTML 体检报告供专家做二次核验。"
+    ],
+    "learning_outcomes": [
+      "理解 LLM-as-a-Judge 的典型固有偏差（位置偏差、长度偏爱与自偏好）及其检测策略",
+      "掌握 Cohen/Fleiss Kappa 等一致性统计量在 AI 评测中的实际计算与纠偏原理",
+      "学会通过 CI/CD 质量闸门（Quality Gate）构建端到端可靠的企业级 Agent 自动化评测流水线"
+    ],
+    "hn_score": 292,
+    "hn_comments": 10,
+    "hn_url": null,
+    "project_url": "https://github.com/Ade-Adeleke/judge-checker",
+    "github_repo": "Ade-Adeleke/judge-checker",
+    "github_stars": 292
   },
   {
     "item_id": "51129845",
