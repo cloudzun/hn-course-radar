@@ -13,7 +13,7 @@ draft: false
 
 ## 👨‍🏫 主理人与讲师简介
 
-**程尊华（CloudZun）** — 企业级 AI 与云原生实战讲师 · 独立课程研发  
+**程尊华 (Abraham Cheng) · CloudZun** — 企业级 AI 与云原生实战讲师 · 独立课程研发  
 原微软（中国）解决方案技术专家（TSP） · 前埃森哲技术经理
 
 - **一线积淀**：2000 年投身企业级 IT 技术与培训一线，累计实战授课 **10,000+ 小时**，服务超过 **14,000 名**技术骨干与管理者，覆盖银行、证券、保险、通信运营商、能源与大型制造等行业。
@@ -22,7 +22,7 @@ draft: false
 
 ### 更多课程与合作联系
 
-- **讲师官网 & 45 门完整课程目录**：[www.huaqloud.com](https://www.huaqloud.com) ｜ 同步主站：[www.cloudzun.com](https://www.cloudzun.com)
+- **讲师官网 & 45 门完整课程目录**：[程尊华 (Abraham Cheng) · HuaQloud 官网](https://www.huaqloud.com) ｜ 同步主站：[程尊华 (Abraham Cheng) · CloudZun 主站](https://www.cloudzun.com)
 - **微信**：`flagzun`（欢迎交流企业内训、课程共建或案例线索）
 - **邮箱**：[info@cloudzun.com](mailto:info@cloudzun.com) ｜ 常驻上海，面向全国交付
 
