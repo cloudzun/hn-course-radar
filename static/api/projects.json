@@ -1,5 +1,258 @@
 [
   {
+    "item_id": "gh:AliSharjeell/BUADive",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-gh-alisharjeell-buadive",
+    "permalink": "/projects/2027-01-01-gh-alisharjeell-buadive/",
+    "title": "AliSharjeell/BUADive — Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid ta",
+    "title_cn": "BUADive：基于 Rust 的极速本地桌面操控智能体",
+    "one_liner": "用 Rust 实现的流式语音操控桌面 Agent，支持在执行任务中途随时打断与修正。",
+    "category": "AI与Agent应用",
+    "collection": "Agent/MCP 实战范式",
+    "archetype": "agent-skill",
+    "cool_factor": 4,
+    "reproducibility": 3,
+    "teaching_value": 4,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust",
+      "Speech Recognition",
+      "Computer Vision"
+    ],
+    "tags": [
+      "Rust",
+      "Computer Use",
+      "AI Agent",
+      "Local-First",
+      "UI Automation"
+    ],
+    "remix_ideas": [
+      "CF + Vibe Coding 极简复刻：使用 Cloudflare Workers + WebSockets 构建轻量级桌面协同中继网关，配合 Cloudflare D1 存储操作日志与任务模板。前端采用 Vite + TS + Tailwind 构建 Web 端控制面板，利用 Web Speech API 在浏览器端流式识别语音，通过 WebSocket 桥接本地轻量 Runner，4 小时内快速搭建具有中途打断能力的浏览器级自动化演示原型。",
+      "企业 AI / 技术课程案例化：将其设计为'下一代 AI Agent 与人机协同架构'实战演练关卡。带领学员深入剖析 Agent 的'流式决策与动态中断（Steering Loop）'设计模式，对比传统阻塞式 ReAct 循环与流水线异步模式的性能差异，演练企业级桌面数字员工在复杂桌面流程中的安全沙箱隔离与容错回滚方案。",
+      "前沿跨界叠加：将 BUADive 的桌面控制流水线与 Model Context Protocol (MCP) 标准对接，发布一个 Computer-Use MCP Server。结合外部工具流与桌面应用状态感知，通过 SKILL.md 定义专属工作流，使用户只需在日常 IDE 或聊天窗口中一句话，即可指挥本地 Agent 并发完成多窗口数据搬运与复杂多模态桌面任务。"
+    ],
+    "learning_outcomes": [
+      "掌握基于 Rust 构建高性能本地桌面自动化与操作系统事件钩子的工程方法",
+      "理解 Computer Use 场景下流式输入处理与任务动态中断（Mid-task Steering）的状态机架构",
+      "掌握复用本地开发环境凭证（BYOS）与多模型 Provider 统一调度的抽象技巧"
+    ],
+    "hn_score": 1453,
+    "hn_comments": 32,
+    "hn_url": null,
+    "project_url": "https://github.com/AliSharjeell/BUADive",
+    "github_repo": "AliSharjeell/BUADive",
+    "github_stars": 1453
+  },
+  {
+    "item_id": "gh:gmidave/ai-motion-studio",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-gh-gmidave-ai-motion-studio",
+    "permalink": "/projects/2027-01-01-gh-gmidave-ai-motion-studio/",
+    "title": "gmidave/ai-motion-studio — all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & ",
+    "title_cn": "AI Motion Studio: 面向 Coding Agent 的开源动效与 3D 工作室套件",
+    "one_liner": "为 Coding Agent 量身打造的 38 项开源动效、3D 与音画管线调度控制面板",
+    "category": "AI与Agent应用",
+    "collection": "Agent/MCP 实战范式",
+    "archetype": "multi-agent-workflow",
+    "cool_factor": 4,
+    "reproducibility": 4,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "4-8 小时",
+    "tech_stack": [
+      "Python",
+      "Shell",
+      "Three.js",
+      "Remotion",
+      "Manim"
+    ],
+    "tags": [
+      "Coding Agent",
+      "Remotion",
+      "Three.js",
+      "Manim",
+      "MCP",
+      "Motion Graphics"
+    ],
+    "remix_ideas": [
+      "CF + Vibe Coding 极简复刻：使用 **Cloudflare Pages** 构建轻量化交互式分镜提示词控制台，结合 **Cloudflare Workers** 调度基于 **Three.js** 和 HTML Canvas 的实时动效预览，元数据与分镜状态持久化在 **Cloudflare D1**，实现浏览器端 0 环境门槛的 AI 动效原型生成器。",
+      "企业 AI / 技术课程案例化：将其改造为企业内部 **AI Coding Agent 工具链工程化实训关卡**。通过沙盒环境演练如何编写标准的 **AGENTS.md** 与 **SKILL.md**，让员工掌握让 Claude Code 或 Cursor 自动化编写 **Remotion** 视频组件和运行 **FFmpeg** 压制流水线的系统性方法。",
+      "前沿跨界叠加：结合 **MCP** 协议与多模态公共 API，开发一个自动化科技自媒体视频生成 Agent。由大模型读取每日 GitHub Trending 数据，自动调用 **Manim** 绘制架构图、**Three.js** 渲染动效资产并生成解说脚本，一键导出完整短视频。"
+    ],
+    "learning_outcomes": [
+      "理解如何为 Coding Agent 设计标准化路由规范（AGENTS.md 与 skills 目录结构）",
+      "掌握将 Remotion、Three.js 与 Manim 等编程式渲染工具纳入自动化管线的方法",
+      "学会配置与利用 Blender MCP 打造由提示词驱动的 3D 生成工作流"
+    ],
+    "hn_score": 748,
+    "hn_comments": 0,
+    "hn_url": null,
+    "project_url": "https://github.com/gmidave/ai-motion-studio",
+    "github_repo": "gmidave/ai-motion-studio",
+    "github_stars": 748
+  },
+  {
+    "item_id": "gh:boraiks/illustrate",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-gh-boraiks-illustrate",
+    "permalink": "/projects/2027-01-01-gh-boraiks-illustrate/",
+    "title": "boraiks/illustrate — Name a thing, get an interactive cutaway of how it works. An agent skill.",
+    "title_cn": "Illustrate：点名即生成的交互式三维解构知识图谱",
+    "one_liner": "只需输入物体或器官名称，即可由智能体动态生成可旋转、可剖切、可动画演示的交互式三维剖面解释器。",
+    "category": "微缩仿真与可视化",
+    "collection": "创意仿真与可视化",
+    "archetype": "creative-coding",
+    "cool_factor": 5,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "2-4 小时",
+    "tech_stack": [
+      "Python",
+      "Three.js",
+      "Claude Code"
+    ],
+    "tags": [
+      "Three.js",
+      "Agent Skills",
+      "Claude Code",
+      "WebGL",
+      "Interactive Explainer"
+    ],
+    "remix_ideas": [
+      "CF + Vibe Coding 极简复刻：使用 Cloudflare Pages 托管 Vite + Three.js 模版，结合 Cloudflare Workers 调用模型 API 将用户的输入（例如「复兴号高铁转向架」）拆解为三维几何基元与动作状态机，在边缘极速渲染出中文版可剖切科普微应用。",
+      "企业 AI / 技术课程案例化：在 FDE 或企业级智能体培训中作为「Agent Skill 与交互式交付物开发」的经典演练，教导学员如何将复杂业务流程（如分布式事务、数据库写穿策略）抽象为类似机械剖面的 3D 动态流程，通过编写规范的 Skill 让智能体产出企业级架构沙盒。",
+      "前沿跨界叠加：将该能力封装为标准 MCP 服务器或 SKILL.md，接入日常代码助手与多模态模型，用户在 IDE 内分析复杂算法（如 Raft、Transformer 注意力机制）时，可实时召唤出一个可交互旋转的三维数据流转剖面视图。"
+    ],
+    "learning_outcomes": [
+      "掌握为 Claude Code 等代码智能体编写高复用 Agent Skill 的方法论与上下文设计",
+      "理解使用 Three.js 动态构建剖切面（Cutaway）与机械联动分步动画的核心管线",
+      "学会将传统文本知识解释转化为高交互度 WebGL 画布的 AI Prompt 工程技巧"
+    ],
+    "hn_score": 387,
+    "hn_comments": 1,
+    "hn_url": null,
+    "project_url": "https://github.com/boraiks/illustrate",
+    "github_repo": "boraiks/illustrate",
+    "github_stars": 387
+  },
+  {
+    "item_id": "51129845",
+    "hn_id": 51129845,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-hn-51129845-picgrep-ripgrep-for-images-cat-2-on-sofa-dog-ocr",
+    "permalink": "/projects/2027-01-01-hn-51129845-picgrep-ripgrep-for-images-cat-2-on-sofa-dog-ocr/",
+    "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+    "title_cn": "Picgrep：面向终端与 AI 智能体的图像级 ripgrep",
+    "one_liner": "使用 Rust 构建的本地离线图像多维检索工具，支持物体数量、空间排布、OCR 文本及 CLIP 语义过滤。",
+    "category": "开发与效率工具",
+    "collection": "Edge 全栈微产品",
+    "archetype": "solo-micro-app",
+    "cool_factor": 4,
+    "reproducibility": 5,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Rust",
+      "CLIP",
+      "Computer Vision"
+    ],
+    "tags": [
+      "Rust",
+      "CLIP",
+      "MCP",
+      "Computer Vision",
+      "CLI",
+      "AI Agents"
+    ],
+    "remix_ideas": [
+      "**CF + Vibe Coding 极简复刻**：利用 Cloudflare Pages 搭建极简交互面板，结合 Web Worker 或 WASM 版 ONNX Runtime 在浏览器本地运行轻量 OCR 与小尺寸 CLIP 特征提取，以 D1 存储图像元数据与向量索引，打造轻量级浏览器相册智能筛选应用。",
+      "**企业 AI / 技术课程案例化**：在 FDE 或企业 AI 智能体内训中，以 Picgrep 作为多模态数据清洗沙盒，设计“为分类模型清洗千张真实场景脏数据”实操关卡，训练学员编写组合逻辑过滤无文字排版、目标重叠或异常构图的图像资产。",
+      "**前沿跨界叠加**：通过标准 MCP 协议将 Picgrep 接入 Claude Code 或 Cursor 等智能体开发流，配合规范化 SKILL.md 定义工作流，让 AI Agent 能在生成前端页面后自动检索设计图并截图对齐，完成自动化端到端视觉校验。"
+    ],
+    "learning_outcomes": [
+      "掌握在 Rust 体系下打包与集成 ONNX Runtime 进行本地轻量级推理的方法",
+      "理解将多模态能力（CLIP + OCR + 目标检测）抽象为 CLI 查询语法树的架构设计",
+      "学会将本地多模态工具封装为 MCP 服务器以供 AI Coding Agent 调用的标准实践"
+    ],
+    "hn_score": 209,
+    "hn_comments": 40,
+    "hn_url": "https://news.ycombinator.com/item?id=51129845",
+    "project_url": "https://github.com/sunmodza/picgrep",
+    "github_repo": "sunmodza/picgrep",
+    "github_stars": 319
+  },
+  {
+    "item_id": "51103957",
+    "hn_id": 51103957,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-hn-51103957-a-word-folding-puzzle-featuring-a-daily-fox-cart",
+    "permalink": "/projects/2027-01-01-hn-51103957-a-word-folding-puzzle-featuring-a-daily-fox-cart/",
+    "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+    "title_cn": "Foxmot 与分级词库：基于折叠消除的每日文字谜题与教育词库系统",
+    "one_liner": "结合每日小狐狸插画的单字折叠消除益智游戏与开源分级词库引擎",
+    "category": "交互课件与沙盒",
+    "collection": "交互式课件与沙盒",
+    "archetype": "interactive-course",
+    "cool_factor": 4,
+    "reproducibility": 5,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "4-6 小时",
+    "tech_stack": [
+      "Dart",
+      "Web",
+      "Canvas"
+    ],
+    "tags": [
+      "Puzzle",
+      "WordGame",
+      "Canvas",
+      "Dart",
+      "Education",
+      "Web"
+    ],
+    "remix_ideas": [
+      "**CF + Vibe Coding 极简复刻**：使用 Vite + TypeScript + Canvas 快速移植核心折叠交互，将 Dart 词库转为轻量 JSON 部署在 Cloudflare Pages，每日谜题通过 Cloudflare Workers Scheduled Event 自动生成或读取 D1 数据库，构建无服务端运维的中文成语或拼音折叠消除小游戏。",
+      "**企业 AI / 技术课程案例化**：将分级词库与逆向折叠逻辑拆解为 FDE 或初倾工程师的算法沙盒关卡，学员需要设计有向无环图（DAG）解题路径搜索器，并使用单元测试对边界词典校验（如缩写、专有名词过滤）展开回归测试演练。",
+      "**前沿跨界叠加**：通过结合 MCP 与 SKILL.md，构建一个「每日解谜与绘图智能体」，利用多模态大模型分析今日谜题自动生成对应的叙事线索和小动物配图，玩家还可通过自然语言向 MCP 智能体索取难度自适应的渐进式提示。"
+    ],
+    "learning_outcomes": [
+      "理解字谜折叠消除玩法的逆向搜索与状态回退逻辑",
+      "掌握开源教育词表（Dolch、Fry、NGSL 等）的等级切片与词法校验机制",
+      "学会用 Dart 或 TypeScript 构建按需加载的词典存储与同字母异序词（Anagram）检索器",
+      "设计兼具趣味插画 IP 与高黏性留存的每日轻量益智 Web 交互体验"
+    ],
+    "hn_score": 42,
+    "hn_comments": 17,
+    "hn_url": "https://news.ycombinator.com/item?id=51103957",
+    "project_url": "https://foxmot.com/",
+    "github_repo": "hahamoment/nounogram_words",
+    "github_stars": 2
+  },
+  {
     "item_id": "gh:CMToolbox/WARP.yaml",
     "sources": [
       "GitHub"

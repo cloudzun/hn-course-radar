@@ -449,6 +449,11 @@
     "shortlisted": true,
     "url": "https://github.com/AmaLS367/AmaFloat"
   },
+  "51103957": {
+    "date": "2027-01-01",
+    "shortlisted": true,
+    "url": "https://foxmot.com/"
+  },
   "51104266": {
     "date": "2026-12-30",
     "shortlisted": true,
@@ -469,15 +474,35 @@
     "shortlisted": false,
     "url": "https://trexgamestudio.com/games/immortal-rex-chess"
   },
+  "51119028": {
+    "date": "2027-01-01",
+    "shortlisted": false,
+    "url": "https://github.com/pgmesa/raxis"
+  },
   "51120843": {
     "date": "2026-12-31",
     "shortlisted": false,
     "url": "https://github.com/xraymemory/shrooms.md"
   },
+  "51121230": {
+    "date": "2027-01-01",
+    "shortlisted": false,
+    "url": "https://github.com/eisbaw/rustc-brr"
+  },
   "51122864": {
     "date": "2026-12-31",
     "shortlisted": true,
     "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing"
+  },
+  "51129845": {
+    "date": "2027-01-01",
+    "shortlisted": true,
+    "url": "https://github.com/sunmodza/picgrep"
+  },
+  "51134890": {
+    "date": "2027-01-01",
+    "shortlisted": false,
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
   },
   "gh:walidboulanouar/freefall": {
     "date": "2026-12-18",
@@ -1953,5 +1978,52 @@
   "url:https://github.com/ftooling/fcode": {
     "date": "2026-12-31",
     "shortlisted": true
+  },
+  "url:https://github.com/DavidBellamy/claude-sift-beacon-evidence": {
+    "date": "2027-01-01",
+    "shortlisted": false
+  },
+  "gh:gmidave/ai-motion-studio": {
+    "date": "2027-01-01",
+    "shortlisted": true,
+    "url": "https://github.com/gmidave/ai-motion-studio"
+  },
+  "url:https://github.com/gmidave/ai-motion-studio": {
+    "date": "2027-01-01",
+    "shortlisted": true
+  },
+  "gh:AliSharjeell/BUADive": {
+    "date": "2027-01-01",
+    "shortlisted": true,
+    "url": "https://github.com/AliSharjeell/BUADive"
+  },
+  "url:https://github.com/AliSharjeell/BUADive": {
+    "date": "2027-01-01",
+    "shortlisted": true
+  },
+  "gh:boraiks/illustrate": {
+    "date": "2027-01-01",
+    "shortlisted": true,
+    "url": "https://github.com/boraiks/illustrate"
+  },
+  "url:https://github.com/boraiks/illustrate": {
+    "date": "2027-01-01",
+    "shortlisted": true
+  },
+  "url:https://github.com/sunmodza/picgrep": {
+    "date": "2027-01-01",
+    "shortlisted": true
+  },
+  "url:https://github.com/pgmesa/raxis": {
+    "date": "2027-01-01",
+    "shortlisted": false
+  },
+  "url:https://foxmot.com/": {
+    "date": "2027-01-01",
+    "shortlisted": true
+  },
+  "url:https://github.com/eisbaw/rustc-brr": {
+    "date": "2027-01-01",
+    "shortlisted": false
   }
 }
