@@ -3,10 +3,13 @@ title: "Cinematic Scroll：面向 AI 编码智能体的电影级滚动动效 Ski
 date: 2026-12-31T14:53:55+08:00
 draft: false
 description: "把网页滚动条变成播放键，让 Claude Code 与 Cursor 一键生成可交互电影级着陆页的 Agent 提示词技能集。"
-categories: ["项目案例", "AI与Agent应用"]
+categories: ["项目案例", "AI Coding与Skill工程"]
 tags: ["GitHub", "Claude Code", "Agent Skill", "Scrollytelling", "Creative Web", "Vibe Coding", "Cloudflare Pages", "JavaScript"]
-collections: ["Agent/MCP 实战范式"]
+collections: ["AI Coding 工程实战"]
 params:
+  capability_flags: ["skill", "cf-edge"]
+  course_fit: 5
+  archived_legacy: false
   item_id: "gh:Motionsites-AI/cinematic-scroll"
   sources: ["GitHub"]
   region: "global"

@@ -5,8 +5,11 @@ draft: false
 description: "完全在 Mac 本地端侧运行的屏幕理解与自动操作 Computer-Use Agent"
 categories: ["项目案例", "AI与Agent"]
 tags: ["GitHub", "Computer-Use", "macOS", "Swift", "Gemma", "LiteRT-LM", "Local-AI", "Apple Core AI"]
-collections: ["前沿 Agent 范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:PycKamil/skyfall"
   sources: ["GitHub"]
   region: "global"

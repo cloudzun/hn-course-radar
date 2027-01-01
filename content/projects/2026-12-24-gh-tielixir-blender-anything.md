@@ -3,10 +3,13 @@ title: "blender-anything：手机视频一键生成真实尺度 Blender 3D 场�
 date: 2026-12-24T10:30:48+08:00
 draft: false
 description: "将手机随手拍视频转化为具备真实物理尺寸与精确相机轨迹的 Blender 可编辑场景的 Agent Skill"
-categories: ["项目案例", "创意可视化"]
+categories: ["项目案例", "创意仿真与交互课件"]
 tags: ["GitHub", "Blender", "Agent Skills", "3D Reconstruction", "Computer Vision", "Claude Code", "Python"]
-collections: ["创意可视化与仿真"]
+collections: ["创意仿真与交互课件"]
 params:
+  capability_flags: ["skill"]
+  course_fit: 5
+  archived_legacy: false
   item_id: "gh:TiElixir/blender-anything"
   sources: ["GitHub"]
   region: "global"

@@ -3,10 +3,13 @@ title: "OpenFactory：多Agent软件制造工厂与多模型协同终端"
 date: 2027-01-01T12:15:23+08:00
 draft: false
 description: "统一连接Claude Code、Codex等已有订阅，实现一个AI写代码、另一个AI做审查的流水线软件工厂"
-categories: ["项目案例", "AI Coding工程"]
+categories: ["项目案例", "AI Coding与Skill工程"]
 tags: ["GitHub", "Claude Code", "Codex", "Coding Agents", "Software Factory", "JavaScript", "CLI", "Agents"]
 collections: ["AI Coding 工程实战"]
 params:
+  capability_flags: ["skill"]
+  course_fit: 5
+  archived_legacy: false
   item_id: "gh:AgentlyLabs/OpenFactory"
   sources: ["GitHub"]
   region: "global"

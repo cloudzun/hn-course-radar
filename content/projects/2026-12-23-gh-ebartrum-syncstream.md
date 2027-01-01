@@ -5,8 +5,11 @@ draft: false
 description: "首帧不到 1 秒、每块仅需 4 步去噪的因果蒸馏双视角视频实时流生成架构"
 categories: ["项目案例", "创意可视化"]
 tags: ["HF Papers", "PyTorch", "Video Generation", "Diffusion Models", "GRPO", "Multi-View", "Real-time Streaming", "Python"]
-collections: ["创意可视化与仿真"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:ebartrum/syncstream"
   sources: ["HF Papers"]
   region: "global"

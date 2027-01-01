@@ -5,8 +5,11 @@ draft: false
 description: "首个打通音画同步与全模态参考的 480B 稀疏 MoE 旗舰开源视频生成底座"
 categories: ["项目案例", "创意可视化"]
 tags: ["量子位", "PyTorch", "Video Generation", "Audio Generation", "MoE", "Multimodal", "Open Weights", "Python"]
-collections: ["创意可视化与仿真"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "qb:3885f5c3"
   sources: ["量子位"]
   region: "cn"

@@ -3,10 +3,13 @@ title: "Wet Pixels：面向智能体的高保真动态光照像素艺术生成�
 date: 2026-12-31T10:34:21+08:00
 draft: false
 description: "将 AI 智能体指令直连 2D 像素创作与 Godot 实时 3D 光影天气管线。"
-categories: ["项目案例", "创意可视化"]
+categories: ["项目案例", "创意仿真与交互课件"]
 tags: ["GitHub", "Pixel Art", "Godot", "Claude Code", "Shader", "Dynamic Lighting", "Agent Skills", "Python"]
-collections: ["创意可视化与仿真"]
+collections: ["创意仿真与交互课件"]
 params:
+  capability_flags: ["skill"]
+  course_fit: 5
+  archived_legacy: false
   item_id: "gh:DeadInternetStudios/wet-pixels"
   sources: ["GitHub"]
   region: "global"

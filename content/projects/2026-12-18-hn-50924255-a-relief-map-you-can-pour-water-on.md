@@ -3,10 +3,13 @@ title: "Cloudburst：可交互降雨与水流冲刷的 3D 地形仿真地图"
 date: 2026-12-18T07:41:10+08:00
 draft: false
 description: "在真实地理高程地图上生成积雨云，实时模拟雨水顺着山川地表汇聚流淌的物理过程"
-categories: ["项目案例", "创意可视化"]
+categories: ["项目案例", "创意仿真与交互课件"]
 tags: ["hacker-news", "show-hn", "mapbox", "webgl", "fluid-simulation", "gis", "creative-coding", "opengl"]
-collections: ["创意可视化与仿真"]
+collections: ["创意仿真与交互课件"]
 params:
+  capability_flags: []
+  course_fit: 5
+  archived_legacy: false
   hn_id: 50924255
   hn_url: "https://news.ycombinator.com/item?id=50924255"
   project_url: "https://tactile.earth/cloudburst/"

@@ -7,6 +7,9 @@ categories: ["项目案例", "Edge全栈微产品"]
 tags: ["GitHub", "Three.js", "Local-First", "Desktop Companion", "AI Agent", "Canvas", "Web3D", "Web"]
 collections: ["Edge 全栈微产品"]
 params:
+  capability_flags: []
+  course_fit: 4
+  archived_legacy: false
   item_id: "gh:ConnorAILaurent/PawMuse"
   sources: ["GitHub"]
   region: "global"

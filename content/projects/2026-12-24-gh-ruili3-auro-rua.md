@@ -5,8 +5,11 @@ draft: false
 description: "利用反思微调与模块化工具底座，将开源 VLM 塑造成可自主纠错的高泛化机器人操作智能体"
 categories: ["项目案例", "AI与Agent"]
 tags: ["HF Papers", "Embodied AI", "Robotics", "VLM", "Self-Training", "Sim2Real", "PyTorch", "Fine-Tuning"]
-collections: ["前沿 Agent 范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:ruili3/auro-rua"
   sources: ["HF Papers"]
   region: "global"

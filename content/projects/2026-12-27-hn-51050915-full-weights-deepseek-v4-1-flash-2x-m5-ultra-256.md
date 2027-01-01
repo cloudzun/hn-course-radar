@@ -5,8 +5,11 @@ draft: false
 description: "利用 Thunderbolt 5 RDMA 与自定义 Metal 算子，在两台 Mac Studio 上以张量并行全权重驱动 DeepSeek 大模型"
 categories: ["项目案例", "系统与架构"]
 tags: ["hacker-news", "show-hn", "Rust", "Metal", "MLX", "Tensor Parallel", "RDMA", "LLM Inference"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "51050915"
   sources: ["Hacker News"]
   region: "global"

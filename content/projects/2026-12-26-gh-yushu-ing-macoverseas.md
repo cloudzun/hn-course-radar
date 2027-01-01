@@ -5,8 +5,11 @@ draft: false
 description: "免关闭 SIP 的原生 Swift 应用，一键跨区激活 Apple 生态与 Siri 大模型扩展"
 categories: ["项目案例", "开发工具与CLI"]
 tags: ["GitHub", "macOS", "Swift", "Apple Silicon", "Apple Intelligence", "AppKit", "Siri LLM"]
-collections: ["Vibe Coding 实战案例"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:yushu-ing/MacOverseas"
   sources: ["GitHub"]
   region: "global"

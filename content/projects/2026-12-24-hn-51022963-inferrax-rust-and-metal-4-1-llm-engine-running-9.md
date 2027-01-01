@@ -5,8 +5,11 @@ draft: false
 description: "脱离 Python 与 llama.cpp，用 Rust 和 Metal 4.1 让 95B 规模 MoE 模型在 23 GiB 统一内存中极速跑通"
 categories: ["项目案例", "系统与架构"]
 tags: ["hacker-news", "show-hn", "Rust", "Metal", "Apple Silicon", "MoE", "LLM Inference", "SafeTensors"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "51022963"
   sources: ["Hacker News"]
   region: "global"

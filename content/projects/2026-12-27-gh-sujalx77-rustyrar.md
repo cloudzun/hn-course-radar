@@ -5,8 +5,11 @@ draft: false
 description: "用 Rust 与 Tauri v2 打造的高性能、内存安全且支持多线程并行的桌面压缩解压工具"
 categories: ["项目案例", "系统与架构"]
 tags: ["GitHub", "Rust", "Tauri", "DesktopApp", "Compression", "Rayon", "SystemsProgramming", "GPUI"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:Sujalx77/Rustyrar"
   sources: ["GitHub"]
   region: "global"

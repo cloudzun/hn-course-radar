@@ -3,10 +3,13 @@ title: "Paraph：基于 Rust 与 CRDT 的自托管 Markdown 协作编辑与 Agen
 date: 2026-12-23T10:14:24+08:00
 draft: false
 description: "集成 CRDT 协同算法、建议审批流与原生 MCP 接口的单二进制 Markdown 协作服务"
-categories: ["项目案例", "系统与架构"]
+categories: ["项目案例", "WorkBuddy与办公提效"]
 tags: ["hacker-news", "show-hn", "Rust", "CRDT", "Loro", "MCP", "Axum", "Markdown"]
-collections: ["硬核系统与编译器"]
+collections: ["WorkBuddy 办公提效"]
 params:
+  capability_flags: ["mcp"]
+  course_fit: 5
+  archived_legacy: false
   item_id: "51010129"
   sources: ["Hacker News"]
   region: "global"

@@ -5,8 +5,11 @@ draft: false
 description: "首个无需外挂几何模块、在单次因果前向传播中同时输出稠密深度、位姿估计与空间问答的原生流式 MLLM"
 categories: ["项目案例", "AI与Agent"]
 tags: ["HF Papers", "MLLM", "3D Reconstruction", "Spatial Reasoning", "Embodied AI", "Streaming Video", "PyTorch", "Python"]
-collections: ["前沿 Agent 范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:H-EmbodVis/Uspace"
   sources: ["HF Papers"]
   region: "global"

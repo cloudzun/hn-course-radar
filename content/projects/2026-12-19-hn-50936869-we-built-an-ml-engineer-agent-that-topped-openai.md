@@ -5,8 +5,11 @@ draft: false
 description: "接管全生命周期的数据清洗、多模型选型训练与自动化部署的顶级 AI 机器学习工程师 Agent"
 categories: ["项目案例", "AI与Agent"]
 tags: ["hacker-news", "show-hn", "AI Agents", "Machine Learning", "MLE-bench", "AutoML", "MCP", "Python"]
-collections: ["前沿 Agent 范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: ["mcp"]
+  course_fit: 2
+  archived_legacy: true
   item_id: "50936869"
   sources: ["Hacker News"]
   region: "global"

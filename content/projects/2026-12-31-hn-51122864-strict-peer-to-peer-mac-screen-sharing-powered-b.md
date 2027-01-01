@@ -5,8 +5,11 @@ draft: false
 description: "抛弃传统 VNC 与中心化中继，利用 ScreenCaptureKit 与 VideoToolbox 打造低延迟 P2P 远程桌面"
 categories: ["项目案例", "系统与架构"]
 tags: ["hacker-news", "show-hn", "macOS", "Swift", "ScreenCaptureKit", "VideoToolbox", "Tailscale", "P2P"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "51122864"
   sources: ["Hacker News"]
   region: "global"

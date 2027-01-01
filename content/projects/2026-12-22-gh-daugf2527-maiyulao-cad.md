@@ -3,10 +3,13 @@ title: "Maiyulao CAD（卖鱼佬看图王）：基于 Rust 与 MCP 的开源跨�
 date: 2026-12-22T11:18:22+08:00
 draft: false
 description: "免装 AutoCAD/天正，让大模型通过 MCP 协议直接读写、解析、测量与绘制真实 DWG/DXF 工业图纸"
-categories: ["项目案例", "AI与Agent"]
+categories: ["项目案例", "WorkBuddy与办公提效"]
 tags: ["GitHub", "Rust", "CAD", "MCP", "AIAgent", "DeepSeek", "Engineering", "AI Agent"]
-collections: ["前沿 Agent 范式"]
+collections: ["WorkBuddy 办公提效"]
 params:
+  capability_flags: ["mcp"]
+  course_fit: 5
+  archived_legacy: false
   item_id: "gh:daugf2527/maiyulao-cad"
   sources: ["GitHub"]
   region: "global"

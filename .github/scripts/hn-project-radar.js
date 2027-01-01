@@ -66,7 +66,7 @@ const CONFIG = {
   ),
   maxCandidates: Math.max(
     1,
-    parseInt(process.env.MAX_CANDIDATES || "35", 10) || 35
+    parseInt(process.env.MAX_CANDIDATES || "38", 10) || 38
   ),
   minTeachingScore: Math.max(
     1,
@@ -82,10 +82,61 @@ const CONFIG = {
   ),
 };
 
+const POLICY_VERSION = "v3-course-tracks";
+const SCANNED_TTL_DAYS = 14;
+
+const TRACK_DEFS = [
+  {
+    key: "fde",
+    category: "FDE与企业交付",
+    collection: "FDE 企业智能体交付",
+    min: 1,
+    max: 2,
+    reserve: 7,
+  },
+  {
+    key: "workbuddy",
+    category: "WorkBuddy与办公提效",
+    collection: "WorkBuddy 办公提效",
+    min: 1,
+    max: 2,
+    reserve: 7,
+  },
+  {
+    key: "ai_coding",
+    category: "AI Coding与Skill工程",
+    collection: "AI Coding 工程实战",
+    min: 1,
+    max: 2,
+    reserve: 7,
+  },
+  {
+    key: "creative",
+    category: "创意仿真与交互课件",
+    collection: "创意仿真与交互课件",
+    min: 1,
+    max: 1,
+    reserve: 6,
+  },
+  {
+    key: "edge",
+    category: "Edge全栈微产品",
+    collection: "Edge 全栈微产品",
+    min: 0,
+    max: 1,
+    reserve: 6,
+  },
+];
+
+const CATEGORY_ENUM = [...TRACK_DEFS.map((t) => t.category), "其他"];
+const COLLECTION_ENUM = [...TRACK_DEFS.map((t) => t.collection), "其他"];
+const TRACK_BY_CATEGORY = new Map(TRACK_DEFS.map((t) => [t.category, t]));
+const TRACK_BY_KEY = new Map(TRACK_DEFS.map((t) => [t.key, t]));
+
 const MAX_BODY_SIZE = 1024 * 1024; // 1MB
 const MAX_REDIRECTS = 3;
 const FETCH_TIMEOUT_MS = 9000;
-const USER_AGENT = "Mozilla/5.0 (compatible; HuaQloudProjectRadar/2.0)";
+const USER_AGENT = "Mozilla/5.0 (compatible; HuaQloudProjectRadar/3.0)";
 
 // ========== 日志工具 ==========
 function log(level, message, data = null, logPath = LOG_FILE) {
@@ -659,11 +710,19 @@ const PROJECT_TITLE_REGEX =
 const PROJECT_URL_REGEX =
   /(github\.com|gitlab\.com|huggingface\.co|\.pages\.dev|\.vercel\.app|\.netlify\.app)/i;
 const EXCLUDE_TITLE_REGEX = /^(ask hn:|tell hn:|who is hiring)/i;
+const LOW_LEVEL_HN_REGEX =
+  /\b(kernel|compiler|c99|cuda|fpga|esp32|bootloader|firmware|assembly|armv8|nvme|btrfs|nt[- ]kernel|simd|rdma)\b/i;
+const WEB_OR_AI_ESCAPE_REGEX =
+  /\b(web|browser|three|webgl|canvas|agent|mcp|course|tutorial|visualizer|explainer|playground|skill|eval)\b/i;
 
 function isLikelyProject(story, isShowHnSource = false) {
   const title = story?.title || "";
   if (!title) return false;
   if (EXCLUDE_TITLE_REGEX.test(title)) return false;
+  // 预过滤明显偏底层的硬核系统/硬件帖（避免挤占 HN 配额）
+  if (LOW_LEVEL_HN_REGEX.test(title) && !WEB_OR_AI_ESCAPE_REGEX.test(title)) {
+    return false;
+  }
   if (isShowHnSource || /^(show hn|launch hn):/i.test(title)) {
     return (story.score || 0) >= CONFIG.minScoreShowHn;
   }
@@ -773,36 +832,49 @@ async function collectGitHubSearchCandidates() {
       label: "GitHub FDE与企业智能体交付",
       sourceName: "GitHub",
       region: "global",
-      q: `agent-eval OR llm-eval OR evals OR guardrail OR ontology in:name,description,topics created:>${daysAgo(30)} stars:>=20 archived:false`,
-      limit: 5,
-    },
-    {
-      label: "GitHub AI Coding与Skill工程",
-      sourceName: "GitHub",
-      region: "global",
-      q: `claude-code OR codex OR cursor-rules OR agent-skill OR spec-driven OR vibe-coding in:name,description,topics created:>${daysAgo(14)} stars:>=50 archived:false`,
-      limit: 6,
+      trackHint: "fde",
+      q: `agent-eval OR llm-eval OR evals OR guardrail OR ontology OR hitl in:name,description,topics created:>${daysAgo(30)} stars:>=20 archived:false`,
+      limit: 7,
     },
     {
       label: "GitHub WorkBuddy与办公提效",
       sourceName: "GitHub",
       region: "global",
+      trackHint: "workbuddy",
       q: `workbuddy OR cowork OR feishu OR lark OR office-automation OR meeting-notes in:name,description,topics created:>${daysAgo(45)} stars:>=15 archived:false`,
-      limit: 5,
+      limit: 7,
+    },
+    {
+      label: "GitHub AI Coding与Skill工程",
+      sourceName: "GitHub",
+      region: "global",
+      trackHint: "ai_coding",
+      q: `claude-code OR codex OR cursor-rules OR agent-skill OR spec-driven OR vibe-coding in:name,description,topics created:>${daysAgo(14)} stars:>=45 archived:false`,
+      limit: 6,
+    },
+    {
+      label: "GitHub AI集成K8s云原生",
+      sourceName: "GitHub",
+      region: "global",
+      trackHint: "ai_coding",
+      q: `kubernetes-mcp OR k8s-agent OR kubectl-ai OR kubernetes-ai OR k8s-mcp in:name,description,topics created:>${daysAgo(60)} stars:>=15 archived:false`,
+      limit: 3,
     },
     {
       label: "GitHub 创意仿真与交互课件",
       sourceName: "GitHub",
       region: "global",
+      trackHint: "creative",
       q: `threejs OR webgl OR maplibre OR explainer OR interactive OR playground in:name,description,topics created:>${daysAgo(21)} stars:>=40 archived:false`,
-      limit: 5,
+      limit: 6,
     },
     {
       label: "GitHub Edge全栈与MCP微应用",
       sourceName: "GitHub",
       region: "global",
+      trackHint: "edge",
       q: `cloudflare-workers OR hono OR mcp-server OR local-first in:name,description,topics created:>${daysAgo(21)} stars:>=45 archived:false`,
-      limit: 5,
+      limit: 6,
     },
   ];
 
@@ -895,6 +967,7 @@ async function collectGitHubSearchCandidates() {
           time: r.created_at ? Math.floor(Date.parse(r.created_at) / 1000) : 0,
           isShowHN: false,
           region: sp.region,
+          trackHint: sp.trackHint || null,
           sources: [sp.sourceName],
           sourceType: sp.label,
           feedSummary: r.description || "",
@@ -1082,13 +1155,173 @@ async function collectDomesticRssCandidates() {
   return { items: out, counts: [`量子位:${out.length}`] };
 }
 
-async function collectCandidates(seenIds) {
-  const [hnRes, ghRes, hfRes, lbRes, cnRes] = await Promise.allSettled([
+// ========== 双态去重存储 (v2: published 永久 + scanned TTL/strategy_version) ==========
+function parseDateMs(dateStr) {
+  const ts = Date.parse(`${String(dateStr || "")}T00:00:00Z`);
+  return Number.isFinite(ts) ? ts : 0;
+}
+
+function loadSeenStore(seenPath, catalogPath, todayDateStr = getBeijingTimeInfo().dateStr) {
+  const store = {
+    version: 2,
+    policy_version: POLICY_VERSION,
+    published: {},
+    scanned: {},
+  };
+
+  if (fs.existsSync(seenPath)) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(seenPath, "utf8"));
+      if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+        if (parsed.version === 2 && parsed.published && parsed.scanned) {
+          store.published = { ...parsed.published };
+          store.scanned = { ...parsed.scanned };
+        } else {
+          // 兼容旧版扁平格式：shortlisted:true 进 published，其余进 scanned(legacy-v2)
+          for (const [k, v] of Object.entries(parsed)) {
+            if (!v || typeof v !== "object") continue;
+            if (v.shortlisted) {
+              store.published[k] = { date: v.date || "", ...(v.url ? { url: v.url } : {}) };
+            } else {
+              store.scanned[k] = {
+                date: v.date || "",
+                policy_version: "legacy-v2",
+                ...(v.url ? { url: v.url } : {}),
+              };
+            }
+          }
+        }
+      }
+    } catch (_) {}
+  }
+
+  // 每次启动都将 projects.json 全量已发布条目注入 published（补齐 item_id / url: / repo:）
+  if (catalogPath && fs.existsSync(catalogPath)) {
+    try {
+      const existingCatalog = JSON.parse(fs.readFileSync(catalogPath, "utf8"));
+      if (Array.isArray(existingCatalog)) {
+        for (const p of existingCatalog) {
+          const d = p?.date || "";
+          if (p?.item_id) store.published[String(p.item_id)] = { date: d };
+          if (p?.hn_id) store.published[String(p.hn_id)] = { date: d };
+          if (p?.github_repo) {
+            store.published[`repo:${String(p.github_repo).toLowerCase()}`] = { date: d };
+          }
+          if (p?.project_url) {
+            store.published[`url:${normalizeUrl(p.project_url)}`] = { date: d };
+          }
+        }
+      }
+    } catch (_) {}
+  }
+
+  // 清理过期或非当前策略版本的 scanned 记录，释放可重新召回条目
+  const todayMs = parseDateMs(todayDateStr) || Date.now();
+  const ttlMs = SCANNED_TTL_DAYS * 86400000;
+  for (const [k, v] of Object.entries(store.scanned)) {
+    const samePolicy = v?.policy_version === POLICY_VERSION;
+    const ageMs = todayMs - parseDateMs(v?.date);
+    if (!samePolicy || !parseDateMs(v?.date) || ageMs >= ttlMs) {
+      delete store.scanned[k];
+    }
+  }
+
+  return store;
+}
+
+function isSeenBlocked(seenStore, item) {
+  if (!seenStore) return false;
+  const idKey = String(item.id);
+  const normUrl = normalizeUrl(item.url);
+  const urlKey = `url:${normUrl}`;
+  const repoRaw = item.githubInfo?.repo || item.repoKeyHint || "";
+  const repoKey = repoRaw ? `repo:${repoRaw.toLowerCase()}` : null;
+
+  const pub = seenStore.published || {};
+  if (pub[idKey] || pub[urlKey] || (repoKey && pub[repoKey])) return true;
+
+  const scan = seenStore.scanned || {};
+  const scanHit = scan[idKey] || scan[urlKey] || (repoKey ? scan[repoKey] : null);
+  if (scanHit && scanHit.policy_version === POLICY_VERSION) return true;
+  return false;
+}
+
+function saveSeenStore(seenPath, seenStore) {
+  fs.mkdirSync(path.dirname(seenPath), { recursive: true });
+  const payload = {
+    version: 2,
+    policy_version: POLICY_VERSION,
+    published: seenStore.published || {},
+    scanned: seenStore.scanned || {},
+  };
+  fs.writeFileSync(seenPath, JSON.stringify(payload, null, 2) + "\n", "utf8");
+}
+
+function selectStage0PoolByTrack(items, limit) {
+  const buckets = new Map();
+  for (const t of TRACK_DEFS) buckets.set(t.key, []);
+  const other = [];
+
+  for (const item of items) {
+    if (item.trackHint && buckets.has(item.trackHint)) {
+      buckets.get(item.trackHint).push(item);
+    } else {
+      other.push(item);
+    }
+  }
+
+  const sortTrackItems = (arr) =>
+    arr.sort((a, b) => {
+      const m = (b.sources.length > 1 ? 1000 : 0) - (a.sources.length > 1 ? 1000 : 0);
+      if (m !== 0) return m;
+      return (b.score || 0) - (a.score || 0) || (b.time || 0) - (a.time || 0);
+    });
+
+  for (const arr of buckets.values()) sortTrackItems(arr);
+  other.sort((a, b) => {
+    const scoreA = (a.sources.length > 1 ? 500 : 0) + (a.isShowHN ? 100 : 0) + Math.min(300, a.score || 0);
+    const scoreB = (b.sources.length > 1 ? 500 : 0) + (b.isShowHN ? 100 : 0) + Math.min(300, b.score || 0);
+    return scoreB - scoreA;
+  });
+
+  const picked = [];
+  const pickedSet = new Set();
+  const trackCounts = {};
+
+  for (const t of TRACK_DEFS) {
+    const arr = buckets.get(t.key) || [];
+    let cnt = 0;
+    for (const item of arr) {
+      if (picked.length >= limit || cnt >= t.reserve) break;
+      if (pickedSet.has(item)) continue;
+      picked.push(item);
+      pickedSet.add(item);
+      cnt += 1;
+    }
+    trackCounts[t.key] = cnt;
+  }
+
+  // 用 HN / HF Spaces / Lobste.rs 以及剩余 GitHub 候选补满 limit
+  const leftovers = [
+    ...other,
+    ...TRACK_DEFS.flatMap((t) => buckets.get(t.key) || []),
+  ];
+  for (const item of leftovers) {
+    if (picked.length >= limit) break;
+    if (pickedSet.has(item)) continue;
+    picked.push(item);
+    pickedSet.add(item);
+  }
+
+  return { picked, trackCounts };
+}
+
+async function collectCandidates(seenStore) {
+  const [hnRes, ghRes, hfRes, lbRes] = await Promise.allSettled([
     collectHNCandidates(),
     collectGitHubSearchCandidates(),
     collectHFSpaceCandidates(),
     collectLobstersShowCandidates(),
-    collectDomesticRssCandidates(),
   ]);
 
   const rawAll = [];
@@ -1118,20 +1351,8 @@ async function collectCandidates(seenIds) {
   } else {
     sourceStats.push("Lobste.rs:0");
   }
-  if (cnRes.status === "fulfilled") {
-    sourceStats.push(...cnRes.value.counts);
-    rawAll.push(...cnRes.value.items);
-  }
 
   log("INFO", `各来源采集统计: ${sourceStats.join(" | ")}`);
-
-  const seenUrls = new Set();
-  const seenRepos = new Set();
-  for (const [k, v] of Object.entries(seenIds || {})) {
-    if (k.startsWith("url:")) seenUrls.add(k.slice(4));
-    if (k.startsWith("repo:")) seenRepos.add(k.slice(5).toLowerCase());
-    if (v && typeof v === "object" && v.url) seenUrls.add(normalizeUrl(v.url));
-  }
 
   const byUrl = new Map();
   const byRepo = new Map();
@@ -1141,12 +1362,7 @@ async function collectCandidates(seenIds) {
     const normUrl = normalizeUrl(item.url);
     const repoKey = (item.githubInfo?.repo || item.repoKeyHint || "").toLowerCase() || null;
 
-    if (
-      !FLAGS.ignoreSeen &&
-      (seenIds[String(item.id)] ||
-        seenUrls.has(normUrl) ||
-        (repoKey && seenRepos.has(repoKey)))
-    ) {
+    if (!FLAGS.ignoreSeen && isSeenBlocked(seenStore, item)) {
       skippedSeen += 1;
       continue;
     }
@@ -1159,6 +1375,7 @@ async function collectCandidates(seenIds) {
       for (const s of item.sources) {
         if (!existing.sources.includes(s)) existing.sources.push(s);
       }
+      if (!existing.trackHint && item.trackHint) existing.trackHint = item.trackHint;
       if (item.hnId && !existing.hnId) {
         existing.hnId = item.hnId;
         existing.hnUrl = item.hnUrl;
@@ -1180,19 +1397,15 @@ async function collectCandidates(seenIds) {
   }
 
   const limit = FLAGS.limit || CONFIG.maxCandidates;
-  const deduped = Array.from(new Set(byUrl.values()))
-    .sort((a, b) => {
-      const rank = (x) =>
-        (x.sources.length > 1 ? 500 : 0) +
-        (x.isShowHN ? 120 : 0) +
-        Math.min(450, x.score || 0);
-      return rank(b) - rank(a);
-    })
-    .slice(0, limit);
+  const { picked: deduped, trackCounts } = selectStage0PoolByTrack(
+    Array.from(new Set(byUrl.values())),
+    limit
+  );
+  const trackSummary = TRACK_DEFS.map((t) => `${t.key}:${trackCounts[t.key] || 0}`).join(" ");
 
   log(
     "SUCCESS",
-    `Stage 0 完成: 原始 ${rawAll.length} 条，跳过历史 ${skippedSeen} 条，进入富化 ${deduped.length} 条`
+    `Stage 0 完成: 原始 ${rawAll.length} 条，跳过历史 ${skippedSeen} 条，分轨保底入池 ${deduped.length} 条 (${trackSummary})`
   );
   return { candidates: deduped, sourceStats };
 }
@@ -1271,8 +1484,32 @@ async function enrichCandidate(candidate) {
     delete webMeta.rawHtmlSnippet;
   }
 
-  // 量子位条目仅当解析出真实 GitHub 仓库时才保留，过滤纯资讯软文
-  const noCodeRepo = String(item.id).startsWith("qb:") && !githubInfo;
+  // 确定性能力标签检测（用于非盲初筛与前端筛选墙）
+  const detectText = [
+    item.title || "",
+    item.feedSummary || "",
+    githubInfo?.description || "",
+    (githubInfo?.topics || []).join(" "),
+    (githubInfo?.readme || "").slice(0, 1800),
+    (item.hfReadme || "").slice(0, 600),
+    (webMeta?.text || "").slice(0, 1000),
+  ].join("\n");
+  const capabilityFlags = [];
+  if (/\b(skill\.md|agent[-_ ]skill|claude[-_ ]skill|agents\.md|cursor[-_ ]rules|claude[-_ ]code)\b/i.test(detectText)) {
+    capabilityFlags.push("skill");
+  }
+  if (/\b(mcp|model context protocol|mcp[-_ ]server|excel[-_ ]mcp)\b/i.test(detectText)) {
+    capabilityFlags.push("mcp");
+  }
+  if (/\b(eval|evals|benchmark|sandbox|guardrail|trajectory|hitl|human-in-the-loop|drift)\b/i.test(detectText)) {
+    capabilityFlags.push("eval");
+  }
+  if (/\b(cloudflare|wrangler|hono|pages\.dev|cloudflare[-_ ]workers|cloudflare d1|\bd1\b)\b/i.test(detectText)) {
+    capabilityFlags.push("cf-edge");
+  }
+  if (/\b(kubernetes|k8s|kubectl|helm)\b/i.test(detectText)) {
+    capabilityFlags.push("k8s");
+  }
 
   return {
     ...item,
@@ -1280,7 +1517,8 @@ async function enrichCandidate(candidate) {
     hfReadme,
     githubInfo,
     webMeta,
-    noCodeRepo,
+    capabilityFlags,
+    noCodeRepo: false,
   };
 }
 
@@ -1478,11 +1716,18 @@ function buildContextSummary(c, compact = false) {
     `来源: ${(c.sources || [c.sourceType]).join(" + ")} (${c.region === "cn" ? "国内生态" : "全球"}) | 热度: ${c.score || 0} | 评论: ${c.comments || 0}`,
     `链接: ${c.url}`,
   ];
+  if (c.trackHint) {
+    const t = TRACK_BY_KEY.get(c.trackHint);
+    if (t) lines.push(`采集轨道提示: ${t.category}`);
+  }
+  if (Array.isArray(c.capabilityFlags) && c.capabilityFlags.length > 0) {
+    lines.push(`能力特征: ${c.capabilityFlags.join(", ")}`);
+  }
   if (c.text) {
-    lines.push(`帖子正文: ${c.text.slice(0, compact ? 300 : 1200)}`);
+    lines.push(`帖子正文: ${c.text.slice(0, compact ? 450 : 1200)}`);
   }
   if (c.feedSummary) {
-    lines.push(`摘要提示: ${c.feedSummary.slice(0, compact ? 280 : 1400)}`);
+    lines.push(`摘要提示: ${c.feedSummary.slice(0, compact ? 360 : 1400)}`);
   }
   if (c.githubInfo) {
     lines.push(
@@ -1491,24 +1736,24 @@ function buildContextSummary(c, compact = false) {
     if (c.githubInfo.description) {
       lines.push(`GitHub 简介: ${c.githubInfo.description}`);
     }
-    if (!compact && c.githubInfo.readme) {
-      lines.push(`GitHub README 节选:\n${c.githubInfo.readme}`);
+    if (c.githubInfo.readme) {
+      lines.push(`GitHub README 节选:\n${c.githubInfo.readme.slice(0, compact ? 800 : 2800)}`);
     }
   }
   if (c.hfReadme) {
-    lines.push(`HF Space README:\n${c.hfReadme.slice(0, compact ? 300 : 1800)}`);
+    lines.push(`HF Space README:\n${c.hfReadme.slice(0, compact ? 400 : 1800)}`);
   }
   if (c.webMeta) {
     if (c.webMeta.title) lines.push(`网页标题: ${c.webMeta.title}`);
     if (c.webMeta.description) {
       lines.push(`网页摘要: ${c.webMeta.description}`);
     }
-    if (!compact && c.webMeta.text) {
-      lines.push(`网页正文节选:\n${c.webMeta.text}`);
+    if (c.webMeta.text) {
+      lines.push(`网页正文节选:\n${c.webMeta.text.slice(0, compact ? 600 : 2200)}`);
     }
   }
   if (c.topCommentsText) {
-    lines.push(`HN 社区前排讨论:\n${c.topCommentsText.slice(0, compact ? 400 : 1800)}`);
+    lines.push(`HN 社区前排讨论:\n${c.topCommentsText.slice(0, compact ? 450 : 1800)}`);
   }
   return lines.join("\n");
 }
@@ -1523,9 +1768,11 @@ const SCREENING_SCHEMA = {
         properties: {
           item_id: { type: "STRING" },
           is_project: { type: "BOOLEAN" },
-          category: { type: "STRING" },
-          collection: { type: "STRING" },
+          category: { type: "STRING", enum: CATEGORY_ENUM },
+          collection: { type: "STRING", enum: COLLECTION_ENUM },
           archetype: { type: "STRING" },
+          course_fit: { type: "INTEGER" },
+          has_ai_integration: { type: "BOOLEAN" },
           cool_factor: { type: "INTEGER" },
           reproducibility: { type: "INTEGER" },
           teaching_value: { type: "INTEGER" },
@@ -1542,6 +1789,8 @@ const SCREENING_SCHEMA = {
           "category",
           "collection",
           "archetype",
+          "course_fit",
+          "has_ai_integration",
           "cool_factor",
           "reproducibility",
           "teaching_value",
@@ -1560,14 +1809,17 @@ const DEEP_CARD_SCHEMA = {
   properties: {
     title_cn: { type: "STRING" },
     one_liner: { type: "STRING" },
+    course_anchor: { type: "STRING" },
     summary: { type: "STRING" },
     architecture_and_stack: { type: "STRING" },
-    why_viral: { type: "STRING" },
+    reusable_skill_or_lab: { type: "STRING" },
+    cf_vibe_remix: { type: "STRING" },
+    prerequisites_and_redlines: { type: "STRING" },
     remix_ideas: {
       type: "ARRAY",
       items: { type: "STRING" },
     },
-    difficulty: { type: "STRING" },
+    difficulty: { type: "STRING", enum: ["入门", "进阶", "挑战"] },
     estimated_hours: { type: "STRING" },
     target_audience: { type: "STRING" },
     learning_outcomes: {
@@ -1582,9 +1834,12 @@ const DEEP_CARD_SCHEMA = {
   required: [
     "title_cn",
     "one_liner",
+    "course_anchor",
     "summary",
     "architecture_and_stack",
-    "why_viral",
+    "reusable_skill_or_lab",
+    "cf_vibe_remix",
+    "prerequisites_and_redlines",
     "remix_ideas",
     "difficulty",
     "estimated_hours",
@@ -1595,26 +1850,30 @@ const DEEP_CARD_SCHEMA = {
 };
 
 async function screenCandidates(enriched) {
-  const systemPrompt = `你是一位面向 AI-Native 独立产品架构师与企业课程主理人（主打 FDE、AI Coding、WorkBuddy 办公提效）的前沿开源项目策展人。你的任务是从多源候选中甄选出"能直接转化为课程金案例、代表前沿 AI 工程与办公范式、或极具视觉交互创意且可用 Vibe Coding 快速魔改"的开源项目、交互 Demo 或轻量工具。
+  const systemPrompt = `你是一位面向 AI-Native 独立产品架构师与企业课程主理人（主打 FDE、WorkBuddy 办公提效、AI Coding）的前沿开源项目策展人。你现在拥有每个项目的 README / 正文节选与能力特征标签，请基于真实证据进行严格打分与归类。
 
-品味与打分准则（国内外项目一视同仁，三大主打课程主线优先）：
-- **cool_factor (1-5) — 创意前瞻与课程契合度（最核心指标）**：
-  - **5 分（高度契合 × 优先入选）**：
-    1. **FDE（前沿部署工程师 / 企业 AI 智能体交付）**：Agent 评测与轨迹诊断（Evals/Trace）、影子模式与漂移监控、人机审批闸门、企业本体（Ontology）/知识工程落地、多行业交付沙盒与企业级 AI Agent 工作台（如 ontology-anything、corpdock、FDE 演练沙盒）；
-    2. **AI Coding（AI 编程与 Vibe Coding 工程实战）**：Claude Code / Codex / Cursor / OpenCode 工程化实践、\`SKILL.md\` / \`AGENTS.md\` / Spec 驱动开发、多 Agent 协同评审（Builder + Reviewer）、团队协作防冲突插件（如 OpenFactory、co-op、Cinematic Scroll）；
-    3. **WorkBuddy 与 AI 办公提效（桌面/企业数字员工）**：WorkBuddy / Claude Cowork / 飞书/钉钉/企业微信办公自动化、文档/表格/PPT/邮件/会议纪要/知识库 Skill 与 Connector、MCP 办公连接器与开放 Agentic Workspace（如 openworkspace、muster、mirabase、openboard）；
-    4. **标志性审美加分项**：微缩仿真与空间可视化（如 melb.now、tailfin、Claymation）、交互式课件沙盒（如 Yacht Simulator）、Cloudflare Workers/D1 Edge 轻量微产品（如 A7s Builder）。
-  - **4 分（优质可复刻）**：架构干净、交互或工作流有巧思，适合用 Web/TS/Python + Vibe Coding 在周末复刻或改造进企业内训课程。
-  - **1-2 分（严厉淘汰）**：
-    - **灰产/越狱/外挂工具**：越狱/破甲/反检测灰产工具（jailbreak / bypass / 注入外挂）；
-    - **底层系统内核与重算力学术论文**：OS 内核/移植、编译器/汇编、C/C++/CUDA 算子与量化压缩（如 BF16/KV-Cache）、需多卡 GPU/RDMA 的大模型预训练或纯顶会论文 benchmark、ESP32/嵌入式硬件驱动、纯系统底层工具、盗版/商业软件破解引流库；
-    - **低品味壳子与噱头**：传统企业低代码/CRUD 后台、短剧/流量变现噱头模板包（如“$100K drama”）、纯 Prompt 合集清单、纯资讯软文。
-- **is_project**：只有真正是开源仓库、可运行系统、交互 Demo 或轻量工具才为 true；纯新闻、融资、软文、越狱/破甲或商业软件破解/引流库设为 false。
-- **archetype**：用 1 个简洁英文短词标识技术赛道原型，用于同类去重（例如 "fde-eval"、"ontology-platform"、"ai-coding-workflow"、"agent-skill"、"office-automation"、"workspace-mcp"、"3d-sim"、"interactive-course"、"edge-starter"）。
-- **category**（必须选其一）："FDE与企业交付"、"AI Coding工程"、"WorkBuddy与办公提效"、"微缩仿真与交互课件"、"Edge全栈微产品"、"其他"。
-- **collection**：推荐归入的课程合集名称，如 "FDE 企业智能体交付"、"AI Coding 工程实战"、"WorkBuddy 办公提效"、"创意仿真与交互课件"、"Edge 全栈微产品"。
-- **reproducibility (1-5)** & **teaching_value (1-5)**：Web/Vibe Coding 可复刻性（1-5）与 FDE / AI Coding / WorkBuddy 课程启发价值（1-5）。
-- **严格只依据给定上下文，原样保留 item_id 字符串**。返回合法 JSON 对象 { "items": [...] }。`;
+### 严格 5 轨枚举（category / collection 必须严格一一对应）
+1. **FDE与企业交付** / **FDE 企业智能体交付**：Agent 评测（Evals/Trace/Drift）、HITL 人机中断恢复、Guardrails、企业本体（Ontology/Semantic Layer）、Pilot→Scale 交付沙盒、企业级 AI Agent 工作台。
+2. **WorkBuddy与办公提效** / **WorkBuddy 办公提效**：WorkBuddy / Claude Cowork / 飞书/钉钉/企微办公自动化、Excel/文档/PPT/会议纪要 MCP 与 Skill、Skill 安全审计、开放 Agentic Workspace、可迁移办公业务流。**纠偏：API 中转比价/代理池/令牌管理类工具不得归入 WorkBuddy 轨道（应归 Edge全栈微产品 或淘汰）**。
+3. **AI Coding与Skill工程** / **AI Coding 工程实战**：Claude Code / Codex / Cursor / OpenCode 工程化实践、\`SKILL.md\` / \`AGENTS.md\` / Spec 驱动开发、多 Agent 协同评审、测试/CDP 质量门禁、**以及明确具备 AI/LLM/MCP/Agent 集成的 K8s/云原生排障项目（纯传统 K8s 工具无 AI 成分一律淘汰，has_ai_integration 设为 false）**。
+4. **创意仿真与交互课件** / **创意仿真与交互课件**：Three.js / WebGL / Canvas / MapLibre 微缩仿真、实时公共数据可视化、交互式概念解释器（Interactive Explainers）与闯关教学沙盒。
+5. **Edge全栈微产品** / **Edge 全栈微产品**：Cloudflare Workers / D1 / Hono / 本地优先可复刻的轻量微应用、垂类生活工具、通用 MCP 小服务。
+6. **其他** / **其他**：不符合上述 5 轨但确属项目的条目。
+
+### 反通胀评分尺（严禁全给 5 分！）
+- 每批 12 个候选中，**最多 2–3 个**能拿到 \`5 分\`（真正可直接入课当金案例的标杆项）。
+- \`4 分\`：优质、可改造进课程或周末复刻。
+- \`3 分\`：有参考启发但改造门槛偏高或仅单点可用。
+- \`1–2 分\`：严厉淘汰（越狱/破甲/反检测灰产、OS 内核/编译器/CUDA 算子/多卡训练论文、ESP32 硬件驱动、纯传统无 AI 的 K8s/运维工具、低代码/CRUD 广告、短剧噱头模板、纯 Prompt 合集、商业破解引流）。
+
+### 字段要求
+- **course_fit (1-5)**：与 FDE / WorkBuddy / AI Coding / 个人创意探索 4 大目标的贴合度（最核心排序因子）。
+- **has_ai_integration (boolean)**：是否真正包含 AI/LLM/Agent/MCP 集成。K8s/云原生类项目必须为 true 才可入围。
+- **cool_factor (1-5)**：创意与交互/范式前瞻度。
+- **reproducibility (1-5)**：用 Web/TS/Python + Vibe Coding 复刻或课堂运行的容易度（越容易越接近 5）。
+- **teaching_value (1-5)**：拆解进课程实验/内训的启发价值。
+- **is_project**：只有真正可运行开源仓库、工具、Skill、MCP 或交互 Demo 为 true；纯资讯、论文基准刷榜、越狱工具、破解引流库设为 false。
+- **严格依据 README/正文证据打分，原样保留 item_id 字符串**。返回合法 JSON 对象 { "items": [...] }。`;
 
   const allScreened = [];
   const chunkSize = 12;
@@ -1642,23 +1901,27 @@ async function screenCandidates(enriched) {
 }
 
 async function generateDeepCard(candidate, screening) {
-  const systemPrompt = `你是擅长 Cloudflare Edge 架构与交互式教学的 AI-Native 产品架构师，正在把高品味开源与创意项目拆解为"可借鉴、可用 Vibe Coding 快速魔改、适合企业内训与个人作品的案例卡"。
+  const systemPrompt = `你是精通 FDE 企业级 AI 智能体交付、WorkBuddy 办公提效与 AI Coding 的首席课程架构师，正在把开源项目拆解为一份讲师可以直接拿去备课的「**备课工单式案例卡**」。
+
 输出要求：
-1. 全部使用简体中文，技术名词保留英文原称（如 Three.js、WebGL、Cloudflare Workers、D1、MCP、SKILL.md、Canvas）。
+1. 全部使用简体中文，技术名词保留英文原称（如 SKILL.md、MCP、Cloudflare Workers、D1、HITL、LangGraph、Three.js）。
 2. 严禁输出 Markdown 标题 (# ## ###) 或 HTML 标签，在段落中用 **粗体** 强调关键点即可。
-3. 严禁编造上下文未提及的数字、作者名或技术细节；严格基于给定的 GitHub/HF/HN/官网上下文分析。
-4. remix_ideas 必须给出 3 个自然贴切、符合独立产品与课程研发场景的拓展方向：
-   - 第 1 条（**FDE / AI Coding / WorkBuddy 课程案例化**）：如何直接融入对应课程的实战实验、学员沙盒或 SKILL.md 教学案例；
-   - 第 2 条（**CF + Vibe Coding 轻量复刻**）：如何用 Cloudflare Workers/Pages + D1 / 现代 Web 在周末做出中文/本土化魔改版；
-   - 第 3 条（**办公/企业场景工作流叠加**）：如何结合 MCP / 飞书/企微 / WorkBuddy Connector / 评测闸门落地到真实工作流。
-5. difficulty 只能是 "入门"、"进阶" 或 "挑战"；estimated_hours 例如 "2-4 小时" 或 "1-2 天"。
-6. tags 给出 3-6 个简洁英文或中文标签（不含 # 号）。
+3. 严禁编造上下文未提及的数字、作者名或技术细节；严格基于给定上下文分析。
+4. 必填的 4 个备课工单核心字段：
+   - **course_anchor**（一句话，<=40字）：精准锚定到对应课程模块，例如 "FDE Ch12 真 HITL 中断恢复与评测沙盒"、"WorkBuddy Track C / 选修 E2 三单对账 Skill"、"AI Coding 阶段二 SPEC + 质量门禁"、"创意仿真与交互课件（数字孪生选修）"。
+   - **reusable_skill_or_lab**（2-4 句）：说明如何把本项目抽离为可复用的 **Skill / MCP / 课堂实验闭环**（必须写清：输入资料 → 关键步骤 → 可量化验收标准，如有离线 Plan B 思路更好）。
+   - **cf_vibe_remix**（2-3 句）：说明如何用 **Cloudflare Workers / Pages + D1 + 现代 Web + Vibe Coding** 在周末做出中文/本土化魔改版或轻量课程沙盒。
+   - **prerequisites_and_redlines**（2-3 句）：写清运行前置条件、权限边界、**PII/DLP 数据脱敏风险、HITL 人工确认门禁**，以及按 80/15/5 治理分级的适用建议。
+5. **remix_ideas**：给 2-3 条精简可执行的扩展选题。
+6. **difficulty**：只能是 "入门"、"进阶" 或 "挑战"；**estimated_hours**：例如 "2-4 小时" 或 "1-2 天"。
+7. **tags**：3-6 个简洁标签（不含 # 号）。
 返回合法 JSON 对象。`;
 
   const userPrompt = `初筛信息：
-- 类别: ${screening.category}
+- 赛道类别: ${screening.category}
 - 所属合集: ${screening.collection}
-- 酷炫前瞻度: ${screening.cool_factor}/5 | 可复刻性: ${screening.reproducibility}/5 | 教学价值: ${screening.teaching_value}/5
+- 课程契合度: ${screening.course_fit}/5 | 创意前瞻度: ${screening.cool_factor}/5 | 可复刻性: ${screening.reproducibility}/5 | 教学价值: ${screening.teaching_value}/5
+- 能力特征: ${(candidate.capabilityFlags || []).join(", ") || "无"}
 - 初筛技术栈: ${(screening.tech_stack || []).join(", ")}
 
 完整项目上下文：
@@ -1753,6 +2016,13 @@ function buildProjectMarkdown({ candidate, screening, card, timeInfo, slug }) {
     ? `https://github.com/${candidate.githubInfo.repo}`
     : "";
 
+  const capabilityFlags = Array.isArray(candidate.capabilityFlags)
+    ? candidate.capabilityFlags
+    : [];
+  const ogImage = candidate.webMeta?.ogImage ? String(candidate.webMeta.ogImage).trim() : "";
+  const courseFit = Number(screening.course_fit || screening.teaching_value || 4);
+  const courseAnchor = sanitizeInline(card.course_anchor || "");
+
   const frontmatter = [
     "---",
     `title: ${yamlStr(title)}`,
@@ -1773,9 +2043,14 @@ function buildProjectMarkdown({ candidate, screening, card, timeInfo, slug }) {
     ...(candidate.hnId
       ? [`  hn_score: ${candidate.score || 0}`, `  hn_comments: ${candidate.comments || 0}`]
       : []),
+    `  course_fit: ${courseFit}`,
     `  cool_factor: ${screening.cool_factor || 4}`,
     `  reproducibility: ${screening.reproducibility}`,
     `  teaching_value: ${screening.teaching_value}`,
+    `  course_anchor: ${yamlStr(courseAnchor)}`,
+    `  capability_flags: [${capabilityFlags.map(yamlStr).join(", ")}]`,
+    `  og_image: ${yamlStr(ogImage)}`,
+    `  archived_legacy: false`,
     `  difficulty: ${yamlStr(card.difficulty || "进阶")}`,
     `  estimated_hours: ${yamlStr(card.estimated_hours || "4-8 小时")}`,
     `  tech_stack: [${techStack.map(yamlStr).join(", ")}]`,
@@ -1816,7 +2091,8 @@ function buildProjectMarkdown({ candidate, screening, card, timeInfo, slug }) {
     ...(candidate.hfSpaceUrl && candidate.hfSpaceUrl !== candidate.url
       ? [`| **在线 Demo** | [Hugging Face Space](${safeLink(candidate.hfSpaceUrl)}) |`]
       : []),
-    `| **酷炫前瞻** | ${formatStars(screening.cool_factor || 4)} (${screening.cool_factor || 4}/5) |`,
+    `| **课程契合** | ${formatStars(courseFit)} (${courseFit}/5) |`,
+    `| **创意前瞻** | ${formatStars(screening.cool_factor || 4)} (${screening.cool_factor || 4}/5) |`,
     `| **可复刻性** | ${formatStars(screening.reproducibility)} (${screening.reproducibility}/5) |`,
     `| **教学价值** | ${formatStars(screening.teaching_value)} (${screening.teaching_value}/5) |`,
     `| **难度与课时** | ${sanitizeInline(card.difficulty || "进阶")} · 预计 ${sanitizeInline(card.estimated_hours || "4-8 小时")} |`,
@@ -1835,27 +2111,34 @@ function buildProjectMarkdown({ candidate, screening, card, timeInfo, slug }) {
     "",
     ...metaRows,
     "",
-    "## ✨ 项目亮点",
+    "## 🎯 适配课程与模块锚点",
+    "",
+    courseAnchor
+      ? `- **建议入课位置**：**${courseAnchor}**\n- **适合学员**：${sanitizeInline(card.target_audience || "具备基础 AI/开发经验的学员")}`
+      : `- **适合学员**：${sanitizeInline(card.target_audience || "具备基础 AI/开发经验的学员")}`,
+    "",
+    "## ✨ 项目概览与核心技术",
     "",
     sanitizeMarkdownBlock(card.summary),
     "",
-    "## 🛠️ 技术栈与实现拆解",
-    "",
     sanitizeMarkdownBlock(card.architecture_and_stack),
     "",
-    "## 🔥 社区热议与出圈原因",
+    "## 🧪 可复用 Skill / MCP 与实验设计",
     "",
-    sanitizeMarkdownBlock(card.why_viral),
+    sanitizeMarkdownBlock(card.reusable_skill_or_lab || "可抽取核心能力封装为标准 SKILL.md 或 MCP 实验单元，并配套离线验收样本。"),
     "",
-    "## 🔬 实验拓展与课程灵感 (Remix Ideas)",
+    "## ⚡ 周末 CF + Vibe Coding 复刻路径",
     "",
-    remixList || "- 结合本地开放数据或校园/行业场景做轻量版复刻。",
+    sanitizeMarkdownBlock(card.cf_vibe_remix || "可基于 Cloudflare Workers + D1 + 现代 Web 前端进行轻量化本土复刻。"),
     "",
-    "## 📚 课程适配建议",
+    "## 🛡️ 门槛与企业安全红线",
     "",
-    `- **适合学员**：${sanitizeInline(card.target_audience || "具备基础前端/AI开发经验的学员")}`,
-    ...(outcomeList ? ["", "**核心学习收获**：", "", outcomeList] : []),
+    sanitizeMarkdownBlock(card.prerequisites_and_redlines || "企业内训使用前需核验数据脱敏、最小权限与 HITL 人工确认门禁。"),
     "",
+    "## 📚 拓展灵感与学习收获",
+    "",
+    ...(remixList ? ["**延伸选题**：", "", remixList, ""] : []),
+    ...(outcomeList ? ["**核心学习收获**：", "", outcomeList, ""] : []),
   ].join("\n");
 
   return frontmatter + body;
@@ -1865,21 +2148,12 @@ function classifyDigestSection(entry) {
   const cat = entry.screening.category || "";
   if (
     cat === "FDE与企业交付" ||
-    cat === "AI Coding工程" ||
     cat === "WorkBuddy与办公提效" ||
-    cat === "AI与Agent应用" ||
-    cat === "AI与Agent"
+    cat === "AI Coding与Skill工程"
   ) {
     return "course_core";
   }
-  if (
-    cat === "微缩仿真与交互课件" ||
-    cat === "微缩仿真与可视化" ||
-    cat === "交互课件与沙盒" ||
-    cat === "创意可视化" ||
-    cat === "数据与仿真" ||
-    cat === "Web交互应用"
-  ) {
+  if (cat === "创意仿真与交互课件") {
     return "creative_labs";
   }
   return "edge_tools";
@@ -1994,7 +2268,7 @@ function buildDigestMarkdown({
   const lines = [
     frontmatter,
     `**生成时间**: ${displayTime}  `,
-    `**信息源覆盖**: GitHub (FDE / AI Coding / WorkBuddy / 创意仿真 / Edge) · Hacker News (Show HN) · Hugging Face Spaces · Lobste.rs · 量子位  `,
+    `**信息源覆盖**: GitHub 5轨（FDE / WorkBuddy / AI Coding+AI-K8s / 创意仿真 / Edge） · Hacker News (Show HN) · Hugging Face Spaces · Lobste.rs  `,
     `**AI 编排**: ${modelLabel}`,
     "",
     "## 📝 今日看点",
@@ -2119,6 +2393,13 @@ function writeCatalogAndPosts({
       category: entry.screening.category,
       collection: entry.screening.collection,
       archetype: entry.screening.archetype || null,
+      course_fit: Number(entry.screening.course_fit || entry.screening.teaching_value || 4),
+      course_anchor: sanitizeInline(entry.card.course_anchor || ""),
+      capability_flags: Array.isArray(entry.candidate.capabilityFlags)
+        ? entry.candidate.capabilityFlags
+        : [],
+      og_image: entry.candidate.webMeta?.ogImage ? String(entry.candidate.webMeta.ogImage).trim() : "",
+      archived_legacy: false,
       cool_factor: entry.screening.cool_factor || 4,
       reproducibility: entry.screening.reproducibility,
       teaching_value: entry.screening.teaching_value,
@@ -2179,188 +2460,285 @@ function writeCatalogAndPosts({
   fs.writeFileSync(path.join(staticApiDir, "projects.json"), catalogJson, "utf8");
 
   const seenPath = path.join(dataDir, "seen-ids.json");
-  let seenObj = {};
-  if (fs.existsSync(seenPath)) {
-    try {
-      const parsed = JSON.parse(fs.readFileSync(seenPath, "utf8"));
-      if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
-        seenObj = parsed;
-      }
-    } catch (_) {}
-  }
+  const seenStore = loadSeenStore(seenPath, catalogPath, timeInfo.dateStr);
   const shortlistedIds = new Set(deepEntries.map((e) => String(e.candidate.id)));
   for (const c of candidates) {
+    const idKey = String(c.id);
     const norm = normalizeUrl(c.url);
-    const isShortlisted = shortlistedIds.has(String(c.id));
-    seenObj[String(c.id)] = {
-      date: timeInfo.dateStr,
-      shortlisted: isShortlisted,
-      url: norm,
-    };
-    seenObj[`url:${norm}`] = {
-      date: timeInfo.dateStr,
-      shortlisted: isShortlisted,
-    };
+    const urlKey = `url:${norm}`;
+    const repoRaw = c.githubInfo?.repo || c.repoKeyHint || "";
+    const repoKey = repoRaw ? `repo:${repoRaw.toLowerCase()}` : null;
+
+    if (shortlistedIds.has(idKey)) {
+      seenStore.published[idKey] = { date: timeInfo.dateStr, url: norm };
+      seenStore.published[urlKey] = { date: timeInfo.dateStr };
+      if (repoKey) seenStore.published[repoKey] = { date: timeInfo.dateStr };
+      delete seenStore.scanned[idKey];
+      delete seenStore.scanned[urlKey];
+      if (repoKey) delete seenStore.scanned[repoKey];
+    } else if (!seenStore.published[idKey] && !seenStore.published[urlKey] && !(repoKey && seenStore.published[repoKey])) {
+      seenStore.scanned[idKey] = {
+        date: timeInfo.dateStr,
+        policy_version: POLICY_VERSION,
+        url: norm,
+      };
+      seenStore.scanned[urlKey] = {
+        date: timeInfo.dateStr,
+        policy_version: POLICY_VERSION,
+      };
+      if (repoKey) {
+        seenStore.scanned[repoKey] = {
+          date: timeInfo.dateStr,
+          policy_version: POLICY_VERSION,
+        };
+      }
+    }
   }
-  fs.writeFileSync(seenPath, JSON.stringify(seenObj, null, 2) + "\n", "utf8");
+  saveSeenStore(seenPath, seenStore);
 
   return {
     writtenFiles,
     catalogCount: mergedCatalog.length,
-    seenCount: Object.keys(seenObj).length,
+    seenCount:
+      Object.keys(seenStore.published).length + Object.keys(seenStore.scanned).length,
   };
+}
+
+// ========== Stage 2: 轨道配额挑选器 ==========
+function isK8sWithoutAI(candidate, screening) {
+  const isK8s =
+    (candidate.capabilityFlags || []).includes("k8s") ||
+    /\b(kubernetes|k8s|kubectl|helm)\b/i.test(
+      `${candidate.title || ""} ${candidate.githubInfo?.description || ""}`
+    );
+  return isK8s && screening.has_ai_integration === false;
+}
+
+function selectShortlistByTrack(enriched, screenedMap, targetCount = CONFIG.maxDeepProjects) {
+  const eligible = enriched
+    .filter((c) => {
+      const s = screenedMap.get(String(c.id));
+      if (!s || s.is_project !== true) return false;
+      if (isK8sWithoutAI(c, s)) return false;
+      const courseFit = Number(s.course_fit || 0);
+      const cool = Number(s.cool_factor || 0);
+      return (
+        Number(s.reproducibility || 0) >= CONFIG.minReproScore &&
+        Number(s.teaching_value || 0) >= CONFIG.minTeachingScore &&
+        courseFit >= 3 &&
+        (cool >= 4 || courseFit >= 4)
+      );
+    })
+    .map((c) => {
+      const s = screenedMap.get(String(c.id));
+      const weighted =
+        Number(s.course_fit || 0) * 3.0 +
+        Number(s.teaching_value || 0) * 2.0 +
+        Number(s.cool_factor || 0) * 1.5 +
+        Number(s.reproducibility || 0) * 1.5 +
+        ((c.sources || []).length > 1 ? 1.5 : 0);
+      const track = TRACK_BY_CATEGORY.get(s.category);
+      return {
+        candidate: c,
+        screening: s,
+        trackKey: track ? track.key : "other",
+        owner: c.githubInfo?.repo ? c.githubInfo.repo.split("/")[0].toLowerCase() : null,
+        weighted,
+      };
+    })
+    .sort((a, b) => b.weighted - a.weighted || (b.candidate.score || 0) - (a.candidate.score || 0));
+
+  const picked = [];
+  const pickedIds = new Set();
+  const trackCounts = {};
+  const ownerTrackCount = new Map();
+  const ownerTotalCount = new Map();
+
+  const canPick = (row, enforceMax = true) => {
+    if (pickedIds.has(String(row.candidate.id))) return false;
+    const t = TRACK_BY_KEY.get(row.trackKey);
+    const curTrackCnt = trackCounts[row.trackKey] || 0;
+    if (enforceMax && t && curTrackCnt >= t.max) return false;
+    if (row.owner) {
+      const otKey = `${row.owner}::${row.trackKey}`;
+      if ((ownerTrackCount.get(otKey) || 0) >= 1) return false;
+      if ((ownerTotalCount.get(row.owner) || 0) >= 2) return false;
+    }
+    return true;
+  };
+
+  const take = (row) => {
+    picked.push(row.candidate);
+    pickedIds.add(String(row.candidate.id));
+    trackCounts[row.trackKey] = (trackCounts[row.trackKey] || 0) + 1;
+    if (row.owner) {
+      const otKey = `${row.owner}::${row.trackKey}`;
+      ownerTrackCount.set(otKey, (ownerTrackCount.get(otKey) || 0) + 1);
+      ownerTotalCount.set(row.owner, (ownerTotalCount.get(row.owner) || 0) + 1);
+    }
+  };
+
+  for (const t of TRACK_DEFS) {
+    if (!t.min) continue;
+    for (const row of eligible) {
+      if (picked.length >= targetCount) break;
+      if ((trackCounts[t.key] || 0) >= t.min) break;
+      if (row.trackKey !== t.key) continue;
+      if (canPick(row, true)) take(row);
+    }
+  }
+
+  for (const row of eligible) {
+    if (picked.length >= targetCount) break;
+    if (canPick(row, true)) take(row);
+  }
+
+  for (const row of eligible) {
+    if (picked.length >= targetCount) break;
+    if (canPick(row, false)) take(row);
+  }
+
+  return { shortlisted: picked, trackCounts };
 }
 
 // ========== 离线自检 (--mock-test) ==========
 function runMockTest() {
-  console.log("🧪 运行离线多源生成与格式自检 (--mock-test)...");
+  console.log("🧪 运行离线多源生成与 v3 轨道配额自检 (--mock-test)...");
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "hn-radar-test-"));
   try {
-    const timeInfo = getBeijingTimeInfo(new Date("2026-12-18T01:15:00Z"));
+    const timeInfo = getBeijingTimeInfo(new Date("2027-01-01T01:15:00Z"));
     if (!timeInfo.isoTime.endsWith("+08:00")) {
       throw new Error(`北京时间格式异常: ${timeInfo.isoTime}`);
     }
 
-    const mockHn = {
-      id: "99999901",
-      hnId: 99999901,
-      title: 'Show HN: TinySFO — "Live" Airport & Transit Replica',
-      url: "https://tinysfo.com/",
-      hnUrl: "https://news.ycombinator.com/item?id=99999901",
-      score: 642,
-      comments: 188,
-      isShowHN: true,
-      region: "global",
-      sources: ["Hacker News"],
-      sourceType: "Show HN (Algolia)",
-      githubInfo: {
-        repo: "example/tiny-airport",
-        stars: 1200,
-        language: "TypeScript",
-        topics: ["canvas", "simulation"],
-      },
-    };
-    const mockGh = {
-      id: "gh:example/cn-agent-demo",
+    const mkGh = (id, repo, trackHint, k8s = false) => ({
+      id: `gh:${repo}`,
       hnId: null,
       hnUrl: null,
-      title: "example/cn-agent-demo — 飞书+DeepSeek 智能体工作流模板",
-      url: "https://github.com/example/cn-agent-demo",
-      score: 320,
-      comments: 12,
+      title: `${repo} — sample`,
+      url: `https://github.com/${repo}`,
+      score: 120,
+      comments: 10,
       isShowHN: false,
-      region: "cn",
-      sources: ["GitHub 国内生态", "开源中国"],
-      sourceType: "GitHub 国内生态",
-      githubInfo: {
-        repo: "example/cn-agent-demo",
-        stars: 320,
-        language: "Python",
-        topics: ["deepseek", "agent"],
-      },
-    };
+      region: "global",
+      trackHint,
+      sources: ["GitHub"],
+      sourceType: "GitHub",
+      capabilityFlags: k8s ? ["k8s"] : ["skill"],
+      githubInfo: { repo, stars: 120, language: "TypeScript", topics: [] },
+      webMeta: { ogImage: "https://example.com/preview.png" },
+    });
 
-    const scrHn = {
-      item_id: mockHn.id,
+    const cFde = mkGh("1", "org-a/fde-eval", "fde");
+    const cWb = mkGh("2", "org-a/wb-office", "workbuddy");
+    const cCode = mkGh("3", "org-b/ai-coding", "ai_coding");
+    const cK8sNoAi = mkGh("4", "org-c/plain-k8s", "ai_coding", true);
+    const cCreative = mkGh("5", "org-d/tiny-sim", "creative");
+    const cEdge = mkGh("6", "org-e/cf-app", "edge");
+
+    const mkScr = (c, category, collection, fit, hasAi = true) => ({
+      item_id: c.id,
       is_project: true,
-      category: "创意可视化",
-      collection: "创意可视化与仿真",
-      archetype: "3d-sim",
-      cool_factor: 5,
-      reproducibility: 5,
-      teaching_value: 5,
-      one_liner: "在浏览器中实时还原旧金山国际机场航班与轨交运行的微缩仿真",
-      tech_stack: ["TypeScript", "HTML5 Canvas"],
-      reason: "极具感染力的实时数据可视化案例",
-    };
-    const scrGh = {
-      item_id: mockGh.id,
-      is_project: true,
-      category: "AI与Agent",
-      collection: "前沿 Agent 范式",
-      archetype: "mcp-tool",
-      cool_factor: 5,
-      reproducibility: 5,
-      teaching_value: 5,
-      one_liner: "面向 Agent 的无头 Blender 渲染与 MCP 工具链",
-      tech_stack: ["Python", "DeepSeek", "MCP"],
-      reason: "极佳的前沿 Agent 实战案例",
-    };
+      category,
+      collection,
+      archetype: c.trackHint,
+      course_fit: fit,
+      has_ai_integration: hasAi,
+      cool_factor: 4,
+      reproducibility: 4,
+      teaching_value: 4,
+      one_liner: `${category} 示例`,
+      tech_stack: ["TypeScript"],
+      reason: "test",
+    });
 
-    const cardHn = {
-      title_cn: "TinySFO：浏览器里的实时微缩机场仿真",
-      one_liner: scrHn.one_liner,
-      summary: "这是一个将真实航班与轨道交通数据映射为**浏览器实时微缩场景**的创意项目。",
-      architecture_and_stack: "前端通过 **Canvas 2D** 高帧率绘制跑道与航站楼。",
-      why_viral: "极高细节密度与怀旧像素美学结合。",
-      remix_ideas: ["改造成「上海虹桥枢纽」实时微缩沙盘"],
-      difficulty: "进阶",
-      estimated_hours: "6-8 小时",
-      target_audience: "前端与可视化开发者",
-      learning_outcomes: ["掌握地理坐标到像素坐标的投影映射"],
-      tags: ["canvas", "visualization"],
-    };
-    const cardGh = {
-      title_cn: "CN Agent Demo：飞书与 DeepSeek 多智能体工作流",
-      one_liner: scrGh.one_liner,
-      summary: "通过标准 MCP 协议连接飞书文档与 DeepSeek 推理接口，实现日报自动编排。",
-      architecture_and_stack: "基于 **Python** 与异步任务队列构建。",
-      why_viral: "贴合国内办公生态，开箱即用。",
-      remix_ideas: ["接入企业知识库实现自动答疑机器人"],
-      difficulty: "入门",
-      estimated_hours: "2-4 小时",
-      target_audience: "AI 应用开发学员",
-      learning_outcomes: ["掌握 MCP 工具编排模式"],
-      tags: ["DeepSeek", "MCP"],
-    };
+    const sFde = mkScr(cFde, "FDE与企业交付", "FDE 企业智能体交付", 5);
+    const sWb = mkScr(cWb, "WorkBuddy与办公提效", "WorkBuddy 办公提效", 5);
+    const sCode = mkScr(cCode, "AI Coding与Skill工程", "AI Coding 工程实战", 5);
+    const sK8s = mkScr(cK8sNoAi, "AI Coding与Skill工程", "AI Coding 工程实战", 5, false);
+    const sCreative = mkScr(cCreative, "创意仿真与交互课件", "创意仿真与交互课件", 4);
+    const sEdge = mkScr(cEdge, "Edge全栈微产品", "Edge 全栈微产品", 4);
 
-    const deepEntries = [
-      {
-        candidate: mockGh,
-        screening: scrGh,
-        card: cardGh,
-        fileSlug: buildFileSlug(mockGh, cardGh, timeInfo.dateStr),
-      },
-      {
-        candidate: mockHn,
-        screening: scrHn,
-        card: cardHn,
-        fileSlug: buildFileSlug(mockHn, cardHn, timeInfo.dateStr),
-      },
-    ];
     const screenedMap = new Map([
-      [mockGh.id, scrGh],
-      [mockHn.id, scrHn],
+      [cFde.id, sFde],
+      [cWb.id, sWb],
+      [cCode.id, sCode],
+      [cK8sNoAi.id, sK8s],
+      [cCreative.id, sCreative],
+      [cEdge.id, sEdge],
     ]);
+
+    const { shortlisted } = selectShortlistByTrack(
+      [cFde, cWb, cCode, cK8sNoAi, cCreative, cEdge],
+      screenedMap,
+      6
+    );
+    if (shortlisted.includes(cK8sNoAi)) throw new Error("纯传统 K8s(无 AI) 未被拦截");
+    if (shortlisted.length !== 5) throw new Error(`轨道挑选数量异常: ${shortlisted.length}`);
+    if (!shortlisted.includes(cFde) || !shortlisted.includes(cWb)) {
+      throw new Error("同组织跨轨双优项目被误杀");
+    }
+
+    const mkCard = (c, s) => ({
+      title_cn: `${s.category} 样板`,
+      one_liner: s.one_liner,
+      course_anchor: "FDE Ch12 真 HITL 沙盒",
+      summary: "核心能力拆解。",
+      architecture_and_stack: "TypeScript + Workers。",
+      reusable_skill_or_lab: "输入 CSV -> 步骤 1 校验 -> 误差 0.00。",
+      cf_vibe_remix: "Workers + D1 2 小时跑通。",
+      prerequisites_and_redlines: "敏感列脱敏 + HITL 确认门。",
+      remix_ideas: ["扩展选题 1"],
+      difficulty: "进阶",
+      estimated_hours: "2-4 小时",
+      target_audience: "学员",
+      learning_outcomes: ["掌握核心流程"],
+      tags: ["Skill", "MCP"],
+    });
+
+    const deepEntries = shortlisted.map((c) => {
+      const s = screenedMap.get(c.id);
+      const card = mkCard(c, s);
+      return { candidate: c, screening: s, card, fileSlug: buildFileSlug(c, card, timeInfo.dateStr) };
+    });
 
     const result = writeCatalogAndPosts({
       baseDir: tmpDir,
       timeInfo,
-      candidates: [mockGh, mockHn],
+      candidates: [cFde, cWb, cCode, cK8sNoAi, cCreative, cEdge],
       screenedMap,
       deepEntries,
-      dailyOverview: "今日雷达精选国内飞书 Agent 模板与实时微缩仿真案例。",
-      modelLabel: "Gemini (初筛: gemini-3.5-flash-lite / 拆解: gemini-3.8-flash)",
-      sourceStats: ["HN:1", "GitHub:1"],
-      usageSummary: "总计 1,500 tokens · 预估 $0.0020 (mock)",
+      dailyOverview: "今日雷达精选 5 轨备课案例。",
+      modelLabel: "mock",
+      sourceStats: ["GitHub:6"],
+      usageSummary: "mock",
     });
+
+    const seenPath = path.join(tmpDir, "data", "seen-ids.json");
+    const rawSeen = JSON.parse(fs.readFileSync(seenPath, "utf8"));
+    if (rawSeen.version !== 2 || !rawSeen.published["repo:org-a/fde-eval"]) {
+      throw new Error("seen-ids v2 格式或 repo: 键缺失");
+    }
+    for (const k of Object.keys(rawSeen.scanned)) {
+      rawSeen.scanned[k].policy_version = "old-v2";
+    }
+    fs.writeFileSync(seenPath, JSON.stringify(rawSeen), "utf8");
+    const reloaded = loadSeenStore(seenPath, path.join(tmpDir, "data", "projects.json"), timeInfo.dateStr);
+    if (!isSeenBlocked(reloaded, cFde)) throw new Error("已发布项目未被永久拦截");
+    if (isSeenBlocked(reloaded, cK8sNoAi)) throw new Error("旧策略 scanned 项目未被释放召回");
 
     const digestFile = path.join(tmpDir, "content", "digests", `${timeInfo.dateStr}-course-radar.md`);
     const digestText = fs.readFileSync(digestFile, "utf8");
-    const moreIdx = digestText.indexOf("<!--more-->");
-    const secIdx = digestText.indexOf("## 🎯 FDE、AI Coding 与 WorkBuddy 办公提效");
-    if (moreIdx < 0 || secIdx < 0 || moreIdx > secIdx || !digestText.includes("酷炫 5/5")) {
-      throw new Error("<!--more--> 摘要截断位置或新版字段异常");
+    if (!digestText.includes("## 🎯 FDE、AI Coding 与 WorkBuddy 办公提效")) {
+      throw new Error("主课程分组标题缺失");
     }
-    if (!digestText.includes("## 🎨 创意仿真、可视化与交互课件")) {
-      throw new Error("新版创意仿真分组标题缺失");
-    }
-    const apiJson = JSON.parse(fs.readFileSync(path.join(tmpDir, "static", "api", "projects.json"), "utf8"));
-    if (!Array.isArray(apiJson) || apiJson.length !== 2) {
-      throw new Error("projects.json 数量校验失败");
+    const projFile = path.join(tmpDir, "content", "projects", `${deepEntries[0].fileSlug}.md`);
+    const projText = fs.readFileSync(projFile, "utf8");
+    if (!projText.includes("## 🎯 适配课程与模块锚点") || !projText.includes("## 🧪 可复用 Skill / MCP 与实验设计")) {
+      throw new Error("备课工单式案例卡板块缺失");
     }
     console.log(
-      `✅ 离线自检通过: 生成 ${result.writtenFiles.length} 个文件，目录条目 ${result.catalogCount} 条，摘要截断对齐博客风格`
+      `✅ v3 离线自检通过: 生成 ${result.writtenFiles.length} 个文件，轨道配额/同组织跨轨/K8s无AI拦截/双态去重/工单卡全部校验通过`
     );
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
@@ -2392,29 +2770,13 @@ async function main() {
   }
 
   const seenPath = path.join(ROOT_DIR, "data", "seen-ids.json");
-  let seenIds = {};
-  if (!FLAGS.ignoreSeen && fs.existsSync(seenPath)) {
-    try {
-      seenIds = JSON.parse(fs.readFileSync(seenPath, "utf8")) || {};
-    } catch (_) {
-      seenIds = {};
-    }
-  }
   const catalogPath = path.join(ROOT_DIR, "data", "projects.json");
-  if (!FLAGS.ignoreSeen && fs.existsSync(catalogPath)) {
-    try {
-      const existingCatalog = JSON.parse(fs.readFileSync(catalogPath, "utf8"));
-      if (Array.isArray(existingCatalog)) {
-        for (const p of existingCatalog) {
-          if (p?.github_repo) seenIds[`repo:${String(p.github_repo).toLowerCase()}`] = { date: p.date || "", shortlisted: true };
-          if (p?.project_url) seenIds[`url:${normalizeUrl(p.project_url)}`] = { date: p.date || "", shortlisted: true };
-        }
-      }
-    } catch (_) {}
-  }
+  const seenStore = FLAGS.ignoreSeen
+    ? { version: 2, policy_version: POLICY_VERSION, published: {}, scanned: {} }
+    : loadSeenStore(seenPath, catalogPath, timeInfo.dateStr);
 
-  // Stage 0: 多源采集
-  const { candidates, sourceStats } = await collectCandidates(seenIds);
+  // Stage 0: 多源分轨采集
+  const { candidates, sourceStats } = await collectCandidates(seenStore);
   if (candidates.length === 0) {
     log("WARN", "今日未发现新的候选项目（可能全部已处理或低于阈值）");
     return;
@@ -2466,52 +2828,16 @@ async function main() {
     }
   }
 
-  const rankedPool = enriched
-    .filter((c) => {
-      const s = screenedMap.get(String(c.id));
-      return (
-        s &&
-        s.is_project === true &&
-        Number(s.cool_factor || 0) >= 4 &&
-        Number(s.teaching_value) >= CONFIG.minTeachingScore &&
-        Number(s.reproducibility) >= CONFIG.minReproScore
-      );
-    })
-    .sort((a, b) => {
-      const sa = screenedMap.get(String(a.id));
-      const sb = screenedMap.get(String(b.id));
-      const weightedA =
-        (sa.cool_factor || 0) * 3 +
-        sa.teaching_value * 1.5 +
-        sa.reproducibility +
-        ((a.sources || []).length > 1 ? 1.5 : 0);
-      const weightedB =
-        (sb.cool_factor || 0) * 3 +
-        sb.teaching_value * 1.5 +
-        sb.reproducibility +
-        ((b.sources || []).length > 1 ? 1.5 : 0);
-      return weightedB - weightedA || (b.score || 0) - (a.score || 0);
-    });
-
-  // 强制题材与作者多样性：同赛道 archetype 最多选 1 个，同 GitHub owner 最多选 1 个
-  const shortlisted = [];
-  const usedOwners = new Set();
-  const usedArchetypes = new Set();
-  for (const c of rankedPool) {
-    const s = screenedMap.get(String(c.id));
-    const owner = c.githubInfo?.repo ? c.githubInfo.repo.split("/")[0].toLowerCase() : null;
-    const arch = String(s.archetype || "").trim().toLowerCase();
-    if (owner && usedOwners.has(owner)) continue;
-    if (arch && usedArchetypes.has(arch)) continue;
-    if (owner) usedOwners.add(owner);
-    if (arch) usedArchetypes.add(arch);
-    shortlisted.push(c);
-    if (shortlisted.length >= CONFIG.maxDeepProjects) break;
-  }
+  const { shortlisted, trackCounts } = selectShortlistByTrack(
+    enriched,
+    screenedMap,
+    CONFIG.maxDeepProjects
+  );
+  const trackPickStr = TRACK_DEFS.map((t) => `${t.key}:${trackCounts[t.key] || 0}`).join(" ");
 
   log(
     "SUCCESS",
-    `Stage 2 完成: 识别项目 ${Array.from(screenedMap.values()).filter((s) => s.is_project).length} 项，入围深度拆解 ${shortlisted.length} 项`
+    `Stage 2 完成: 识别项目 ${Array.from(screenedMap.values()).filter((s) => s.is_project).length} 项，按轨入围 ${shortlisted.length} 项 (${trackPickStr})`
   );
 
   // Stage 3: 深度课程案例卡

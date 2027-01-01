@@ -5,8 +5,11 @@ draft: false
 description: "告别繁琐的 YAML 与 MQTT，通过直观的拖拽编辑器为廉价 ESP32 触控板快速打造高颜值的智能家居控制中枢"
 categories: ["项目案例", "Web交互应用"]
 tags: ["hacker-news", "show-hn", "ESP32", "Home Assistant", "LVGL", "ESPHome", "IoT", "Embedded UI"]
-collections: ["创意可视化与仿真"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "51059526"
   sources: ["Hacker News"]
   region: "global"

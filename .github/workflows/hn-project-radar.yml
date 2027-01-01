@@ -48,7 +48,7 @@ jobs:
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL || 'https://generativelanguage.googleapis.com/v1beta/openai' }}
           LLM_MODEL: ${{ vars.LLM_MODEL || '' }}
           MIN_SCORE_SHOW_HN: ${{ inputs.min_score_show_hn || '25' }}
-          MAX_DEEP_PROJECTS: ${{ inputs.max_deep_projects || '5' }}
+          MAX_DEEP_PROJECTS: ${{ inputs.max_deep_projects || '6' }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_ACTIONS: true
         run: |

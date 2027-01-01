@@ -48,7 +48,12 @@
     "hn_url": null,
     "project_url": "https://github.com/dream-num/openworkspace",
     "github_repo": "dream-num/openworkspace",
-    "github_stars": 2670
+    "github_stars": 2670,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "mcp"
+    ]
   },
   {
     "item_id": "gh:AgentlyLabs/OpenFactory",
@@ -62,7 +67,7 @@
     "title": "AgentlyLabs/OpenFactory — The open standard for AI factories, running on the AI plans you already pay for. Connect C",
     "title_cn": "OpenFactory：多Agent软件制造工厂与多模型协同终端",
     "one_liner": "统一连接Claude Code、Codex等已有订阅，实现一个AI写代码、另一个AI做审查的流水线软件工厂",
-    "category": "AI Coding工程",
+    "category": "AI Coding与Skill工程",
     "collection": "AI Coding 工程实战",
     "archetype": "ai-coding-workflow",
     "cool_factor": 5,
@@ -99,7 +104,12 @@
     "hn_url": null,
     "project_url": "https://github.com/AgentlyLabs/OpenFactory",
     "github_repo": "AgentlyLabs/OpenFactory",
-    "github_stars": 1520
+    "github_stars": 1520,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "skill"
+    ]
   },
   {
     "item_id": "gh:AliSharjeell/BUADive",
@@ -114,7 +124,7 @@
     "title_cn": "BUADive：基于 Rust 的极速本地桌面操控智能体",
     "one_liner": "用 Rust 实现的流式语音操控桌面 Agent，支持在执行任务中途随时打断与修正。",
     "category": "AI与Agent应用",
-    "collection": "Agent/MCP 实战范式",
+    "collection": "历史极客归档",
     "archetype": "agent-skill",
     "cool_factor": 4,
     "reproducibility": 3,
@@ -148,7 +158,10 @@
     "hn_url": null,
     "project_url": "https://github.com/AliSharjeell/BUADive",
     "github_repo": "AliSharjeell/BUADive",
-    "github_stars": 1453
+    "github_stars": 1453,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:realMatthewhsu/folkbench-mcp",
@@ -162,8 +175,8 @@
     "title": "realMatthewhsu/folkbench-mcp — Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、",
     "title_cn": "Folkbench MCP：为编程助手植入实时 AI 中转比价与可用性评测",
     "one_liner": "连接 Claude Code 与 Cursor 的 AI API 中转站实时延迟、可用率与计费比价 MCP 服务器",
-    "category": "WorkBuddy与办公提效",
-    "collection": "WorkBuddy 办公提效",
+    "category": "Edge全栈微产品",
+    "collection": "Edge 全栈微产品",
     "archetype": "workspace-mcp",
     "cool_factor": 5,
     "reproducibility": 5,
@@ -199,7 +212,14 @@
     "hn_url": null,
     "project_url": "https://github.com/realMatthewhsu/folkbench-mcp",
     "github_repo": "realMatthewhsu/folkbench-mcp",
-    "github_stars": 1226
+    "github_stars": 1226,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "skill",
+      "mcp",
+      "eval"
+    ]
   },
   {
     "item_id": "gh:corpdock-ai/corpdock",
@@ -252,7 +272,12 @@
     "hn_url": null,
     "project_url": "https://github.com/corpdock-ai/corpdock",
     "github_repo": "corpdock-ai/corpdock",
-    "github_stars": 1030
+    "github_stars": 1030,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "eval"
+    ]
   },
   {
     "item_id": "gh:gmidave/ai-motion-studio",
@@ -266,8 +291,8 @@
     "title": "gmidave/ai-motion-studio — all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & ",
     "title_cn": "AI Motion Studio: 面向 Coding Agent 的开源动效与 3D 工作室套件",
     "one_liner": "为 Coding Agent 量身打造的 38 项开源动效、3D 与音画管线调度控制面板",
-    "category": "AI与Agent应用",
-    "collection": "Agent/MCP 实战范式",
+    "category": "AI Coding与Skill工程",
+    "collection": "AI Coding 工程实战",
     "archetype": "multi-agent-workflow",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -304,7 +329,12 @@
     "hn_url": null,
     "project_url": "https://github.com/gmidave/ai-motion-studio",
     "github_repo": "gmidave/ai-motion-studio",
-    "github_stars": 748
+    "github_stars": 748,
+    "archived_legacy": false,
+    "course_fit": 4,
+    "capability_flags": [
+      "mcp"
+    ]
   },
   {
     "item_id": "gh:priyankavergadia/fde-cookbook",
@@ -355,7 +385,12 @@
     "hn_url": null,
     "project_url": "https://github.com/priyankavergadia/fde-cookbook",
     "github_repo": "priyankavergadia/fde-cookbook",
-    "github_stars": 504
+    "github_stars": 504,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "eval"
+    ]
   },
   {
     "item_id": "gh:boraiks/illustrate",
@@ -369,8 +404,8 @@
     "title": "boraiks/illustrate — Name a thing, get an interactive cutaway of how it works. An agent skill.",
     "title_cn": "Illustrate：点名即生成的交互式三维解构知识图谱",
     "one_liner": "只需输入物体或器官名称，即可由智能体动态生成可旋转、可剖切、可动画演示的交互式三维剖面解释器。",
-    "category": "微缩仿真与可视化",
-    "collection": "创意仿真与可视化",
+    "category": "创意仿真与交互课件",
+    "collection": "创意仿真与交互课件",
     "archetype": "creative-coding",
     "cool_factor": 5,
     "reproducibility": 5,
@@ -404,7 +439,12 @@
     "hn_url": null,
     "project_url": "https://github.com/boraiks/illustrate",
     "github_repo": "boraiks/illustrate",
-    "github_stars": 387
+    "github_stars": 387,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "skill"
+    ]
   },
   {
     "item_id": "gh:Ade-Adeleke/judge-checker",
@@ -454,7 +494,12 @@
     "hn_url": null,
     "project_url": "https://github.com/Ade-Adeleke/judge-checker",
     "github_repo": "Ade-Adeleke/judge-checker",
-    "github_stars": 292
+    "github_stars": 292,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "eval"
+    ]
   },
   {
     "item_id": "51129845",
@@ -469,7 +514,7 @@
     "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
     "title_cn": "Picgrep：面向终端与 AI 智能体的图像级 ripgrep",
     "one_liner": "使用 Rust 构建的本地离线图像多维检索工具，支持物体数量、空间排布、OCR 文本及 CLIP 语义过滤。",
-    "category": "开发与效率工具",
+    "category": "Edge全栈微产品",
     "collection": "Edge 全栈微产品",
     "archetype": "solo-micro-app",
     "cool_factor": 4,
@@ -505,7 +550,12 @@
     "hn_url": "https://news.ycombinator.com/item?id=51129845",
     "project_url": "https://github.com/sunmodza/picgrep",
     "github_repo": "sunmodza/picgrep",
-    "github_stars": 319
+    "github_stars": 319,
+    "archived_legacy": false,
+    "course_fit": 4,
+    "capability_flags": [
+      "mcp"
+    ]
   },
   {
     "item_id": "51103957",
@@ -520,8 +570,8 @@
     "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
     "title_cn": "Foxmot 与分级词库：基于折叠消除的每日文字谜题与教育词库系统",
     "one_liner": "结合每日小狐狸插画的单字折叠消除益智游戏与开源分级词库引擎",
-    "category": "交互课件与沙盒",
-    "collection": "交互式课件与沙盒",
+    "category": "创意仿真与交互课件",
+    "collection": "创意仿真与交互课件",
     "archetype": "interactive-course",
     "cool_factor": 4,
     "reproducibility": 5,
@@ -557,7 +607,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=51103957",
     "project_url": "https://foxmot.com/",
     "github_repo": "hahamoment/nounogram_words",
-    "github_stars": 2
+    "github_stars": 2,
+    "archived_legacy": false,
+    "course_fit": 4,
+    "capability_flags": []
   },
   {
     "item_id": "gh:CMToolbox/WARP.yaml",
@@ -608,7 +661,12 @@
     "hn_url": null,
     "project_url": "https://github.com/CMToolbox/WARP.yaml",
     "github_repo": "CMToolbox/WARP.yaml",
-    "github_stars": 2339
+    "github_stars": 2339,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "cf-edge"
+    ]
   },
   {
     "item_id": "gh:DeadInternetStudios/wet-pixels",
@@ -622,8 +680,8 @@
     "title": "DeadInternetStudios/wet-pixels — Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any gam",
     "title_cn": "Wet Pixels：面向智能体的高保真动态光照像素艺术生成工具箱",
     "one_liner": "将 AI 智能体指令直连 2D 像素创作与 Godot 实时 3D 光影天气管线。",
-    "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "category": "创意仿真与交互课件",
+    "collection": "创意仿真与交互课件",
     "archetype": "3d-creative",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -659,7 +717,12 @@
     "hn_url": null,
     "project_url": "https://github.com/DeadInternetStudios/wet-pixels",
     "github_repo": "DeadInternetStudios/wet-pixels",
-    "github_stars": 2189
+    "github_stars": 2189,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "skill"
+    ]
   },
   {
     "item_id": "gh:ConnorAILaurent/PawMuse",
@@ -709,7 +772,10 @@
     "hn_url": null,
     "project_url": "https://github.com/ConnorAILaurent/PawMuse",
     "github_repo": "ConnorAILaurent/PawMuse",
-    "github_stars": 815
+    "github_stars": 815,
+    "archived_legacy": false,
+    "course_fit": 4,
+    "capability_flags": []
   },
   {
     "item_id": "gh:Motionsites-AI/cinematic-scroll",
@@ -723,8 +789,8 @@
     "title": "Motionsites-AI/cinematic-scroll — Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you sc",
     "title_cn": "Cinematic Scroll：面向 AI 编码智能体的电影级滚动动效 Skill 库",
     "one_liner": "把网页滚动条变成播放键，让 Claude Code 与 Cursor 一键生成可交互电影级着陆页的 Agent 提示词技能集。",
-    "category": "AI与Agent应用",
-    "collection": "Agent/MCP 实战范式",
+    "category": "AI Coding与Skill工程",
+    "collection": "AI Coding 工程实战",
     "archetype": "agent-skill",
     "cool_factor": 5,
     "reproducibility": 5,
@@ -760,7 +826,13 @@
     "hn_url": null,
     "project_url": "https://github.com/Motionsites-AI/cinematic-scroll",
     "github_repo": "Motionsites-AI/cinematic-scroll",
-    "github_stars": 617
+    "github_stars": 617,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "skill",
+      "cf-edge"
+    ]
   },
   {
     "item_id": "gh:dxu/wobble-fx",
@@ -774,8 +846,8 @@
     "title": "dxu/wobble-fx — interactive breakdowns of game effects & mechanics, recreated in three.js",
     "title_cn": "wobble-fx：基于 Three.js 的游戏特效交互式解构实验室",
     "one_liner": "用可交互的 WebGL 场景与着色器，一步步拆解逼真水体、烟花与雪地轨迹等高阶游戏特效。",
-    "category": "微缩仿真与可视化",
-    "collection": "创意仿真与可视化",
+    "category": "创意仿真与交互课件",
+    "collection": "创意仿真与交互课件",
     "archetype": "creative-coding",
     "cool_factor": 5,
     "reproducibility": 5,
@@ -810,7 +882,10 @@
     "hn_url": null,
     "project_url": "https://github.com/dxu/wobble-fx",
     "github_repo": "dxu/wobble-fx",
-    "github_stars": 411
+    "github_stars": 411,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": []
   },
   {
     "item_id": "gh:ftooling/fcode",
@@ -825,7 +900,7 @@
     "title_cn": "fcode：原生 Rust 驱动的本地优先 AI 编程智能体 Harness",
     "one_liner": "集成 CLI、Ratatui 终端 UI、Tauri v2 桌面端及操作系统沙盒的全功能 Rust 编码智能体运行底座",
     "category": "AI与Agent应用",
-    "collection": "Agent/MCP 实战范式",
+    "collection": "历史极客归档",
     "archetype": "multi-agent-workflow",
     "cool_factor": 4,
     "reproducibility": 3,
@@ -861,7 +936,13 @@
     "hn_url": null,
     "project_url": "https://github.com/ftooling/fcode",
     "github_repo": "ftooling/fcode",
-    "github_stars": 363
+    "github_stars": 363,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": [
+      "mcp",
+      "eval"
+    ]
   },
   {
     "item_id": "gh:Xxxxxsun/weight-space-programming",
@@ -876,7 +957,7 @@
     "title_cn": "权重空间编程：当 Agent 开始直接重写神经网络参数",
     "one_liner": "探索前沿编码 Agent 脱离反向传播梯度、直接改写大模型权重参数以调控行为与修复故障的全新范式",
     "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "collection": "历史极客归档",
     "archetype": "ai-science",
     "cool_factor": 5,
     "reproducibility": 3,
@@ -911,7 +992,10 @@
     "hn_url": null,
     "project_url": "https://github.com/Xxxxxsun/weight-space-programming",
     "github_repo": "Xxxxxsun/weight-space-programming",
-    "github_stars": 3
+    "github_stars": 3,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "51122864",
@@ -927,7 +1011,7 @@
     "title_cn": "Strict：基于 Tailscale 与 Apple Silicon 原生硬件流水线的点对点 Mac 屏幕共享",
     "one_liner": "抛弃传统 VNC 与中心化中继，利用 ScreenCaptureKit 与 VideoToolbox 打造低延迟 P2P 远程桌面",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "kernel-infra",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -963,7 +1047,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=51122864",
     "project_url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
     "github_repo": null,
-    "github_stars": null
+    "github_stars": null,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "51102408",
@@ -979,7 +1066,7 @@
     "title_cn": "AmaFloat：基于熵编码的无损 BF16 权重压缩与极速推理运行时",
     "one_liner": "利用 Huffman 熵编码实现 33% 无损显存压缩，在消费级轻薄本上实现超高吞吐的 BF16 LLM 推理。",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "systems-lang",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -1015,7 +1102,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=51102408",
     "project_url": "https://github.com/AmaLS367/AmaFloat",
     "github_repo": "AmaLS367/AmaFloat",
-    "github_stars": 209
+    "github_stars": 209,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:Sphere-AI-Lab/PixelWorld",
@@ -1030,7 +1120,7 @@
     "title_cn": "PixelWorld：基于大模型像素编程的物理一致性视频生成框架",
     "one_liner": "无需物理引擎与扩散模型，让大模型直接编写 Python 像素渲染代码生成物理一致的动态视频",
     "category": "AI与Agent",
-    "collection": "创意可视化与仿真",
+    "collection": "历史极客归档",
     "archetype": "video-gen",
     "cool_factor": 5,
     "reproducibility": 3,
@@ -1065,7 +1155,10 @@
     "hn_url": null,
     "project_url": "https://github.com/Sphere-AI-Lab/PixelWorld",
     "github_repo": "Sphere-AI-Lab/PixelWorld",
-    "github_stars": 34
+    "github_stars": 34,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:everettjf/PocketNT",
@@ -1080,7 +1173,7 @@
     "title_cn": "PocketNT：免虚拟机在 Android 上运行原生 Windows 应用的用户态 NT 内核",
     "one_liner": "通过用户态 NT 内核实现系统调用拦截与映射，让 ARM64/x64 Windows 应用在 Android 上免虚拟机原生运行。",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "kernel-infra",
     "cool_factor": 5,
     "reproducibility": 3,
@@ -1116,7 +1209,10 @@
     "hn_url": null,
     "project_url": "https://github.com/everettjf/PocketNT",
     "github_repo": "everettjf/PocketNT",
-    "github_stars": 2494
+    "github_stars": 2494,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "51105330",
@@ -1132,7 +1228,7 @@
     "title_cn": "Marlin：面向循环 Transformer 的无额外参数循环 KV 缓存架构",
     "one_liner": "为循环语言模型设计的无参数循环 KV 记忆机制，以 2.6GB 体积与 115 tok/s 跑赢大尺寸基准模型",
     "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "collection": "历史极客归档",
     "archetype": "looped-transformers",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -1167,7 +1263,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=51105330",
     "project_url": "https://github.com/simeronAI/marlin",
     "github_repo": "simeronAI/marlin",
-    "github_stars": 239
+    "github_stars": 239,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "51104266",
@@ -1183,7 +1282,7 @@
     "title_cn": "Kanti TTS：仅 254KB 的纯 C 语言零内存分配嵌入式神经语音合成引擎",
     "one_liner": "包含模型、词典与引擎仅 254KB 的纯 C99 神经网络 TTS，零动态内存分配，微控制器与浏览器端秒级运行。",
     "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "collection": "历史极客归档",
     "archetype": "audio-gen",
     "cool_factor": 5,
     "reproducibility": 5,
@@ -1219,7 +1318,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=51104266",
     "project_url": "https://kantiai.com/",
     "github_repo": "kantiai/kanti-tts",
-    "github_stars": 210
+    "github_stars": 210,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:Rhine-AI-Lab/basil",
@@ -1234,7 +1336,7 @@
     "title_cn": "Basil-1B：超低算力从零训练的推理扩散语言模型",
     "one_liner": "用单节点千卡时与循环 DiT 架构，训练出千 token/s 的 1B 推理级扩散语言模型",
     "category": "AI与Agent",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "systems-lang",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -1270,7 +1372,10 @@
     "hn_url": null,
     "project_url": "https://github.com/Rhine-AI-Lab/basil",
     "github_repo": "Rhine-AI-Lab/basil",
-    "github_stars": 55
+    "github_stars": 55,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "qb:3885f5c3",
@@ -1285,7 +1390,7 @@
     "title_cn": "MAGI-2：480B 参数开源音画同源视频生成大模型",
     "one_liner": "首个打通音画同步与全模态参考的 480B 稀疏 MoE 旗舰开源视频生成底座",
     "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "collection": "历史极客归档",
     "archetype": "video-gen",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -1322,7 +1427,10 @@
     "hn_url": null,
     "project_url": "https://www.qbitai.com/2026/12/520025.html",
     "github_repo": "SandAI-org/MAGI-2",
-    "github_stars": 684
+    "github_stars": 684,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:pingdotgg/t3os",
@@ -1336,8 +1444,8 @@
     "title": "pingdotgg/t3os — An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "title_cn": "t3os：专为 AI Agent 量身定制的无头操作系统与集群底座",
     "one_liner": "撕掉人机交互枷锁，将闲置迷你主机改造成无需 sudo、零权限阻碍的 Agent 专属计算节点",
-    "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "category": "AI Coding与Skill工程",
+    "collection": "AI Coding 工程实战",
     "archetype": "computer-use",
     "cool_factor": 5,
     "reproducibility": 3,
@@ -1372,7 +1480,10 @@
     "hn_url": null,
     "project_url": "https://github.com/pingdotgg/t3os",
     "github_repo": "pingdotgg/t3os",
-    "github_stars": 1775
+    "github_stars": 1775,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": []
   },
   {
     "item_id": "gh:erfanzar/inferrax",
@@ -1387,7 +1498,7 @@
     "title_cn": "Inferrax：基于 Rust 与 Metal 4.1 的 Apple Silicon 原生大模型推理与服务引擎",
     "one_liner": "脱离 Python 与 llama.cpp 依赖，在 Mac 上用原生 Rust 与 Metal 高速跑通 95B MoE 模型的轻量推理引擎",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "kernel-infra",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -1424,7 +1535,10 @@
     "hn_url": null,
     "project_url": "https://github.com/erfanzar/inferrax",
     "github_repo": "erfanzar/inferrax",
-    "github_stars": 1059
+    "github_stars": 1059,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "51090336",
@@ -1439,8 +1553,8 @@
     "title": "Claymation with Three.js",
     "title_cn": "Claymation：基于 Three.js 与 Coding Agent 的手绘定格黏土动画工具包",
     "one_liner": "随手涂鸦即刻膨胀为生动的黏土模型，借助程序化动画与 Coding Agent 技能在浏览器中一键生成定格定格动画短片。",
-    "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "category": "创意仿真与交互课件",
+    "collection": "创意仿真与交互课件",
     "archetype": "3d-creative",
     "cool_factor": 5,
     "reproducibility": 5,
@@ -1476,7 +1590,12 @@
     "hn_url": "https://news.ycombinator.com/item?id=51090336",
     "project_url": "https://github.com/fournarin/claymation",
     "github_repo": "fournarin/claymation",
-    "github_stars": 1151
+    "github_stars": 1151,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "skill"
+    ]
   },
   {
     "item_id": "gh:H-EmbodVis/Uspace",
@@ -1491,7 +1610,7 @@
     "title_cn": "Uspace：统一流式空间推理与三维重建的原生多模态大模型",
     "one_liner": "首个无需外挂几何模块、在单次因果前向传播中同时输出稠密深度、位姿估计与空间问答的原生流式 MLLM",
     "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "collection": "历史极客归档",
     "archetype": "ai-science",
     "cool_factor": 5,
     "reproducibility": 3,
@@ -1528,7 +1647,10 @@
     "hn_url": null,
     "project_url": "https://github.com/H-EmbodVis/Uspace",
     "github_repo": "H-EmbodVis/Uspace",
-    "github_stars": 73
+    "github_stars": 73,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "51094636",
@@ -1544,7 +1666,7 @@
     "title_cn": "Stem Fission：开源前沿音乐音轨高保真分离模型",
     "one_liner": "Meta 开源的下一代 SOTA 音乐分轨模型，在盲听评测中人声分离保真度比肩原始多轨母带",
     "category": "AI与Agent",
-    "collection": "创意可视化与仿真",
+    "collection": "历史极客归档",
     "archetype": "audio-gen",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -1580,7 +1702,12 @@
     "hn_url": "https://news.ycombinator.com/item?id=51094636",
     "project_url": "https://github.com/facebookresearch/stem-fission",
     "github_repo": "facebookresearch/stem-fission",
-    "github_stars": 128
+    "github_stars": 128,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": [
+      "eval"
+    ]
   },
   {
     "item_id": "51036693",
@@ -1596,7 +1723,7 @@
     "title_cn": "TailRemote：仅 0.5 MB 的超低延迟极简 WebRTC 远程桌面服务",
     "one_liner": "抛弃庞大依赖，用纯 C 打造仅 0.5 MB、支持 120fps HEVC 硬解的跨平台 P2P 远程桌面引擎",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "kernel-infra",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -1633,7 +1760,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=51036693",
     "project_url": "https://github.com/LewisOrton/tailremote",
     "github_repo": "LewisOrton/tailremote",
-    "github_stars": 18586
+    "github_stars": 18586,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "51069573",
@@ -1649,7 +1779,7 @@
     "title_cn": "Round Gauge：基于 ESP32-S3 与 AMOLED 圆屏的极客离线车载仪表盘",
     "one_liner": "在 466x466 圆形 AMOLED 屏上通过 BLE OBD2 与离线 OpenStreetMap 实现 16 种酷炫车规级仪表UI",
     "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "collection": "历史极客归档",
     "archetype": "3d-creative",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -1686,7 +1816,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=51069573",
     "project_url": "https://github.com/zhengnanli/round-gauge",
     "github_repo": "zhengnanli/round-gauge",
-    "github_stars": 98
+    "github_stars": 98,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:iPPLab/WAM-vs-VLA",
@@ -1701,7 +1834,7 @@
     "title_cn": "世界动作模型 vs 视觉语言动作模型：具身智能基线对齐对比实战",
     "one_liner": "首个严格对齐骨干网络规模与动作专家的基准研究，验证视频生成辅助训练对具身策略鲁棒性的显著提升",
     "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "collection": "历史极客归档",
     "archetype": "computer-use",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -1737,7 +1870,10 @@
     "hn_url": null,
     "project_url": "https://github.com/iPPLab/WAM-vs-VLA",
     "github_repo": "iPPLab/WAM-vs-VLA",
-    "github_stars": 20
+    "github_stars": 20,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:context-dot-dev/blood-browser",
@@ -1752,7 +1888,7 @@
     "title_cn": "Blood Browser：从零自研的 26MB 极简无头浏览器",
     "one_liner": "彻底摒弃 Chromium 依赖，用 Blood 语言从零构建的单文件极简无头浏览器及 CDP 自动化引擎",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "headless-browser",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -1788,7 +1924,12 @@
     "hn_url": null,
     "project_url": "https://github.com/context-dot-dev/blood-browser",
     "github_repo": "context-dot-dev/blood-browser",
-    "github_stars": 2123
+    "github_stars": 2123,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": [
+      "mcp"
+    ]
   },
   {
     "item_id": "gh:Sujalx77/Rustyrar",
@@ -1803,7 +1944,7 @@
     "title_cn": "RustyRAR：基于 Rust 与 Tauri v2 的极速多线程归档管理器",
     "one_liner": "用 Rust 与 Tauri v2 打造的高性能、内存安全且支持多线程并行的桌面压缩解压工具",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "desktop-tools",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -1839,7 +1980,10 @@
     "hn_url": null,
     "project_url": "https://github.com/Sujalx77/Rustyrar",
     "github_repo": "Sujalx77/Rustyrar",
-    "github_stars": 993
+    "github_stars": 993,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "51059526",
@@ -1855,7 +1999,7 @@
     "title_cn": "Tessera：面向 Home Assistant 的 ESP32 触控屏低代码可视化设计器",
     "one_liner": "告别繁琐的 YAML 与 MQTT，通过直观的拖拽编辑器为廉价 ESP32 触控板快速打造高颜值的智能家居控制中枢",
     "category": "Web交互应用",
-    "collection": "创意可视化与仿真",
+    "collection": "历史极客归档",
     "archetype": "iot-ui",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -1892,7 +2036,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=51059526",
     "project_url": "https://github.com/MaxGramser/homeassistant_espscreen",
     "github_repo": "MaxGramser/homeassistant_espscreen",
-    "github_stars": 1992
+    "github_stars": 1992,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "51052680",
@@ -1908,7 +2055,7 @@
     "title_cn": "Skymetal 计划：Bazel 核心由 Java 向 Rust 的渐进式重写工程",
     "one_liner": "Bazel 告别 JVM 内存瓶颈，开启向 Rust 渐进式移植的系统级重构方案",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "systems-lang",
     "cool_factor": 5,
     "reproducibility": 3,
@@ -1943,7 +2090,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=51052680",
     "project_url": "https://github.com/bazelbuild/bazel/issues/32824",
     "github_repo": "bazelbuild/bazel",
-    "github_stars": 26250
+    "github_stars": 26250,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "51050915",
@@ -1959,7 +2109,7 @@
     "title_cn": "Leo：基于双 Mac Studio 的双机张量并行推理引擎",
     "one_liner": "利用 Thunderbolt 5 RDMA 与自定义 Metal 算子，在两台 Mac Studio 上以张量并行全权重驱动 DeepSeek 大模型",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "llm-infra",
     "cool_factor": 5,
     "reproducibility": 3,
@@ -1995,7 +2145,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=51050915",
     "project_url": "https://github.com/cr0sh/leo-public",
     "github_repo": "cr0sh/leo-public",
-    "github_stars": 17
+    "github_stars": 17,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:fursonek/smooth",
@@ -2010,7 +2163,7 @@
     "title_cn": "Smooth: 纯 Rust 打造的 Windows 11 原生极简玻璃拟态 Shell 替代方案",
     "one_liner": "抛弃臃肿 Webview 与后台服务，用原生 Rust 与 Windows 窗口合成器重构任务栏、动态岛与开始菜单",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "kernel-infra",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -2044,7 +2197,10 @@
     "hn_url": null,
     "project_url": "https://github.com/fursonek/smooth",
     "github_repo": "fursonek/smooth",
-    "github_stars": 2963
+    "github_stars": 2963,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:yushu-ing/MacOverseas",
@@ -2059,7 +2215,7 @@
     "title_cn": "MacOverseas: 原生 macOS 跨区生态体检与 Siri 大模型解锁伴侣",
     "one_liner": "免关闭 SIP 的原生 Swift 应用，一键跨区激活 Apple 生态与 Siri 大模型扩展",
     "category": "开发工具与CLI",
-    "collection": "Vibe Coding 实战案例",
+    "collection": "历史极客归档",
     "archetype": "mcp-tool",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -2095,7 +2251,10 @@
     "hn_url": null,
     "project_url": "https://github.com/yushu-ing/MacOverseas",
     "github_repo": "yushu-ing/MacOverseas",
-    "github_stars": 1883
+    "github_stars": 1883,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:AgentExams/RSIBench",
@@ -2110,7 +2269,7 @@
     "title_cn": "RSIBench：让 AI Agent 递归自我进化运行框架的评测基准",
     "one_liner": "评测大语言模型在权重冻结的前提下，能否通过重构自身的 Harness 代码实现真正的递归自我进化与能力泛化。",
     "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "collection": "历史极客归档",
     "archetype": "ai-science",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -2144,7 +2303,12 @@
     "hn_url": null,
     "project_url": "https://github.com/AgentExams/RSIBench",
     "github_repo": "AgentExams/RSIBench",
-    "github_stars": 19
+    "github_stars": 19,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": [
+      "eval"
+    ]
   },
   {
     "item_id": "gh:suyoumo/3DGameAgentBench",
@@ -2159,7 +2323,7 @@
     "title_cn": "3DGameAgentBench: 动态需求演进下的 3D 游戏代码 Agent 评测基准",
     "one_liner": "首个针对多轮需求增删改场景、自动化评测代码 Agent 构建浏览器 3D 游戏能力的动态基准",
     "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "collection": "历史极客归档",
     "archetype": "computer-use",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -2193,7 +2357,12 @@
     "hn_url": null,
     "project_url": "https://github.com/suyoumo/3DGameAgentBench",
     "github_repo": "suyoumo/3DGameAgentBench",
-    "github_stars": 16
+    "github_stars": 16,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": [
+      "eval"
+    ]
   },
   {
     "item_id": "51051388",
@@ -2208,8 +2377,8 @@
     "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
     "title_cn": "Microsprite: 结合 MCP 协议的浏览器像素动画编辑器",
     "one_liner": "免安装的现代 Web 像素画创作工具，原生支持洋葱皮动画与 MCP 驱动的 AI 协作绘制",
-    "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "category": "创意仿真与交互课件",
+    "collection": "创意仿真与交互课件",
     "archetype": "3d-creative",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -2244,7 +2413,12 @@
     "hn_url": "https://news.ycombinator.com/item?id=51051388",
     "project_url": "https://microsprite.com/",
     "github_repo": "aseprite/aseprite",
-    "github_stars": 41816
+    "github_stars": 41816,
+    "archived_legacy": false,
+    "course_fit": 4,
+    "capability_flags": [
+      "mcp"
+    ]
   },
   {
     "item_id": "gh:PycKamil/skyfall",
@@ -2259,7 +2433,7 @@
     "title_cn": "Skyfall: 基于 Gemma 与 Apple Core AI 的本地 macOS 操作 Agent",
     "one_liner": "完全在 Mac 本地端侧运行的屏幕理解与自动操作 Computer-Use Agent",
     "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "collection": "历史极客归档",
     "archetype": "computer-use",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -2295,7 +2469,10 @@
     "hn_url": null,
     "project_url": "https://github.com/PycKamil/skyfall",
     "github_repo": "PycKamil/skyfall",
-    "github_stars": 2675
+    "github_stars": 2675,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "50991550",
@@ -2311,7 +2488,7 @@
     "title_cn": "RustingStrata：纯 Rust 异构 MoE 大模型推理引擎",
     "one_liner": "无需 C++ 与 ggml，用纯 Rust 与 CPU/GPU 并行卸载在消费级显卡上榨干超显存 MoE 模型性能",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "llm-inference",
     "cool_factor": 4,
     "reproducibility": 5,
@@ -2348,7 +2525,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=50991550",
     "project_url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
     "github_repo": "RustingStudio/RustingStrata",
-    "github_stars": 1244
+    "github_stars": 1244,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:TIGER-AI-Lab/WebsiteBench",
@@ -2363,7 +2543,7 @@
     "title_cn": "WebsiteBench：基于浏览器黑盒探索的全栈网站逆向重构评测基准",
     "one_liner": "让 AI Agent 仅通过浏览器自主探索黑盒网站，零源码逆向复刻出完整的全栈应用",
     "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "collection": "历史极客归档",
     "archetype": "agent-benchmark",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -2397,7 +2577,12 @@
     "hn_url": null,
     "project_url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
     "github_repo": "TIGER-AI-Lab/WebsiteBench",
-    "github_stars": 1202
+    "github_stars": 1202,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": [
+      "eval"
+    ]
   },
   {
     "item_id": "51037202",
@@ -2413,7 +2598,7 @@
     "title_cn": "BUSE：跨平台用户态块设备框架",
     "one_liner": "类似 FUSE 的用户态块设备架构，用 Rust 统一 Linux、macOS 与 Windows 底层存储驱动与网络导出",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "block-device",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -2449,7 +2634,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=51037202",
     "project_url": "https://github.com/guilt/buse",
     "github_repo": "guilt/buse",
-    "github_stars": 51
+    "github_stars": 51,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "qb:82471ce7",
@@ -2464,7 +2652,7 @@
     "title_cn": "Fili与RSI4S-Bench：主动式科研智能体与自进化基准",
     "one_liner": "串联干湿实验闭环的主动式科研Agent，首创AI4S递归自我改进评测基准",
     "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "collection": "历史极客归档",
     "archetype": "ai-science",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -2501,7 +2689,12 @@
     "hn_url": null,
     "project_url": "https://www.qbitai.com/2026/12/519301.html",
     "github_repo": "PKU-YuanGroup/RSI4S",
-    "github_stars": 38
+    "github_stars": 38,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": [
+      "eval"
+    ]
   },
   {
     "item_id": "gh:TiElixir/blender-anything",
@@ -2515,8 +2708,8 @@
     "title": "TiElixir/blender-anything — Film a place on your phone, get it back in Blender at real size. An agent skill that measu",
     "title_cn": "blender-anything：手机视频一键生成真实尺度 Blender 3D 场景",
     "one_liner": "将手机随手拍视频转化为具备真实物理尺寸与精确相机轨迹的 Blender 可编辑场景的 Agent Skill",
-    "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "category": "创意仿真与交互课件",
+    "collection": "创意仿真与交互课件",
     "archetype": "3d-creative",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -2552,7 +2745,12 @@
     "hn_url": null,
     "project_url": "https://github.com/TiElixir/blender-anything",
     "github_repo": "TiElixir/blender-anything",
-    "github_stars": 2096
+    "github_stars": 2096,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "skill"
+    ]
   },
   {
     "item_id": "gh:web-casa/divemakeup",
@@ -2566,8 +2764,8 @@
     "title": "web-casa/divemakeup — Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-",
     "title_cn": "Dive Makeup：纯 Go 打造的极轻量开源桌面 AI 伴侣与屏幕交互 Agent",
     "one_liner": "抛弃臃肿 Electron，仅占用约 30MB 内存的 Go 语言跨平台桌面级 Computer Use 与语音交互伴侣",
-    "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "category": "WorkBuddy与办公提效",
+    "collection": "WorkBuddy 办公提效",
     "archetype": "computer-use",
     "cool_factor": 4,
     "reproducibility": 5,
@@ -2603,7 +2801,12 @@
     "hn_url": null,
     "project_url": "https://github.com/web-casa/divemakeup",
     "github_repo": "web-casa/divemakeup",
-    "github_stars": 1394
+    "github_stars": 1394,
+    "archived_legacy": false,
+    "course_fit": 4,
+    "capability_flags": [
+      "mcp"
+    ]
   },
   {
     "item_id": "51022963",
@@ -2619,7 +2822,7 @@
     "title_cn": "Inferrax：基于 Rust 与 Metal 4.1 的 Apple Silicon 原生 MoE 高性能推理引擎",
     "one_liner": "脱离 Python 与 llama.cpp，用 Rust 和 Metal 4.1 让 95B 规模 MoE 模型在 23 GiB 统一内存中极速跑通",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "kernel-infra",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -2656,7 +2859,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=51022963",
     "project_url": "https://github.com/erfanzar/inferrex",
     "github_repo": "erfanzar/inferrex",
-    "github_stars": 385
+    "github_stars": 385,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:ruili3/auro-rua",
@@ -2671,7 +2877,7 @@
     "title_cn": "AuroRUA：基于反思微调的开源机器人具身智能体",
     "one_liner": "利用反思微调与模块化工具底座，将开源 VLM 塑造成可自主纠错的高泛化机器人操作智能体",
     "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "collection": "历史极客归档",
     "archetype": "ai-science",
     "cool_factor": 4,
     "reproducibility": 3,
@@ -2706,7 +2912,10 @@
     "hn_url": null,
     "project_url": "https://github.com/ruili3/auro-rua",
     "github_repo": "ruili3/auro-rua",
-    "github_stars": 7
+    "github_stars": 7,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:captain-robotics/mobile-manipulation-survey",
@@ -2721,7 +2930,7 @@
     "title_cn": "移动操作中的全身协同控制范式演进与体系拆解",
     "one_liner": "解构轮式与足式机器人全身协同控制，重塑 PAC 规划-执行-控制分工架构",
     "category": "数据与仿真",
-    "collection": "前沿 Agent 范式",
+    "collection": "历史极客归档",
     "archetype": "robotics-survey",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -2757,7 +2966,10 @@
     "hn_url": null,
     "project_url": "https://github.com/captain-robotics/mobile-manipulation-survey",
     "github_repo": "captain-robotics/mobile-manipulation-survey",
-    "github_stars": 19
+    "github_stars": 19,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "51012335",
@@ -2773,7 +2985,7 @@
     "title_cn": "Anthropic 密码学前沿笔记：基于 Lean 的形式化证明与下界探索",
     "one_liner": "Anthropic 团队公开的前沿密码学工作手稿，使用 Lean 语言探索可形式化验证的密码学复杂度下界。",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "systems-lang",
     "cool_factor": 5,
     "reproducibility": 3,
@@ -2807,7 +3019,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=51012335",
     "project_url": "https://github.com/anthropics/crypto-notes",
     "github_repo": "anthropics/crypto-notes",
-    "github_stars": 858
+    "github_stars": 858,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "51000559",
@@ -2822,8 +3037,8 @@
     "title": "Bike Around NYC",
     "title_cn": "纽约骑行模拟器：基于浏览器的高沉浸 3D 城市漫游",
     "one_liner": "在现代浏览器中自由俯瞰曼哈顿天际线，并无缝切入第一视角踩下单车穿行纽约街头。",
-    "category": "创意可视化与仿真",
-    "collection": "创意可视化与仿真",
+    "category": "创意仿真与交互课件",
+    "collection": "创意仿真与交互课件",
     "archetype": "3d-creative",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -2859,7 +3074,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=51000559",
     "project_url": "https://bikenyc.netlify.app/",
     "github_repo": null,
-    "github_stars": null
+    "github_stars": null,
+    "archived_legacy": false,
+    "course_fit": 4,
+    "capability_flags": []
   },
   {
     "item_id": "51006898",
@@ -2874,8 +3092,8 @@
     "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
     "title_cn": "无尽专注音乐：阿波罗 11 号控制室语音与实时生成音轨混音台",
     "one_liner": "利用浏览器端程序化音乐合成与历史航天录音处理，打造极具沉浸感的无尽专注环境音。",
-    "category": "创意可视化与仿真",
-    "collection": "创意可视化与仿真",
+    "category": "创意仿真与交互课件",
+    "collection": "创意仿真与交互课件",
     "archetype": "audio-gen",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -2910,7 +3128,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=51006898",
     "project_url": "https://apollo.rokas.dev/",
     "github_repo": null,
-    "github_stars": null
+    "github_stars": null,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": []
   },
   {
     "item_id": "51010129",
@@ -2925,8 +3146,8 @@
     "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
     "title_cn": "Paraph：基于 Rust 与 CRDT 的自托管 Markdown 协作编辑与 Agent 审查引擎",
     "one_liner": "集成 CRDT 协同算法、建议审批流与原生 MCP 接口的单二进制 Markdown 协作服务",
-    "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "category": "WorkBuddy与办公提效",
+    "collection": "WorkBuddy 办公提效",
     "archetype": "kernel-infra",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -2963,7 +3184,12 @@
     "hn_url": "https://news.ycombinator.com/item?id=51010129",
     "project_url": "https://github.com/mr-karan/paraph",
     "github_repo": "mr-karan/paraph",
-    "github_stars": 102
+    "github_stars": 102,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "mcp"
+    ]
   },
   {
     "item_id": "gh:ebartrum/syncstream",
@@ -2978,7 +3204,7 @@
     "title_cn": "SyncStream：基于隐式几何的实时双视角视频流生成",
     "one_liner": "首帧不到 1 秒、每块仅需 4 步去噪的因果蒸馏双视角视频实时流生成架构",
     "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "collection": "历史极客归档",
     "archetype": "video-gen",
     "cool_factor": 5,
     "reproducibility": 3,
@@ -3013,7 +3239,10 @@
     "hn_url": null,
     "project_url": "https://github.com/ebartrum/syncstream",
     "github_repo": "ebartrum/syncstream",
-    "github_stars": 1
+    "github_stars": 1,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:daugf2527/maiyulao-cad",
@@ -3027,8 +3256,8 @@
     "title": "daugf2527/maiyulao-cad — Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI",
     "title_cn": "Maiyulao CAD（卖鱼佬看图王）：基于 Rust 与 MCP 的开源跨平台 AI 矢量 CAD 引擎",
     "one_liner": "免装 AutoCAD/天正，让大模型通过 MCP 协议直接读写、解析、测量与绘制真实 DWG/DXF 工业图纸",
-    "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "category": "WorkBuddy与办公提效",
+    "collection": "WorkBuddy 办公提效",
     "archetype": "computer-use",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -3064,7 +3293,12 @@
     "hn_url": null,
     "project_url": "https://github.com/daugf2527/maiyulao-cad",
     "github_repo": "daugf2527/maiyulao-cad",
-    "github_stars": 679
+    "github_stars": 679,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "mcp"
+    ]
   },
   {
     "item_id": "50996047",
@@ -3079,8 +3313,8 @@
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "title_cn": "CommonTraces: 开源编程 Agent 真实轨迹众包脱敏平台",
     "one_liner": "打破闭源实验室数据垄断，在本地完成敏感信息擦除的 CC0 真实编程 Agent 交互日志众包分发协议与工具栈",
-    "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "category": "FDE与企业交付",
+    "collection": "FDE 企业智能体交付",
     "archetype": "agent-traces",
     "cool_factor": 4,
     "reproducibility": 5,
@@ -3116,7 +3350,12 @@
     "hn_url": "https://news.ycombinator.com/item?id=50996047",
     "project_url": "https://commontraces.org/",
     "github_repo": "MonliH/commontraces",
-    "github_stars": 8
+    "github_stars": 8,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "eval"
+    ]
   },
   {
     "item_id": "gh:Wang-pengfei/WorldMirror-3",
@@ -3131,7 +3370,7 @@
     "title_cn": "Delta3R / WorldMirror-3: 基于增量记忆机制的流式在线三维重建架构",
     "one_liner": "通过帧级增量注意力机制实现有界显存占用与因果推断的高精度流式 3D 重建",
     "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "collection": "历史极客归档",
     "archetype": "3d-creative",
     "cool_factor": 5,
     "reproducibility": 3,
@@ -3167,7 +3406,10 @@
     "hn_url": null,
     "project_url": "https://github.com/Wang-pengfei/WorldMirror-3",
     "github_repo": "Wang-pengfei/WorldMirror-3",
-    "github_stars": 107
+    "github_stars": 107,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:VideoGym/VideoGym",
@@ -3182,7 +3424,7 @@
     "title_cn": "VideoGym: 视频生成模型泛化推理评测基准",
     "one_liner": "通过七级泛化基准与逐帧验证，探究视频生成模型究竟在学习视觉推理还是仅在拟合模式",
     "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "collection": "历史极客归档",
     "archetype": "ai-science",
     "cool_factor": 5,
     "reproducibility": 3,
@@ -3217,7 +3459,12 @@
     "hn_url": null,
     "project_url": "https://github.com/VideoGym/VideoGym",
     "github_repo": "VideoGym/VideoGym",
-    "github_stars": 14
+    "github_stars": 14,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": [
+      "eval"
+    ]
   },
   {
     "item_id": "51000025",
@@ -3233,7 +3480,7 @@
     "title_cn": "极小体积极速端侧语音合成：基于 WebAssembly 蒸馏的轻量 Kokoro-TTS 引擎",
     "one_liner": "整包体积不足 1 MB、600 至 1200 倍实时率纯浏览器端离线 TTS 生成器",
     "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "collection": "历史极客归档",
     "archetype": "audio-gen",
     "cool_factor": 5,
     "reproducibility": 5,
@@ -3268,7 +3515,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=51000025",
     "project_url": "https://mesmer.tools/free-tools/tts-generator",
     "github_repo": null,
-    "github_stars": null
+    "github_stars": null,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:stencil-hq/tern",
@@ -3283,7 +3533,7 @@
     "title_cn": "Tern: Rust 原生纯 GPU 渲染的下一代多路复用工作区终端",
     "one_liner": "告别臃肿的 Electron，基于纯 Rust 原生 UI 引擎与 GPU 渲染打造的高性能多路复用终端工作区。",
     "category": "开发工具与CLI",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "mcp-tool",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -3318,7 +3568,10 @@
     "hn_url": null,
     "project_url": "https://github.com/stencil-hq/tern",
     "github_repo": "stencil-hq/tern",
-    "github_stars": 1653
+    "github_stars": 1653,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "50975131",
@@ -3333,8 +3586,8 @@
     "title": "Show HN: A web browser for going down rabbit holes",
     "title_cn": "Forkable Chats：基于无限画布的树状分支本地优先 LLM 交互系统",
     "one_liner": "打破传统线性对话流，在无限画布上像探寻兔子洞一样自由分叉、对比与回溯大模型思维链。",
-    "category": "Web交互应用",
-    "collection": "Vibe Coding 实战案例",
+    "category": "Edge全栈微产品",
+    "collection": "Edge 全栈微产品",
     "archetype": "3d-creative",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -3370,7 +3623,12 @@
     "hn_url": "https://news.ycombinator.com/item?id=50975131",
     "project_url": "https://news.ycombinator.com/item?id=50975131",
     "github_repo": "freakynit/forkable-llm-chats",
-    "github_stars": 13
+    "github_stars": 13,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "mcp"
+    ]
   },
   {
     "item_id": "50979897",
@@ -3386,7 +3644,7 @@
     "title_cn": "3FS: 面向大模型训练与推理的高性能分布式文件系统",
     "one_liner": "深度求索开源的 AI 原生分布式存储底座，基于 RDMA 与现代 SSD 突破千亿级 KVCache 与大规模 Checkpoint 瓶颈",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "kernel-infra",
     "cool_factor": 5,
     "reproducibility": 3,
@@ -3423,7 +3681,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=50979897",
     "project_url": "https://github.com/deepseek-ai/3fs",
     "github_repo": "deepseek-ai/3fs",
-    "github_stars": 11177
+    "github_stars": 11177,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "50950997",
@@ -3439,7 +3700,7 @@
     "title_cn": "Supergif：用 Rust 重构 38 年历史的 GIF 压缩算法",
     "one_liner": "严格遵循 GIF89a 规范，通过 LZW 压缩感知选色实现 26%–32% 体积缩减的 Rust 现代编码器",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "systems-lang",
     "cool_factor": 5,
     "reproducibility": 5,
@@ -3473,7 +3734,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=50950997",
     "project_url": "https://github.com/jordanful/supergif",
     "github_repo": "jordanful/supergif",
-    "github_stars": 127
+    "github_stars": 127,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "50979538",
@@ -3489,7 +3753,7 @@
     "title_cn": "Luxir：Apache Solr之父打造的高性能原生混合搜索引擎",
     "one_liner": "由Solr之父Yonik Seeley用原生C++构建的高性能全文、向量与分面一体化搜索引擎",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "search-engine",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -3525,7 +3789,12 @@
     "hn_url": "https://news.ycombinator.com/item?id=50979538",
     "project_url": "https://luxir.org/",
     "github_repo": "luxir-search/luxir",
-    "github_stars": 295
+    "github_stars": 295,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": [
+      "eval"
+    ]
   },
   {
     "item_id": "gh:Rover1218/PixelPerch",
@@ -3540,7 +3809,7 @@
     "title_cn": "PixelPerch：基于 Rust 与 Direct2D 的 Windows 11 灵动岛与玻璃 Dock 栏",
     "one_liner": "使用 Rust 和 Direct2D 构建的超轻量 Windows 11 灵动岛与亚克力 Dock 栏组件",
     "category": "Web交互应用",
-    "collection": "Vibe Coding 实战案例",
+    "collection": "历史极客归档",
     "archetype": "computer-use",
     "cool_factor": 4,
     "reproducibility": 5,
@@ -3574,7 +3843,10 @@
     "hn_url": null,
     "project_url": "https://github.com/Rover1218/PixelPerch",
     "github_repo": "Rover1218/PixelPerch",
-    "github_stars": 1662
+    "github_stars": 1662,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:Bndrwe/bob",
@@ -3588,8 +3860,8 @@
     "title": "Bndrwe/bob — 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
     "title_cn": "Bob：专为 AI Agent 设计的超轻量 3D 建模与光线追踪引擎",
     "one_liner": "单文件无依赖、仅 1MB 大小的 Agent 原生 3D 建模、光线追踪与物理校验引擎",
-    "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "category": "创意仿真与交互课件",
+    "collection": "创意仿真与交互课件",
     "archetype": "3d-creative",
     "cool_factor": 5,
     "reproducibility": 5,
@@ -3625,7 +3897,12 @@
     "hn_url": null,
     "project_url": "https://github.com/Bndrwe/bob",
     "github_repo": "Bndrwe/bob",
-    "github_stars": 1233
+    "github_stars": 1233,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "mcp"
+    ]
   },
   {
     "item_id": "50945868",
@@ -3641,7 +3918,7 @@
     "title_cn": "FLAME: 面向播客优化的高效 LAME MP3 编码器",
     "one_liner": "利用 AI 重构经典 C 库底层量化逻辑，在保持通用 MP3 兼容性的同时大幅提升中低码率音质",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "kernel-infra",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -3676,7 +3953,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=50945868",
     "project_url": "https://github.com/marcoarment/flame",
     "github_repo": "marcoarment/flame",
-    "github_stars": 651
+    "github_stars": 651,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "50953345",
@@ -3692,7 +3972,7 @@
     "title_cn": "Anthropic Rattle 编程语言：面向 AI 生成时代的依赖类型验证编译器",
     "one_liner": "Anthropic 开源的类 Rust 依赖类型语言与形式化验证编译器，实现端到端证明与极速增量构建。",
     "category": "开发工具与CLI",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "systems-lang",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -3727,7 +4007,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=50953345",
     "project_url": "https://github.com/anthropics/rattle",
     "github_repo": "anthropics/rattle",
-    "github_stars": 8848
+    "github_stars": 8848,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "50956530",
@@ -3743,7 +4026,7 @@
     "title_cn": "chonk.cpp：消费级单卡 3090 运行 95B MoE 模型的极致性能榨取",
     "one_liner": "利用 CUDA 热点专家缓存与异步 PCIe 预取，在 24GB 消费级显卡上将 95B MoE 推理推至 107.9 tok/s",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "kernel-infra",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -3780,7 +4063,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=50956530",
     "project_url": "https://github.com/V3sr/chonk.cpp",
     "github_repo": "V3sr/chonk.cpp",
-    "github_stars": 83
+    "github_stars": 83,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "50954980",
@@ -3795,8 +4081,8 @@
     "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
     "title_cn": "Swarmholler: 离线书籍与学术论文全文检索引擎",
     "one_liner": "利用 SQLite FTS5 与 BitTorrent 精准切片实现的完全离线学术书籍索引与按需拉取系统",
-    "category": "数据与仿真",
-    "collection": "创意可视化与仿真",
+    "category": "Edge全栈微产品",
+    "collection": "Edge 全栈微产品",
     "archetype": "mcp-tool",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -3831,7 +4117,12 @@
     "hn_url": "https://news.ycombinator.com/item?id=50954980",
     "project_url": "https://github.com/emberian/swarmholler",
     "github_repo": "emberian/swarmholler",
-    "github_stars": 130
+    "github_stars": 130,
+    "archived_legacy": false,
+    "course_fit": 4,
+    "capability_flags": [
+      "eval"
+    ]
   },
   {
     "item_id": "gh:Tulirous/ARC-AGI-3D",
@@ -3846,7 +4137,7 @@
     "title_cn": "ARC-AGI-3D：基于3D物理仿真的抽象目标任务执行基准",
     "one_liner": "将ARC抽象推理带入具身三维世界，测试多模态Agent从模糊指令到物理交互的执行力",
     "category": "数据与仿真",
-    "collection": "创意可视化与仿真",
+    "collection": "历史极客归档",
     "archetype": "3d-creative",
     "cool_factor": 5,
     "reproducibility": 3,
@@ -3881,7 +4172,12 @@
     "hn_url": null,
     "project_url": "https://github.com/Tulirous/ARC-AGI-3D",
     "github_repo": "Tulirous/ARC-AGI-3D",
-    "github_stars": 2
+    "github_stars": 2,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": [
+      "eval"
+    ]
   },
   {
     "item_id": "50936869",
@@ -3897,7 +4193,7 @@
     "title_cn": "Impulse AI：登顶 OpenAI MLE-bench 的自主机器学习工程师 Agent",
     "one_liner": "接管全生命周期的数据清洗、多模型选型训练与自动化部署的顶级 AI 机器学习工程师 Agent",
     "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "collection": "历史极客归档",
     "archetype": "ai-science",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -3933,7 +4229,12 @@
     "hn_url": "https://news.ycombinator.com/item?id=50936869",
     "project_url": "https://www.impulselabs.ai/",
     "github_repo": "impulse-ai/mlebench-medals",
-    "github_stars": 2
+    "github_stars": 2,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": [
+      "mcp"
+    ]
   },
   {
     "item_id": "gh:ACE-Music/ACE-Music-V1-Flash",
@@ -3947,8 +4248,8 @@
     "title": "ACE-Music/ACE-Music-V1-Flash — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they pl",
     "title_cn": "ACE Music V1 Flash: 本地超实时端到端流式全曲音乐生成系统",
     "one_liner": "基于循环Transformer与DiT架构，在本地设备实现快于播放速度的全曲流式音乐生成",
-    "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "category": "创意仿真与交互课件",
+    "collection": "创意仿真与交互课件",
     "archetype": "audio-gen",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -3985,7 +4286,10 @@
     "hn_url": null,
     "project_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
     "github_repo": "ACE-Music/ACE-Music-V1-Flash",
-    "github_stars": 3792
+    "github_stars": 3792,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": []
   },
   {
     "item_id": "gh:sai2fast/zword",
@@ -4000,7 +4304,7 @@
     "title_cn": "Zword：专为 AI Agent 打造的极速二进制反编译与逆向分析引擎",
     "one_liner": "用 Rust 构建的极速二进制反编译引擎，原生支持 MCP 协议让 Agent 数秒内透视整机程序与调用链路。",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "reverse-eng",
     "cool_factor": 5,
     "reproducibility": 3,
@@ -4034,7 +4338,12 @@
     "hn_url": null,
     "project_url": "https://github.com/sai2fast/zword",
     "github_repo": "sai2fast/zword",
-    "github_stars": 3232
+    "github_stars": 3232,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": [
+      "mcp"
+    ]
   },
   {
     "item_id": "gh:doorlessai/explainer-video",
@@ -4048,8 +4357,8 @@
     "title": "doorlessai/explainer-video — Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,",
     "title_cn": "代码生成解说视频：纯前端零成本复刻百大爆款 YouTube 视觉风格",
     "one_liner": "告别视频生成模型的文字乱码与高昂抽卡成本，基于纯 Three.js 与 Canvas 确定性渲染 1080p 动态解说视频。",
-    "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "category": "创意仿真与交互课件",
+    "collection": "创意仿真与交互课件",
     "archetype": "video-gen",
     "cool_factor": 5,
     "reproducibility": 5,
@@ -4086,7 +4395,12 @@
     "hn_url": null,
     "project_url": "https://github.com/doorlessai/explainer-video",
     "github_repo": "doorlessai/explainer-video",
-    "github_stars": 3191
+    "github_stars": 3191,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": [
+      "skill"
+    ]
   },
   {
     "item_id": "gh:Aditya1404Sal/wasmdroid",
@@ -4101,7 +4415,7 @@
     "title_cn": "wasmdroid：浏览器单标签页内运行的完整 Android 系统",
     "one_liner": "基于 WebAssembly 与真实 Linux 内核，在纯浏览器端零安装运行 LineageOS",
     "category": "Web交互应用",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "wasm-runtime",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -4138,7 +4452,10 @@
     "hn_url": null,
     "project_url": "https://github.com/Aditya1404Sal/wasmdroid",
     "github_repo": "Aditya1404Sal/wasmdroid",
-    "github_stars": 2041
+    "github_stars": 2041,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:DimitriFourny/vibeOS",
@@ -4153,7 +4470,7 @@
     "title_cn": "vibeOS：由大模型协同从零构建的纯 Rust ARM64 极简桌面操作系统",
     "one_liner": "零第三方依赖、739 KiB 内核，由多 LLM 协作从零写成的 ARM64 图形化操作系统",
     "category": "系统与架构",
-    "collection": "硬核系统与编译器",
+    "collection": "历史极客归档",
     "archetype": "systems-lang",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -4189,7 +4506,10 @@
     "hn_url": null,
     "project_url": "https://github.com/DimitriFourny/vibeOS",
     "github_repo": "DimitriFourny/vibeOS",
-    "github_stars": 1058
+    "github_stars": 1058,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "hn_id": 50937027,
@@ -4200,7 +4520,7 @@
     "title_cn": "USB-C 固态微型激光雷达传感器模块",
     "one_liner": "基于 ST dToF 传感器与 6 轴 IMU 的即插即用型开源 USB-C 固态激光雷达节点",
     "category": "系统与架构",
-    "collection": "全栈微工具",
+    "collection": "历史极客归档",
     "reproducibility": 4,
     "teaching_value": 4,
     "difficulty": "挑战",
@@ -4234,7 +4554,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=50937027",
     "project_url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
     "github_repo": "RemiFM/USB-LiDAR-VL53L9",
-    "github_stars": 2021
+    "github_stars": 2021,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "hn_id": 50924255,
@@ -4244,8 +4567,8 @@
     "title": "Show HN: A relief map you can pour water on",
     "title_cn": "Cloudburst：可交互降雨与水流冲刷的 3D 地形仿真地图",
     "one_liner": "在真实地理高程地图上生成积雨云，实时模拟雨水顺着山川地表汇聚流淌的物理过程",
-    "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "category": "创意仿真与交互课件",
+    "collection": "创意仿真与交互课件",
     "reproducibility": 4,
     "teaching_value": 5,
     "difficulty": "进阶",
@@ -4279,7 +4602,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=50924255",
     "project_url": "https://tactile.earth/cloudburst/",
     "github_repo": "karhu/terrain-erosion",
-    "github_stars": 77
+    "github_stars": 77,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": []
   },
   {
     "hn_id": 50935913,
@@ -4290,7 +4616,7 @@
     "title_cn": "BX3D：在8位红白机上运行的原生3D场景编码引擎",
     "one_liner": "利用8×8图块切片与预渲染技术，在无硬件加速的NES红白机上呈现流利3D场景。",
     "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "collection": "历史极客归档",
     "reproducibility": 4,
     "teaching_value": 5,
     "difficulty": "挑战",
@@ -4321,7 +4647,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=50935913",
     "project_url": "https://www.bxfoundry.com/bx3d/",
     "github_repo": null,
-    "github_stars": null
+    "github_stars": null,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:DAGroup-PKU/PixVerse-Omni",
@@ -4336,7 +4665,7 @@
     "title_cn": "PixVerse-Omni: 全模态长时高清视频生成基石模型",
     "one_liner": "单主干原生生成 90 秒 2K 超长视频的全模态扩散与编辑系统",
     "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "collection": "历史极客归档",
     "archetype": "video-gen",
     "cool_factor": 5,
     "reproducibility": 3,
@@ -4371,7 +4700,10 @@
     "hn_url": null,
     "project_url": "https://github.com/DAGroup-PKU/PixVerse-Omni",
     "github_repo": "DAGroup-PKU/PixVerse-Omni",
-    "github_stars": 12
+    "github_stars": 12,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:PolyU-VCLab/StreamDuo",
@@ -4386,7 +4718,7 @@
     "title_cn": "StreamDuo：面向流式视频理解的互补同策略自蒸馏框架",
     "one_liner": "用紧凑事件描述表征历史、用原始帧感知当下，化解流式视频理解中记忆与即时感知的冲突。",
     "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "collection": "历史极客归档",
     "archetype": "ai-science",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -4420,7 +4752,10 @@
     "hn_url": null,
     "project_url": "https://github.com/PolyU-VCLab/StreamDuo",
     "github_repo": "PolyU-VCLab/StreamDuo",
-    "github_stars": 30
+    "github_stars": 30,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "hn_id": 50914919,
@@ -4430,8 +4765,8 @@
     "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
     "title_cn": "LocalGPT：基于私有大模型服务的跨平台移动端客户端",
     "one_liner": "用 React Native 与 Expo 打通手机端与本地大模型推理服务的极简 ChatGPT 式客户端",
-    "category": "Web交互应用",
-    "collection": "AI Agent 工程",
+    "category": "Edge全栈微产品",
+    "collection": "Edge 全栈微产品",
     "reproducibility": 5,
     "teaching_value": 5,
     "difficulty": "进阶",
@@ -4466,7 +4801,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=50914919",
     "project_url": "https://github.com/yazinsai/localgpt",
     "github_repo": "yazinsai/localgpt",
-    "github_stars": 46
+    "github_stars": 46,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": []
   },
   {
     "hn_id": 50936289,
@@ -4477,7 +4815,7 @@
     "title_cn": "OpenII：基于净室工程与大模型的开源 Apple IIe 固件重构",
     "one_liner": "使用 MIT 协议重写的 Apple IIe 16 KiB 主板 ROM，兼容率高达 99.7%",
     "category": "开发工具与CLI",
-    "collection": "系统与架构",
+    "collection": "历史极客归档",
     "reproducibility": 3,
     "teaching_value": 4,
     "difficulty": "挑战",
@@ -4510,7 +4848,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=50936289",
     "project_url": "https://openii.gs/",
     "github_repo": null,
-    "github_stars": null
+    "github_stars": null,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "gh:NoizAI/AuraWorld",
@@ -4525,7 +4866,7 @@
     "title_cn": "AuraWorld: 代码驱动与自我进化的世界模型智能体框架",
     "one_liner": "让智能体编写可执行代码构建世界，并通过自监督闭环迭代训练专属视频扩散渲染器",
     "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "collection": "历史极客归档",
     "archetype": "computer-use",
     "cool_factor": 5,
     "reproducibility": 3,
@@ -4560,7 +4901,10 @@
     "hn_url": null,
     "project_url": "https://github.com/NoizAI/AuraWorld",
     "github_repo": "NoizAI/AuraWorld",
-    "github_stars": 45
+    "github_stars": 45,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "50943885",
@@ -4575,8 +4919,8 @@
     "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
     "title_cn": "DSH-Plugins：面向 DeepSeek Harness 的并行 Coding Agent 看板与协同套件",
     "one_liner": "为 DeepSeek Harness 量身打造的敏捷开发插件集，支持多 Agent 并行监控、Git 代码审查与上下文交接",
-    "category": "开发工具与CLI",
-    "collection": "前沿 Agent 范式",
+    "category": "AI Coding与Skill工程",
+    "collection": "AI Coding 工程实战",
     "archetype": "mcp-tool",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -4612,7 +4956,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=50943885",
     "project_url": "https://lukstei.com/dsh-plugins/",
     "github_repo": "lukstei/dsh-plugins",
-    "github_stars": 4
+    "github_stars": 4,
+    "archived_legacy": false,
+    "course_fit": 4,
+    "capability_flags": []
   },
   {
     "item_id": "gh:facebookresearch/DeFormer",
@@ -4627,7 +4974,7 @@
     "title_cn": "DeFormer：突破传统四分轨的12轨潜空间音乐源分离架构",
     "one_liner": "Meta 开源的潜空间音乐源分离模型，将立体声混音精准解构为吉他、管乐等12轨独立乐器分轨",
     "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "collection": "历史极客归档",
     "archetype": "audio-gen",
     "cool_factor": 4,
     "reproducibility": 4,
@@ -4661,7 +5008,10 @@
     "hn_url": null,
     "project_url": "https://github.com/facebookresearch/DeFormer",
     "github_repo": "facebookresearch/DeFormer",
-    "github_stars": 132
+    "github_stars": 132,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "item_id": "qb:753d01d1",
@@ -4676,7 +5026,7 @@
     "title_cn": "EvoKernel：用自主编程 Agent 闭环优化异构 GPU 算子性能",
     "one_liner": "编排 Coding Agent 在真实异构硬件上自动化编写、编译、评测与迭代优化高性能 GPU Kernel 的开源框架",
     "category": "AI与Agent",
-    "collection": "前沿 Agent 范式",
+    "collection": "历史极客归档",
     "archetype": "computer-use",
     "cool_factor": 5,
     "reproducibility": 4,
@@ -4712,7 +5062,12 @@
     "hn_url": null,
     "project_url": "https://www.qbitai.com/2026/12/517805.html",
     "github_repo": "infinigence/EvoInf-EvoKernel",
-    "github_stars": 13
+    "github_stars": 13,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": [
+      "eval"
+    ]
   },
   {
     "hn_id": 50917360,
@@ -4722,8 +5077,8 @@
     "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
     "title_cn": "Cloud Lab：基于 WebGL 2 的浏览器端实时体积云渲染引擎",
     "one_liner": "无需构建步骤与外部依赖，在浏览器 Canvas 中实现支持自由穿梭与多光照管线的实时体积云仿真。",
-    "category": "创意可视化",
-    "collection": "创意可视化与仿真",
+    "category": "创意仿真与交互课件",
+    "collection": "创意仿真与交互课件",
     "reproducibility": 5,
     "teaching_value": 5,
     "difficulty": "挑战",
@@ -4757,7 +5112,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=50917360",
     "project_url": "https://cloud-lab-lovis.vercel.app",
     "github_repo": "lovisdotio/cloud-lab",
-    "github_stars": 835
+    "github_stars": 835,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": []
   },
   {
     "hn_id": 50920909,
@@ -4767,8 +5125,8 @@
     "title": "Opensky – Open-source alternative to OpenAI Skydive",
     "title_cn": "Opensky：开源跨平台桌面级 AI 控制 Agent",
     "one_liner": "支持语音与文本操控桌面的开源自动化 Agent，兼容云端与本地大模型",
-    "category": "AI与Agent",
-    "collection": "AI Agent 工程",
+    "category": "WorkBuddy与办公提效",
+    "collection": "WorkBuddy 办公提效",
     "reproducibility": 4,
     "teaching_value": 5,
     "difficulty": "挑战",
@@ -4803,7 +5161,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=50920909",
     "project_url": "https://github.com/saadkamal/opensky",
     "github_repo": "saadkamal/opensky",
-    "github_stars": 2974
+    "github_stars": 2974,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": []
   },
   {
     "hn_id": 50893397,
@@ -4814,7 +5175,7 @@
     "title_cn": "Grad：面向开发者的开源模型后训练技术栈",
     "one_liner": "将生产环境调用日志转化为高性价比小模型的开源微调与部署工具",
     "category": "开发工具与CLI",
-    "collection": "全栈微工具",
+    "collection": "历史极客归档",
     "reproducibility": 4,
     "teaching_value": 4,
     "difficulty": "进阶",
@@ -4849,7 +5210,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=50893397",
     "project_url": "https://github.com/gradiated/grad",
     "github_repo": "gradiated/grad",
-    "github_stars": 1333
+    "github_stars": 1333,
+    "archived_legacy": true,
+    "course_fit": 2,
+    "capability_flags": []
   },
   {
     "hn_id": 50914988,
@@ -4859,8 +5223,8 @@
     "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
     "title_cn": "Undertone：基于近超声波的纯前端离线加密通信工具",
     "one_liner": "无需Wi-Fi、蓝牙或安装App，直接利用浏览器麦克风与扬声器进行近超声波加密通信",
-    "category": "Web交互应用",
-    "collection": "全栈微工具",
+    "category": "Edge全栈微产品",
+    "collection": "Edge 全栈微产品",
     "reproducibility": 5,
     "teaching_value": 5,
     "difficulty": "挑战",
@@ -4893,7 +5257,10 @@
     "hn_url": "https://news.ycombinator.com/item?id=50914988",
     "project_url": "https://sparkyniner.github.io/undertone/",
     "github_repo": "sparkyniner/undertone",
-    "github_stars": 28
+    "github_stars": 28,
+    "archived_legacy": false,
+    "course_fit": 5,
+    "capability_flags": []
   },
   {
     "hn_id": 50919111,
@@ -4903,8 +5270,8 @@
     "title": "Show HN: I made a Gmail extension that finds out the person behind an email",
     "title_cn": "MailAccess: Gmail 发件人身份反查与反钓鱼安全插件",
     "one_liner": "基于浏览器扩展在 Gmail 中一键反查发件人背景与邮件真伪的轻量安全工具",
-    "category": "开发工具与CLI",
-    "collection": "全栈微工具",
+    "category": "WorkBuddy与办公提效",
+    "collection": "WorkBuddy 办公提效",
     "reproducibility": 4,
     "teaching_value": 4,
     "difficulty": "进阶",
@@ -4937,6 +5304,9 @@
     "hn_url": "https://news.ycombinator.com/item?id=50919111",
     "project_url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
     "github_repo": null,
-    "github_stars": null
+    "github_stars": null,
+    "archived_legacy": false,
+    "course_fit": 4,
+    "capability_flags": []
   }
 ]

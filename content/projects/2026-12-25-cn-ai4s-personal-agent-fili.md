@@ -5,8 +5,11 @@ draft: false
 description: "串联干湿实验闭环的主动式科研Agent，首创AI4S递归自我改进评测基准"
 categories: ["项目案例", "AI与Agent"]
 tags: ["量子位", "AI4S", "Agent", "Recursive Self-Improvement", "Scientific Computing", "Python", "Benchmark", "LLM"]
-collections: ["前沿 Agent 范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: ["eval"]
+  course_fit: 2
+  archived_legacy: true
   item_id: "qb:82471ce7"
   sources: ["量子位"]
   region: "cn"

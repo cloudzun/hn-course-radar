@@ -5,8 +5,11 @@ draft: false
 description: "探索前沿编码 Agent 脱离反向传播梯度、直接改写大模型权重参数以调控行为与修复故障的全新范式"
 categories: ["项目案例", "AI与Agent"]
 tags: ["HF Papers", "Weight Space", "PyTorch", "AI Agent", "Mechanistic Interpretability", "Model Alignment", "Triton", "Python"]
-collections: ["前沿 Agent 范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:Xxxxxsun/weight-space-programming"
   sources: ["HF Papers"]
   region: "global"

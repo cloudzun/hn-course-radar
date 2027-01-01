@@ -5,8 +5,11 @@ draft: false
 description: "彻底摒弃 Chromium 依赖，用 Blood 语言从零构建的单文件极简无头浏览器及 CDP 自动化引擎"
 categories: ["项目案例", "系统与架构"]
 tags: ["GitHub", "HeadlessBrowser", "CDP", "Playwright", "MCP", "BrowserEngine", "WebScraping", "JavaScript"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: ["mcp"]
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:context-dot-dev/blood-browser"
   sources: ["GitHub"]
   region: "global"

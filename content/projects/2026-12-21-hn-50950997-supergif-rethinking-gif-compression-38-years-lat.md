@@ -5,8 +5,11 @@ draft: false
 description: "严格遵循 GIF89a 规范，通过 LZW 压缩感知选色实现 26%–32% 体积缩减的 Rust 现代编码器"
 categories: ["项目案例", "系统与架构"]
 tags: ["hacker-news", "show-hn", "Rust", "GIF", "Compression", "LZW", "Video Encoding"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "50950997"
   sources: ["Hacker News"]
   region: "global"

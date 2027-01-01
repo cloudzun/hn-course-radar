@@ -5,8 +5,11 @@ draft: false
 description: "为循环语言模型设计的无参数循环 KV 记忆机制，以 2.6GB 体积与 115 tok/s 跑赢大尺寸基准模型"
 categories: ["项目案例", "AI与Agent"]
 tags: ["hacker-news", "LLM", "KV-Cache", "Looped Transformers", "PyTorch", "端侧AI", "Latent Reasoning", "Python"]
-collections: ["前沿 Agent 范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "51105330"
   sources: ["Hacker News"]
   region: "global"

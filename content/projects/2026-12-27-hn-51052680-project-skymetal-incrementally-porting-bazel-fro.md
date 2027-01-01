@@ -5,8 +5,11 @@ draft: false
 description: "Bazel 告别 JVM 内存瓶颈，开启向 Rust 渐进式移植的系统级重构方案"
 categories: ["项目案例", "系统与架构"]
 tags: ["hacker-news", "Bazel", "Rust", "Java", "Systems Architecture", "Build Systems", "Compiler"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "51052680"
   sources: ["Hacker News"]
   region: "global"

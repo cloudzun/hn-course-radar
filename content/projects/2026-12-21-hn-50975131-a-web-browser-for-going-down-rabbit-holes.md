@@ -3,10 +3,13 @@ title: "Forkable Chats：基于无限画布的树状分支本地优先 LLM 交�
 date: 2026-12-21T09:12:23+08:00
 draft: false
 description: "打破传统线性对话流，在无限画布上像探寻兔子洞一样自由分叉、对比与回溯大模型思维链。"
-categories: ["项目案例", "Web交互应用"]
+categories: ["项目案例", "Edge全栈微产品"]
 tags: ["hacker-news", "show-hn", "LLM", "Canvas", "Local-First", "MCP", "JavaScript", "Data-Visualization"]
-collections: ["Vibe Coding 实战案例"]
+collections: ["Edge 全栈微产品"]
 params:
+  capability_flags: ["mcp"]
+  course_fit: 5
+  archived_legacy: false
   item_id: "50975131"
   sources: ["Hacker News"]
   region: "global"

@@ -5,8 +5,11 @@ draft: false
 description: "评测大语言模型在权重冻结的前提下，能否通过重构自身的 Harness 代码实现真正的递归自我进化与能力泛化。"
 categories: ["项目案例", "AI与Agent"]
 tags: ["HF Papers", "Agent", "RSI", "Benchmarking", "Python", "Self-Improvement", "AI Benchmarking", "Recursive Self-Improvement"]
-collections: ["前沿 Agent 范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: ["eval"]
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:AgentExams/RSIBench"
   sources: ["HF Papers"]
   region: "global"

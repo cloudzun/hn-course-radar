@@ -7,6 +7,9 @@ categories: ["项目案例", "WorkBuddy与办公提效"]
 tags: ["GitHub", "OpenWorkspace", "MCP", "TypeScript", "LLMOps", "AIOps", "Agentic Workspace", "AI Ops"]
 collections: ["WorkBuddy 办公提效"]
 params:
+  capability_flags: ["mcp"]
+  course_fit: 5
+  archived_legacy: false
   item_id: "gh:dream-num/openworkspace"
   sources: ["GitHub"]
   region: "global"

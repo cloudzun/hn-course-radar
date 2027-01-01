@@ -5,8 +5,11 @@ draft: false
 description: "首个严格对齐骨干网络规模与动作专家的基准研究，验证视频生成辅助训练对具身策略鲁棒性的显著提升"
 categories: ["项目案例", "AI与Agent"]
 tags: ["HF Papers", "Embodied AI", "World Action Model", "VLA", "Flow Matching", "JAX", "Robotics", "Python"]
-collections: ["前沿 Agent 范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:iPPLab/WAM-vs-VLA"
   sources: ["HF Papers"]
   region: "global"

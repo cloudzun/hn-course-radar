@@ -5,8 +5,11 @@ draft: false
 description: "类似 FUSE 的用户态块设备架构，用 Rust 统一 Linux、macOS 与 Windows 底层存储驱动与网络导出"
 categories: ["项目案例", "系统与架构"]
 tags: ["hacker-news", "show-hn", "Rust", "Storage", "Linux ublk", "Virtual Disk API", "NBD", "Operating Systems"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "51037202"
   sources: ["Hacker News"]
   region: "global"

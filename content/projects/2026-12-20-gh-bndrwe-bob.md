@@ -3,10 +3,13 @@ title: "Bob：专为 AI Agent 设计的超轻量 3D 建模与光线追踪引擎"
 date: 2026-12-20T08:52:39+08:00
 draft: false
 description: "单文件无依赖、仅 1MB 大小的 Agent 原生 3D 建模、光线追踪与物理校验引擎"
-categories: ["项目案例", "创意可视化"]
+categories: ["项目案例", "创意仿真与交互课件"]
 tags: ["GitHub", "3D Modeling", "Path Tracing", "MCP", "AI Agent", "CAD", "Computer Graphics", "Python"]
-collections: ["创意可视化与仿真"]
+collections: ["创意仿真与交互课件"]
 params:
+  capability_flags: ["mcp"]
+  course_fit: 5
+  archived_legacy: false
   item_id: "gh:Bndrwe/bob"
   sources: ["GitHub"]
   region: "global"

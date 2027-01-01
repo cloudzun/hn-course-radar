@@ -5,8 +5,11 @@ draft: false
 description: "脱离 Python 与 llama.cpp 依赖，在 Mac 上用原生 Rust 与 Metal 高速跑通 95B MoE 模型的轻量推理引擎"
 categories: ["项目案例", "系统与架构"]
 tags: ["GitHub", "Rust", "Metal", "Apple Silicon", "MoE", "LLM Inference", "GPU Systems"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:erfanzar/inferrax"
   sources: ["GitHub"]
   region: "global"

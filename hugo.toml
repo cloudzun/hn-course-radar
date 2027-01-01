@@ -12,7 +12,7 @@ theme = "FixIt"
 languageCode = "zh-cn"
 defaultContentLanguage = "zh-cn"
 hasCJKLanguage = true
-mainSections = ["digests"]
+mainSections = ["projects"]
 
 # Build settings
 enableRobotsTXT = true
@@ -52,7 +52,7 @@ enableGitInfo = true
     weight = 3
   [[menu.main]]
     identifier = "digests"
-    name = "历史雷达"
+    name = "按日雷达"
     url = "/digests/"
     weight = 4
   [[menu.main]]
@@ -89,7 +89,7 @@ enableGitInfo = true
 
   # Site default theme ("light", "dark", "auto")
   defaultTheme = "auto"
-  description = "每日严选全球最酷、最具前瞻性的开源项目、AI 范式与可复刻实验案例"
+  description = "面向 FDE / AI Coding / WorkBuddy 课程研发与独立产品构建者的可执行开源案例库"
 
   # Public git repo url (仅在 enableGitInfo 为 true 时填写你自己的仓库地址)
   gitRepo = "https://github.com/cloudzun/hn-course-radar"
@@ -106,7 +106,7 @@ enableGitInfo = true
     enable = true
     type = "fuse"
     contentLength = 4000
-    maxResultLength = 10
+    maxResultLength = 30
     snippetLength = 30
 
   # Header config
@@ -129,7 +129,7 @@ enableGitInfo = true
       enable = true
       social = true
       title = "HuaQloud AI 与课程项目雷达"
-      subtitle = "每日严选酷炫、前瞻、可复刻的全球前沿开源与 AI 实战案例"
+      subtitle = "面向 FDE / AI Coding / WorkBuddy 课程研发与独立产品构建者的可执行开源案例库"
     [params.home.posts]
       enable = true
       paginate = 10

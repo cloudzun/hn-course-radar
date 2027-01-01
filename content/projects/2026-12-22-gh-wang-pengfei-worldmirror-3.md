@@ -5,8 +5,11 @@ draft: false
 description: "通过帧级增量注意力机制实现有界显存占用与因果推断的高精度流式 3D 重建"
 categories: ["项目案例", "创意可视化"]
 tags: ["HF Papers", "3D Vision", "Streaming", "PyTorch", "SLAM", "Deep Learning", "Python"]
-collections: ["创意可视化与仿真"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:Wang-pengfei/WorldMirror-3"
   sources: ["HF Papers"]
   region: "global"

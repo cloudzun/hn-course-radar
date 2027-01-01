@@ -3,10 +3,13 @@ title: "Foxmot 与分级词库：基于折叠消除的每日文字谜题与教�
 date: 2027-01-01T10:41:12+08:00
 draft: false
 description: "结合每日小狐狸插画的单字折叠消除益智游戏与开源分级词库引擎"
-categories: ["项目案例", "交互课件与沙盒"]
+categories: ["项目案例", "创意仿真与交互课件"]
 tags: ["hacker-news", "show-hn", "Puzzle", "WordGame", "Canvas", "Dart", "Education", "Web"]
-collections: ["交互式课件与沙盒"]
+collections: ["创意仿真与交互课件"]
 params:
+  capability_flags: []
+  course_fit: 4
+  archived_legacy: false
   item_id: "51103957"
   sources: ["Hacker News"]
   region: "global"

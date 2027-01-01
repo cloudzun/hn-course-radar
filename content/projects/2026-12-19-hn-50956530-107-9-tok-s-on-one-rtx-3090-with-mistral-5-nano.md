@@ -5,8 +5,11 @@ draft: false
 description: "利用 CUDA 热点专家缓存与异步 PCIe 预取，在 24GB 消费级显卡上将 95B MoE 推理推至 107.9 tok/s"
 categories: ["项目案例", "系统与架构"]
 tags: ["hacker-news", "show-hn", "CUDA", "llama.cpp", "MoE", "Memory Offloading", "Inference Optimization", "C++"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "50956530"
   sources: ["Hacker News"]
   region: "global"

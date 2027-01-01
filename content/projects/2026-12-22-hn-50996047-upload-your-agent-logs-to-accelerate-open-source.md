@@ -3,10 +3,13 @@ title: "CommonTraces: 开源编程 Agent 真实轨迹众包脱敏平台"
 date: 2026-12-22T11:18:22+08:00
 draft: false
 description: "打破闭源实验室数据垄断，在本地完成敏感信息擦除的 CC0 真实编程 Agent 交互日志众包分发协议与工具栈"
-categories: ["项目案例", "AI与Agent"]
+categories: ["项目案例", "FDE与企业交付"]
 tags: ["hacker-news", "LLM Traces", "AI Agent", "Data Crowdsourcing", "Privacy Redaction", "Python CLI", "Open Weights", "Python"]
-collections: ["前沿 Agent 范式"]
+collections: ["FDE 企业智能体交付"]
 params:
+  capability_flags: ["eval"]
+  course_fit: 5
+  archived_legacy: false
   item_id: "50996047"
   sources: ["Hacker News"]
   region: "global"

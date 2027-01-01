@@ -5,8 +5,11 @@ draft: false
 description: "通过七级泛化基准与逐帧验证，探究视频生成模型究竟在学习视觉推理还是仅在拟合模式"
 categories: ["项目案例", "AI与Agent"]
 tags: ["HF Papers", "Video Generation", "Visual Reasoning", "Evaluation", "PyTorch", "Diffusion Models", "World Models", "Python"]
-collections: ["前沿 Agent 范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: ["eval"]
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:VideoGym/VideoGym"
   sources: ["HF Papers"]
   region: "global"

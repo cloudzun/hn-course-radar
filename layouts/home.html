@@ -1,0 +1,572 @@
+{{- define "title" -}}
+  {{- .Site.Title -}}
+  {{- if .Site.Params.indexWithSubtitle | and .Site.Params.header.subtitle.name -}}
+    {{- printf " - %v" .Site.Params.header.subtitle.name -}}
+  {{- end -}}
+{{- end -}}
+
+{{- define "content" -}}
+  {{- $latestDigests := where .Site.RegularPages "Section" "digests" | first 3 -}}
+  {{- $latestDigest := index $latestDigests 0 -}}
+  <div class="page home radar-home">
+    <style>
+      .radar-home {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 1.5rem 1rem 3rem;
+      }
+      .radar-hero {
+        padding: 1.5rem 1.75rem;
+        border-radius: 14px;
+        border: 1px solid rgba(128, 128, 128, 0.22);
+        background: linear-gradient(135deg, rgba(45, 150, 189, 0.09), rgba(16, 185, 129, 0.05));
+        margin-bottom: 1.25rem;
+      }
+      .radar-hero h1 {
+        margin: 0 0 0.4rem;
+        font-size: 1.65rem;
+        line-height: 1.25;
+      }
+      .radar-hero p {
+        margin: 0 0 0.9rem;
+        opacity: 0.82;
+        font-size: 0.96rem;
+      }
+      .radar-hero-stats {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        align-items: center;
+      }
+      .radar-stat-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        font-size: 0.82rem;
+        padding: 0.28rem 0.7rem;
+        border-radius: 999px;
+        border: 1px solid rgba(128, 128, 128, 0.28);
+        background: rgba(128, 128, 128, 0.08);
+      }
+      .radar-tabs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin: 1rem 0 0.9rem;
+      }
+      .radar-tab {
+        cursor: pointer;
+        border: 1px solid rgba(128, 128, 128, 0.28);
+        background: transparent;
+        color: inherit;
+        border-radius: 999px;
+        padding: 0.38rem 0.85rem;
+        font-size: 0.85rem;
+        transition: all 0.16s ease;
+      }
+      .radar-tab:hover {
+        border-color: #2d96bd;
+        color: #2d96bd;
+      }
+      .radar-tab.active {
+        background: #2d96bd;
+        border-color: #2d96bd;
+        color: #fff;
+        font-weight: 600;
+      }
+      .radar-tab .cnt {
+        opacity: 0.78;
+        font-size: 0.78rem;
+        margin-left: 0.25rem;
+      }
+      .radar-controls {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        align-items: center;
+        margin-bottom: 1.15rem;
+        padding: 0.75rem 0.9rem;
+        border-radius: 10px;
+        border: 1px solid rgba(128, 128, 128, 0.2);
+        background: rgba(128, 128, 128, 0.04);
+      }
+      .radar-controls input[type="search"],
+      .radar-controls select {
+        padding: 0.42rem 0.65rem;
+        border-radius: 8px;
+        border: 1px solid rgba(128, 128, 128, 0.3);
+        background: transparent;
+        color: inherit;
+        font-size: 0.86rem;
+      }
+      .radar-controls input[type="search"] {
+        flex: 1 1 220px;
+        min-width: 180px;
+      }
+      .radar-controls select option {
+        color: #111;
+        background: #fff;
+      }
+      .radar-legacy-toggle {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        font-size: 0.83rem;
+        cursor: pointer;
+        opacity: 0.86;
+        white-space: nowrap;
+      }
+      .radar-result-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 0.83rem;
+        opacity: 0.75;
+        margin-bottom: 0.75rem;
+      }
+      .radar-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+      }
+      @media (max-width: 820px) {
+        .radar-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      .radar-card {
+        display: flex;
+        flex-direction: column;
+        gap: 0.55rem;
+        padding: 1.05rem 1.15rem;
+        border-radius: 12px;
+        border: 1px solid rgba(128, 128, 128, 0.24);
+        background: rgba(128, 128, 128, 0.03);
+        transition: transform 0.14s ease, border-color 0.14s ease;
+      }
+      .radar-card:hover {
+        transform: translateY(-2px);
+        border-color: rgba(45, 150, 189, 0.6);
+      }
+      .radar-card.is-legacy {
+        opacity: 0.78;
+        border-style: dashed;
+      }
+      .radar-card-top {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+        align-items: center;
+        font-size: 0.75rem;
+      }
+      .radar-badge {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.16rem 0.5rem;
+        border-radius: 6px;
+        border: 1px solid rgba(128, 128, 128, 0.26);
+        background: rgba(128, 128, 128, 0.09);
+        white-space: nowrap;
+      }
+      .radar-badge.track-fde { background: rgba(59, 130, 246, 0.13); border-color: rgba(59, 130, 246, 0.38); }
+      .radar-badge.track-wb { background: rgba(16, 185, 129, 0.13); border-color: rgba(16, 185, 129, 0.38); }
+      .radar-badge.track-code { background: rgba(139, 92, 246, 0.13); border-color: rgba(139, 92, 246, 0.38); }
+      .radar-badge.track-creative { background: rgba(245, 158, 11, 0.14); border-color: rgba(245, 158, 11, 0.4); }
+      .radar-badge.track-edge { background: rgba(20, 184, 166, 0.13); border-color: rgba(20, 184, 166, 0.38); }
+      .radar-badge.track-legacy { background: rgba(107, 114, 128, 0.18); border-color: rgba(107, 114, 128, 0.42); }
+      .radar-card-title {
+        margin: 0;
+        font-size: 1.04rem;
+        line-height: 1.38;
+      }
+      .radar-card-title a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .radar-card-title a:hover {
+        color: #2d96bd;
+      }
+      .radar-card-desc {
+        margin: 0;
+        font-size: 0.87rem;
+        line-height: 1.52;
+        opacity: 0.86;
+      }
+      .radar-anchor {
+        font-size: 0.78rem;
+        padding: 0.25rem 0.55rem;
+        border-radius: 6px;
+        background: rgba(45, 150, 189, 0.08);
+        border-left: 3px solid #2d96bd;
+      }
+      .radar-scores {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.65rem;
+        font-size: 0.78rem;
+        opacity: 0.84;
+      }
+      .radar-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+      }
+      .radar-tag {
+        font-size: 0.72rem;
+        padding: 0.1rem 0.42rem;
+        border-radius: 5px;
+        background: rgba(128, 128, 128, 0.11);
+        opacity: 0.85;
+      }
+      .radar-actions {
+        margin-top: auto;
+        padding-top: 0.5rem;
+        border-top: 1px dashed rgba(128, 128, 128, 0.2);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        align-items: center;
+        font-size: 0.8rem;
+      }
+      .radar-actions a,
+      .radar-copy-btn {
+        color: #2d96bd;
+        text-decoration: none;
+        background: none;
+        border: none;
+        padding: 0;
+        cursor: pointer;
+        font-size: 0.8rem;
+      }
+      .radar-actions a:hover,
+      .radar-copy-btn:hover {
+        text-decoration: underline;
+      }
+      .radar-copy-btn {
+        margin-left: auto;
+      }
+      .radar-empty {
+        grid-column: 1 / -1;
+        text-align: center;
+        padding: 2.5rem 1rem;
+        opacity: 0.72;
+        border: 1px dashed rgba(128, 128, 128, 0.3);
+        border-radius: 12px;
+      }
+      .radar-digests-strip {
+        margin-top: 2rem;
+        padding: 1rem 1.2rem;
+        border-radius: 12px;
+        border: 1px solid rgba(128, 128, 128, 0.22);
+        background: rgba(128, 128, 128, 0.04);
+      }
+      .radar-digests-strip h2 {
+        margin: 0 0 0.65rem;
+        font-size: 1rem;
+      }
+      .radar-digest-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.65rem;
+      }
+      .radar-digest-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        font-size: 0.83rem;
+        padding: 0.32rem 0.7rem;
+        border-radius: 8px;
+        border: 1px solid rgba(128, 128, 128, 0.25);
+        text-decoration: none;
+      }
+      .radar-digest-chip:hover {
+        border-color: #2d96bd;
+        color: #2d96bd;
+      }
+    </style>
+
+    <section class="radar-hero">
+      <h1>{{ .Site.Title }}</h1>
+      <p>{{ .Site.Params.home.profile.subtitle | default .Site.Params.description }}</p>
+      <div class="radar-hero-stats">
+        <span class="radar-stat-pill" id="stat-active">主货架案例加载中…</span>
+        <span class="radar-stat-pill">5 大规范赛道 · 每日 6 篇配额</span>
+        <span class="radar-stat-pill" id="stat-legacy">历史归档默认折叠</span>
+        {{- with $latestDigest -}}
+          <a class="radar-stat-pill" href="{{ .RelPermalink }}">📰 最新按日雷达：{{ .PublishDate.Format "2006-01-02" }} →</a>
+        {{- end -}}
+      </div>
+    </section>
+
+    <nav class="radar-tabs" id="radar-tabs" aria-label="按课程轨道筛选">
+      <button class="radar-tab active" data-track="ALL">全部主货架<span class="cnt" data-cnt="ALL"></span></button>
+      <button class="radar-tab" data-track="FDE与企业交付">🎯 FDE与企业交付<span class="cnt" data-cnt="FDE与企业交付"></span></button>
+      <button class="radar-tab" data-track="WorkBuddy与办公提效">💼 WorkBuddy与办公提效<span class="cnt" data-cnt="WorkBuddy与办公提效"></span></button>
+      <button class="radar-tab" data-track="AI Coding与Skill工程">💻 AI Coding与Skill工程<span class="cnt" data-cnt="AI Coding与Skill工程"></span></button>
+      <button class="radar-tab" data-track="创意仿真与交互课件">🎨 创意仿真与交互课件<span class="cnt" data-cnt="创意仿真与交互课件"></span></button>
+      <button class="radar-tab" data-track="Edge全栈微产品">🚀 Edge全栈微产品<span class="cnt" data-cnt="Edge全栈微产品"></span></button>
+    </nav>
+
+    <section class="radar-controls" aria-label="组合筛选">
+      <input type="search" id="radar-q" placeholder="搜索项目名、课程锚点、技术栈或标签…" autocomplete="off" />
+      <select id="radar-diff" aria-label="难度筛选">
+        <option value="">全部难度</option>
+        <option value="入门">入门</option>
+        <option value="进阶">进阶</option>
+        <option value="挑战">挑战</option>
+      </select>
+      <select id="radar-cap" aria-label="能力筛选">
+        <option value="">全部能力</option>
+        <option value="skill">含 Skill / AGENTS.md</option>
+        <option value="mcp">含 MCP</option>
+        <option value="eval">含评测 / 沙盒</option>
+        <option value="cf-edge">含 CF Edge</option>
+        <option value="k8s">含 AI-K8s</option>
+      </select>
+      <select id="radar-sort" aria-label="排序方式">
+        <option value="date">最新入库</option>
+        <option value="fit">课程契合度最高</option>
+        <option value="repro">最易复刻</option>
+        <option value="score">社区热度最高</option>
+      </select>
+      <label class="radar-legacy-toggle">
+        <input type="checkbox" id="radar-show-legacy" />
+        显示历史极客归档
+      </label>
+    </section>
+
+    <div class="radar-result-bar">
+      <span id="radar-result-count">正在载入案例库…</span>
+      <span>支持一键复制 Markdown 备课引用</span>
+    </div>
+
+    <div class="radar-grid" id="radar-grid">
+      <div class="radar-empty">正在读取 <code>/api/projects.json</code>…</div>
+    </div>
+
+    {{- if gt (len $latestDigests) 0 -}}
+      <section class="radar-digests-strip">
+        <h2>🗓️ 最近按日雷达归档</h2>
+        <div class="radar-digest-links">
+          {{- range $latestDigests -}}
+            <a class="radar-digest-chip" href="{{ .RelPermalink }}">{{ .PublishDate.Format "2006-01-02" }} · {{ .Title }}</a>
+          {{- end -}}
+          <a class="radar-digest-chip" href="/digests/">查看全部按日雷达 →</a>
+        </div>
+      </section>
+    {{- end -}}
+
+    <script>
+      (function () {
+        const TRACK_CLASS = {
+          "FDE与企业交付": "track-fde",
+          "WorkBuddy与办公提效": "track-wb",
+          "AI Coding与Skill工程": "track-code",
+          "创意仿真与交互课件": "track-creative",
+          "Edge全栈微产品": "track-edge",
+        };
+        const state = {
+          all: [],
+          track: "ALL",
+          q: "",
+          diff: "",
+          cap: "",
+          sort: "date",
+          showLegacy: false,
+        };
+
+        const els = {
+          grid: document.getElementById("radar-grid"),
+          tabs: document.getElementById("radar-tabs"),
+          q: document.getElementById("radar-q"),
+          diff: document.getElementById("radar-diff"),
+          cap: document.getElementById("radar-cap"),
+          sort: document.getElementById("radar-sort"),
+          legacy: document.getElementById("radar-show-legacy"),
+          statActive: document.getElementById("stat-active"),
+          statLegacy: document.getElementById("stat-legacy"),
+          resultCount: document.getElementById("radar-result-count"),
+        };
+
+        function esc(str) {
+          return String(str ?? "")
+            .replace(/&/g, "&amp;")
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;")
+            .replace(/'/g, "&#39;");
+        }
+
+        function updateCounts() {
+          const active = state.all.filter((p) => !p.archived_legacy);
+          const legacyCnt = state.all.length - active.length;
+          els.statActive.textContent = `主货架 ${active.length} 项精选案例`;
+          els.statLegacy.textContent = `历史极客归档 ${legacyCnt} 项（默认折叠）`;
+
+          const pool = state.showLegacy ? state.all : active;
+          const allCntEl = els.tabs.querySelector('[data-cnt="ALL"]');
+          if (allCntEl) allCntEl.textContent = `(${pool.length})`;
+          Object.keys(TRACK_CLASS).forEach((trackName) => {
+            const c = pool.filter((p) => p.category === trackName).length;
+            const node = els.tabs.querySelector(`[data-cnt="${trackName}"]`);
+            if (node) node.textContent = `(${c})`;
+          });
+        }
+
+        function getFiltered() {
+          const q = state.q.trim().toLowerCase();
+          return state.all
+            .filter((p) => {
+              if (!state.showLegacy && p.archived_legacy) return false;
+              if (state.track !== "ALL" && p.category !== state.track) return false;
+              if (state.diff && p.difficulty !== state.diff) return false;
+              if (state.cap) {
+                const flags = Array.isArray(p.capability_flags) ? p.capability_flags : [];
+                if (!flags.includes(state.cap)) return false;
+              }
+              if (q) {
+                const hay = [
+                  p.title_cn,
+                  p.title,
+                  p.one_liner,
+                  p.course_anchor,
+                  p.category,
+                  ...(p.tech_stack || []),
+                  ...(p.tags || []),
+                ]
+                  .join(" ")
+                  .toLowerCase();
+                if (!hay.includes(q)) return false;
+              }
+              return true;
+            })
+            .sort((a, b) => {
+              if (state.sort === "fit") {
+                return (
+                  Number(b.course_fit || b.teaching_value || 0) -
+                    Number(a.course_fit || a.teaching_value || 0) ||
+                  String(b.date || "").localeCompare(String(a.date || ""))
+                );
+              }
+              if (state.sort === "repro") {
+                return (
+                  Number(b.reproducibility || 0) - Number(a.reproducibility || 0) ||
+                  Number(b.course_fit || 0) - Number(a.course_fit || 0)
+                );
+              }
+              if (state.sort === "score") {
+                return Number(b.hn_score || b.github_stars || 0) - Number(a.hn_score || a.github_stars || 0);
+              }
+              return (
+                String(b.date || "").localeCompare(String(a.date || "")) ||
+                Number(b.course_fit || b.teaching_value || 0) - Number(a.course_fit || a.teaching_value || 0)
+              );
+            });
+        }
+
+        function buildCitation(p) {
+          const title = p.title_cn || p.title;
+          const url = `${window.location.origin}${p.permalink}`;
+          const src = p.github_repo ? `https://github.com/${p.github_repo}` : p.project_url || url;
+          const anchor = p.course_anchor ? ` | 课程锚点：${p.course_anchor}` : "";
+          return `- **[${title}](${url})**（\`${p.category || "其他"}\`${anchor}）— ${p.one_liner || ""} · [原项目](${src})`;
+        }
+
+        function render() {
+          updateCounts();
+          const list = getFiltered();
+          els.resultCount.textContent = `当前显示 ${list.length} / ${state.all.length} 项案例`;
+          if (list.length === 0) {
+            els.grid.innerHTML = `<div class="radar-empty">未找到符合条件的案例，请尝试放宽筛选条件。</div>`;
+            return;
+          }
+
+          els.grid.innerHTML = list
+            .map((p, idx) => {
+              const cls = p.archived_legacy
+                ? "track-legacy"
+                : TRACK_CLASS[p.category] || "";
+              const trackLabel = p.archived_legacy ? "历史极客归档" : p.category || "其他";
+              const fit = Number(p.course_fit || p.teaching_value || 4);
+              const repro = Number(p.reproducibility || 3);
+              const cool = Number(p.cool_factor || 4);
+              const tags = [...new Set([...(p.tech_stack || []), ...(p.capability_flags || [])])].slice(0, 4);
+              const ghLink = p.github_repo
+                ? `<a href="https://github.com/${esc(p.github_repo)}" target="_blank" rel="noopener">GitHub${p.github_stars ? ` ⭐${esc(p.github_stars)}` : ""}</a>`
+                : "";
+              const anchorHtml = p.course_anchor
+                ? `<div class="radar-anchor">🎯 ${esc(p.course_anchor)}</div>`
+                : "";
+
+              return `<article class="radar-card${p.archived_legacy ? " is-legacy" : ""}">
+                <div class="radar-card-top">
+                  <span class="radar-badge ${cls}">${esc(trackLabel)}</span>
+                  <span class="radar-badge">${esc(p.difficulty || "进阶")} · ${esc(p.estimated_hours || "4-8h")}</span>
+                  <span class="radar-badge">${esc(p.date || "")}</span>
+                </div>
+                <h3 class="radar-card-title"><a href="${esc(p.permalink)}">${esc(p.title_cn || p.title)}</a></h3>
+                <p class="radar-card-desc">${esc(p.one_liner || "")}</p>
+                ${anchorHtml}
+                <div class="radar-scores">
+                  <span>契合 ${fit}/5</span>
+                  <span>复刻 ${repro}/5</span>
+                  <span>创意 ${cool}/5</span>
+                </div>
+                <div class="radar-tags">${tags.map((t) => `<span class="radar-tag">${esc(t)}</span>`).join("")}</div>
+                <div class="radar-actions">
+                  <a href="${esc(p.permalink)}">完整备课卡 →</a>
+                  ${p.project_url ? `<a href="${esc(p.project_url)}" target="_blank" rel="noopener">原项目</a>` : ""}
+                  ${ghLink}
+                  <button class="radar-copy-btn" type="button" data-copy-idx="${idx}">📋 复制引用</button>
+                </div>
+              </article>`;
+            })
+            .join("");
+
+          els.grid.querySelectorAll(".radar-copy-btn").forEach((btn) => {
+            btn.addEventListener("click", async () => {
+              const p = list[Number(btn.dataset.copyIdx)];
+              if (!p) return;
+              const text = buildCitation(p);
+              try {
+                await navigator.clipboard.writeText(text);
+                const old = btn.textContent;
+                btn.textContent = "已复制 ✓";
+                setTimeout(() => (btn.textContent = old), 1400);
+              } catch (_) {
+                window.prompt("复制以下 Markdown 备课引用：", text);
+              }
+            });
+          });
+        }
+
+        els.tabs.addEventListener("click", (e) => {
+          const btn = e.target.closest(".radar-tab");
+          if (!btn) return;
+          els.tabs.querySelectorAll(".radar-tab").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          state.track = btn.dataset.track || "ALL";
+          render();
+        });
+        els.q.addEventListener("input", () => { state.q = els.q.value; render(); });
+        els.diff.addEventListener("change", () => { state.diff = els.diff.value; render(); });
+        els.cap.addEventListener("change", () => { state.cap = els.cap.value; render(); });
+        els.sort.addEventListener("change", () => { state.sort = els.sort.value; render(); });
+        els.legacy.addEventListener("change", () => { state.showLegacy = els.legacy.checked; render(); });
+
+        fetch("/api/projects.json")
+          .then((r) => {
+            if (!r.ok) throw new Error(`HTTP ${r.status}`);
+            return r.json();
+          })
+          .then((data) => {
+            state.all = Array.isArray(data) ? data : [];
+            render();
+          })
+          .catch((err) => {
+            els.grid.innerHTML = `<div class="radar-empty">加载案例库失败：${esc(err.message)}</div>`;
+          });
+      })();
+    </script>
+  </div>
+{{- end -}}

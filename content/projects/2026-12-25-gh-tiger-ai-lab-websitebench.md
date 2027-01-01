@@ -5,8 +5,11 @@ draft: false
 description: "让 AI Agent 仅通过浏览器自主探索黑盒网站，零源码逆向复刻出完整的全栈应用"
 categories: ["项目案例", "AI与Agent"]
 tags: ["HF Papers", "AI Agent", "Reverse Engineering", "Browser Automation", "LLM Benchmark", "Software Engineering", "Python", "LLM"]
-collections: ["前沿 Agent 范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: ["eval"]
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:TIGER-AI-Lab/WebsiteBench"
   sources: ["HF Papers"]
   region: "global"

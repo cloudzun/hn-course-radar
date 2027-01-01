@@ -3,10 +3,13 @@ title: "Illustrate：点名即生成的交互式三维解构知识图谱"
 date: 2027-01-01T10:41:12+08:00
 draft: false
 description: "只需输入物体或器官名称，即可由智能体动态生成可旋转、可剖切、可动画演示的交互式三维剖面解释器。"
-categories: ["项目案例", "微缩仿真与可视化"]
+categories: ["项目案例", "创意仿真与交互课件"]
 tags: ["GitHub", "Three.js", "Agent Skills", "Claude Code", "WebGL", "Interactive Explainer", "Python"]
-collections: ["创意仿真与可视化"]
+collections: ["创意仿真与交互课件"]
 params:
+  capability_flags: ["skill"]
+  course_fit: 5
+  archived_legacy: false
   item_id: "gh:boraiks/illustrate"
   sources: ["GitHub"]
   region: "global"

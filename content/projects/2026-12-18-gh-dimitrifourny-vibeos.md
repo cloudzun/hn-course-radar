@@ -5,8 +5,11 @@ draft: false
 description: "零第三方依赖、739 KiB 内核，由多 LLM 协作从零写成的 ARM64 图形化操作系统"
 categories: ["项目案例", "系统与架构"]
 tags: ["GitHub", "Rust", "OS Kernel", "ARM64", "QEMU", "Agentic Workflow", "Zero Dependencies"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:DimitriFourny/vibeOS"
   sources: ["GitHub"]
   region: "global"

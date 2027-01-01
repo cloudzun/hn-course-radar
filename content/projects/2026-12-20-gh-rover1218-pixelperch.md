@@ -5,8 +5,11 @@ draft: false
 description: "使用 Rust 和 Direct2D 构建的超轻量 Windows 11 灵动岛与亚克力 Dock 栏组件"
 categories: ["项目案例", "Web交互应用"]
 tags: ["GitHub", "Rust", "Direct2D", "Win32", "DynamicIsland", "DesktopApp", "Windows11"]
-collections: ["Vibe Coding 实战案例"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:Rover1218/PixelPerch"
   sources: ["GitHub"]
   region: "global"

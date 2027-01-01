@@ -5,8 +5,11 @@ draft: false
 description: "抛弃臃肿 Webview 与后台服务，用原生 Rust 与 Windows 窗口合成器重构任务栏、动态岛与开始菜单"
 categories: ["项目案例", "系统与架构"]
 tags: ["GitHub", "Rust", "Windows API", "GUI", "Desktop Shell", "System Tuning"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:fursonek/smooth"
   sources: ["GitHub"]
   region: "global"

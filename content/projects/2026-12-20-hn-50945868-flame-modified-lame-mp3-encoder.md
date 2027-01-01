@@ -5,8 +5,11 @@ draft: false
 description: "利用 AI 重构经典 C 库底层量化逻辑，在保持通用 MP3 兼容性的同时大幅提升中低码率音质"
 categories: ["项目案例", "系统与架构"]
 tags: ["hacker-news", "C", "Audio Codec", "MP3", "Podcast", "LAME", "Systems"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "50945868"
   sources: ["Hacker News"]
   region: "global"

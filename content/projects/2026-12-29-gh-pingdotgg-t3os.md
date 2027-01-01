@@ -3,10 +3,13 @@ title: "t3os：专为 AI Agent 量身定制的无头操作系统与集群底座"
 date: 2026-12-29T12:12:04+08:00
 draft: false
 description: "撕掉人机交互枷锁，将闲置迷你主机改造成无需 sudo、零权限阻碍的 Agent 专属计算节点"
-categories: ["项目案例", "AI与Agent"]
+categories: ["项目案例", "AI Coding与Skill工程"]
 tags: ["GitHub", "AI-Agents", "Computer-Use", "Self-Hosted", "Homelab", "Linux", "Python", "AI Agents"]
-collections: ["前沿 Agent 范式"]
+collections: ["AI Coding 工程实战"]
 params:
+  capability_flags: []
+  course_fit: 5
+  archived_legacy: false
   item_id: "gh:pingdotgg/t3os"
   sources: ["GitHub"]
   region: "global"

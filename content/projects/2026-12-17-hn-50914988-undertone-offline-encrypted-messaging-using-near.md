@@ -3,10 +3,13 @@ title: "Undertone：基于近超声波的纯前端离线加密通信工具"
 date: 2026-12-17T09:33:33+08:00
 draft: false
 description: "无需Wi-Fi、蓝牙或安装App，直接利用浏览器麦克风与扬声器进行近超声波加密通信"
-categories: ["项目案例", "Web交互应用"]
+categories: ["项目案例", "Edge全栈微产品"]
 tags: ["hacker-news", "show-hn", "web audio api", "ultrasound", "offline-first", "cryptography", "p2p", "HTML"]
-collections: ["全栈微工具"]
+collections: ["Edge 全栈微产品"]
 params:
+  capability_flags: []
+  course_fit: 5
+  archived_legacy: false
   hn_id: 50914988
   hn_url: "https://news.ycombinator.com/item?id=50914988"
   project_url: "https://sparkyniner.github.io/undertone/"

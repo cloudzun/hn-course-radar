@@ -5,8 +5,11 @@ draft: false
 description: "将生产环境调用日志转化为高性价比小模型的开源微调与部署工具"
 categories: ["项目案例", "开发工具与CLI"]
 tags: ["hacker-news", "show-hn", "llm", "fine-tuning", "lora", "mlops", "python", "post-training"]
-collections: ["全栈微工具"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   hn_id: 50893397
   hn_url: "https://news.ycombinator.com/item?id=50893397"
   project_url: "https://github.com/gradiated/grad"

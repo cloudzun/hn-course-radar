@@ -5,8 +5,11 @@ draft: false
 description: "整包体积不足 1 MB、600 至 1200 倍实时率纯浏览器端离线 TTS 生成器"
 categories: ["项目案例", "创意可视化"]
 tags: ["hacker-news", "show-hn", "WebAssembly", "TTS", "EdgeAI", "AudioGeneration", "ModelDistillation", "JavaScript"]
-collections: ["创意可视化与仿真"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "51000025"
   sources: ["Hacker News"]
   region: "global"

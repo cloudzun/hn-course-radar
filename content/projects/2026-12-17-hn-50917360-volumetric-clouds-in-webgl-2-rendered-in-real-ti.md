@@ -3,10 +3,13 @@ title: "Cloud Lab：基于 WebGL 2 的浏览器端实时体积云渲染引擎"
 date: 2026-12-17T09:33:33+08:00
 draft: false
 description: "无需构建步骤与外部依赖，在浏览器 Canvas 中实现支持自由穿梭与多光照管线的实时体积云仿真。"
-categories: ["项目案例", "创意可视化"]
+categories: ["项目案例", "创意仿真与交互课件"]
 tags: ["hacker-news", "webgl", "glsl", "volume-rendering", "ray-marching", "canvas", "javascript", "JavaScript"]
-collections: ["创意可视化与仿真"]
+collections: ["创意仿真与交互课件"]
 params:
+  capability_flags: []
+  course_fit: 5
+  archived_legacy: false
   hn_id: 50917360
   hn_url: "https://news.ycombinator.com/item?id=50917360"
   project_url: "https://cloud-lab-lovis.vercel.app"

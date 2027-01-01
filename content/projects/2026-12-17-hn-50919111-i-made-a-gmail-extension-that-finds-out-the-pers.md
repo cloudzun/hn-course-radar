@@ -3,10 +3,13 @@ title: "MailAccess: Gmail 发件人身份反查与反钓鱼安全插件"
 date: 2026-12-17T09:33:33+08:00
 draft: false
 description: "基于浏览器扩展在 Gmail 中一键反查发件人背景与邮件真伪的轻量安全工具"
-categories: ["项目案例", "开发工具与CLI"]
+categories: ["项目案例", "WorkBuddy与办公提效"]
 tags: ["hacker-news", "show-hn", "chrome-extension", "osint", "cybersecurity", "email-security", "anti-phishing", "javascript"]
-collections: ["全栈微工具"]
+collections: ["WorkBuddy 办公提效"]
 params:
+  capability_flags: []
+  course_fit: 4
+  archived_legacy: false
   hn_id: 50919111
   hn_url: "https://news.ycombinator.com/item?id=50919111"
   project_url: "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd"

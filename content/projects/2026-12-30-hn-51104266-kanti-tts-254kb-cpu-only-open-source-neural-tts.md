@@ -5,8 +5,11 @@ draft: false
 description: "包含模型、词典与引擎仅 254KB 的纯 C99 神经网络 TTS，零动态内存分配，微控制器与浏览器端秒级运行。"
 categories: ["项目案例", "创意可视化"]
 tags: ["hacker-news", "show-hn", "TTS", "C99", "Embedded", "WebAssembly", "EdgeAI", "ESP32"]
-collections: ["创意可视化与仿真"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "51104266"
   sources: ["Hacker News"]
   region: "global"

@@ -5,8 +5,11 @@ draft: false
 description: "由Solr之父Yonik Seeley用原生C++构建的高性能全文、向量与分面一体化搜索引擎"
 categories: ["项目案例", "系统与架构"]
 tags: ["hacker-news", "C++", "Hybrid Search", "Vector Search", "SIMD", "Database Engine", "Information Retrieval", "Full-text Search"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: ["eval"]
+  course_fit: 2
+  archived_legacy: true
   item_id: "50979538"
   sources: ["Hacker News"]
   region: "global"

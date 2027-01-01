@@ -5,8 +5,11 @@ draft: false
 description: "用紧凑事件描述表征历史、用原始帧感知当下，化解流式视频理解中记忆与即时感知的冲突。"
 categories: ["项目案例", "AI与Agent"]
 tags: ["HF Papers", "Streaming Video", "MLLM", "Self-Distillation", "Video Understanding", "PyTorch"]
-collections: ["前沿 Agent 范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:PolyU-VCLab/StreamDuo"
   sources: ["HF Papers"]
   region: "global"

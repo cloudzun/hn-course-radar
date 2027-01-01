@@ -5,8 +5,11 @@ draft: false
 description: "深度求索开源的 AI 原生分布式存储底座，基于 RDMA 与现代 SSD 突破千亿级 KVCache 与大规模 Checkpoint 瓶颈"
 categories: ["项目案例", "系统与架构"]
 tags: ["hacker-news", "C++", "Distributed Systems", "RDMA", "KVCache", "Erasure Coding", "AI Infra"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "50979897"
   sources: ["Hacker News"]
   region: "global"

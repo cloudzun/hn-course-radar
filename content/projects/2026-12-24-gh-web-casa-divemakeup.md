@@ -3,10 +3,13 @@ title: "Dive Makeup：纯 Go 打造的极轻量开源桌面 AI 伴侣与屏幕�
 date: 2026-12-24T10:30:48+08:00
 draft: false
 description: "抛弃臃肿 Electron，仅占用约 30MB 内存的 Go 语言跨平台桌面级 Computer Use 与语音交互伴侣"
-categories: ["项目案例", "AI与Agent"]
+categories: ["项目案例", "WorkBuddy与办公提效"]
 tags: ["GitHub", "Go", "Computer Use", "Desktop Agent", "MCP", "Voice AI", "WebRTC", "Voice"]
-collections: ["前沿 Agent 范式"]
+collections: ["WorkBuddy 办公提效"]
 params:
+  capability_flags: ["mcp"]
+  course_fit: 4
+  archived_legacy: false
   item_id: "gh:web-casa/divemakeup"
   sources: ["GitHub"]
   region: "global"

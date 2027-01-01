@@ -5,8 +5,11 @@ draft: false
 description: "使用 MIT 协议重写的 Apple IIe 16 KiB 主板 ROM，兼容率高达 99.7%"
 categories: ["项目案例", "开发工具与CLI"]
 tags: ["hacker-news", "show-hn", "assembly", "6502", "apple-ii", "firmware", "cleanroom", "llm-agents"]
-collections: ["系统与架构"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   hn_id: 50936289
   hn_url: "https://news.ycombinator.com/item?id=50936289"
   project_url: "https://openii.gs/"

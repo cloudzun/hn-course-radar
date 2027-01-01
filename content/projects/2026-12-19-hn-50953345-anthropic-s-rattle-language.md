@@ -5,8 +5,11 @@ draft: false
 description: "Anthropic 开源的类 Rust 依赖类型语言与形式化验证编译器，实现端到端证明与极速增量构建。"
 categories: ["项目案例", "开发工具与CLI"]
 tags: ["hacker-news", "Rust", "Compiler", "Formal Verification", "Dependent Types", "Anthropic", "Programming Language"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "50953345"
   sources: ["Hacker News"]
   region: "global"

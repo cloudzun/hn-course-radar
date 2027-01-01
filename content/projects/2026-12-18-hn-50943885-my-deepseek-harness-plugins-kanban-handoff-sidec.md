@@ -3,10 +3,13 @@ title: "DSH-Plugins：面向 DeepSeek Harness 的并行 Coding Agent 看板与�
 date: 2026-12-18T09:28:07+08:00
 draft: false
 description: "为 DeepSeek Harness 量身打造的敏捷开发插件集，支持多 Agent 并行监控、Git 代码审查与上下文交接"
-categories: ["项目案例", "开发工具与CLI"]
+categories: ["项目案例", "AI Coding与Skill工程"]
 tags: ["hacker-news", "show-hn", "DeepSeek", "Coding Agent", "TypeScript", "Workflow", "Kanban", "Developer Tools"]
-collections: ["前沿 Agent 范式"]
+collections: ["AI Coding 工程实战"]
 params:
+  capability_flags: []
+  course_fit: 4
+  archived_legacy: false
   item_id: "50943885"
   sources: ["Hacker News"]
   region: "global"

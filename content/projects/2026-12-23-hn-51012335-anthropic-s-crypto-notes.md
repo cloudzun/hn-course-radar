@@ -5,8 +5,11 @@ draft: false
 description: "Anthropic 团队公开的前沿密码学工作手稿，使用 Lean 语言探索可形式化验证的密码学复杂度下界。"
 categories: ["项目案例", "系统与架构"]
 tags: ["hacker-news", "Lean", "Formal Verification", "Cryptography", "Anthropic", "Theoretical CS"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "51012335"
   sources: ["Hacker News"]
   region: "global"

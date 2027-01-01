@@ -7,6 +7,9 @@ categories: ["项目案例", "FDE与企业交付"]
 tags: ["GitHub", "LLM Evaluation", "LLM-as-a-Judge", "FDE", "Python", "AI Quality Gate", "LLM", "Evaluations"]
 collections: ["FDE 企业智能体交付"]
 params:
+  capability_flags: ["eval"]
+  course_fit: 5
+  archived_legacy: false
   item_id: "gh:Ade-Adeleke/judge-checker"
   sources: ["GitHub"]
   region: "global"

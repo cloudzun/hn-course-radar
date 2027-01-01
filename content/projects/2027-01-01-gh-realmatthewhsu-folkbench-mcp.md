@@ -3,10 +3,13 @@ title: "Folkbench MCP：为编程助手植入实时 AI 中转比价与可用性�
 date: 2027-01-01T12:15:23+08:00
 draft: false
 description: "连接 Claude Code 与 Cursor 的 AI API 中转站实时延迟、可用率与计费比价 MCP 服务器"
-categories: ["项目案例", "WorkBuddy与办公提效"]
+categories: ["项目案例", "Edge全栈微产品"]
 tags: ["GitHub", "MCP", "TypeScript", "Claude API", "Cursor", "API Routing", "Benchmarking"]
-collections: ["WorkBuddy 办公提效"]
+collections: ["Edge 全栈微产品"]
 params:
+  capability_flags: ["skill", "mcp", "eval"]
+  course_fit: 5
+  archived_legacy: false
   item_id: "gh:realMatthewhsu/folkbench-mcp"
   sources: ["GitHub"]
   region: "global"

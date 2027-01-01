@@ -5,8 +5,11 @@ draft: false
 description: "用单节点千卡时与循环 DiT 架构，训练出千 token/s 的 1B 推理级扩散语言模型"
 categories: ["项目案例", "AI与Agent"]
 tags: ["HF Papers", "Diffusion-LM", "PyTorch", "Triton", "DeepLearning", "Model-Architecture", "Inference-Engine", "Python"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:Rhine-AI-Lab/basil"
   sources: ["HF Papers"]
   region: "global"

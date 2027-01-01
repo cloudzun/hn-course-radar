@@ -3,10 +3,13 @@ title: "LocalGPT：基于私有大模型服务的跨平台移动端客户端"
 date: 2026-12-18T07:41:10+08:00
 draft: false
 description: "用 React Native 与 Expo 打通手机端与本地大模型推理服务的极简 ChatGPT 式客户端"
-categories: ["项目案例", "Web交互应用"]
+categories: ["项目案例", "Edge全栈微产品"]
 tags: ["hacker-news", "show-hn", "react native", "expo", "typescript", "ollama", "local-llm", "ai agent"]
-collections: ["AI Agent 工程"]
+collections: ["Edge 全栈微产品"]
 params:
+  capability_flags: []
+  course_fit: 5
+  archived_legacy: false
   hn_id: 50914919
   hn_url: "https://news.ycombinator.com/item?id=50914919"
   project_url: "https://github.com/yazinsai/localgpt"

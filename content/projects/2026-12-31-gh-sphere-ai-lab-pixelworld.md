@@ -5,8 +5,11 @@ draft: false
 description: "无需物理引擎与扩散模型，让大模型直接编写 Python 像素渲染代码生成物理一致的动态视频"
 categories: ["项目案例", "AI与Agent"]
 tags: ["HF Papers", "Video Generation", "World Models", "Pixel Programming", "Embodied AI", "Python", "LLM Code Generation", "PyTorch"]
-collections: ["创意可视化与仿真"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:Sphere-AI-Lab/PixelWorld"
   sources: ["HF Papers"]
   region: "global"

@@ -3,10 +3,13 @@ title: "无尽专注音乐：阿波罗 11 号控制室语音与实时生成音�
 date: 2026-12-23T10:14:24+08:00
 draft: false
 description: "利用浏览器端程序化音乐合成与历史航天录音处理，打造极具沉浸感的无尽专注环境音。"
-categories: ["项目案例", "创意可视化与仿真"]
+categories: ["项目案例", "创意仿真与交互课件"]
 tags: ["hacker-news", "show-hn", "Web Audio API", "Whisper", "Silero VAD", "JavaScript", "Generative Music", "NASA"]
-collections: ["创意可视化与仿真"]
+collections: ["创意仿真与交互课件"]
 params:
+  capability_flags: []
+  course_fit: 5
+  archived_legacy: false
   item_id: "51006898"
   sources: ["Hacker News"]
   region: "global"

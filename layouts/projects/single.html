@@ -176,6 +176,138 @@
     {{- /* Custom block before post content */ -}}
     {{- block "custom-post__content:before" . }}{{ end -}}
 
+    {{- /* Structured Course Work-Order Header Card */ -}}
+    {{- $p := .Params -}}
+    <style>
+      .workorder-card {
+        margin: 1rem 0 1.35rem;
+        padding: 1rem 1.15rem;
+        border-radius: 12px;
+        border: 1px solid rgba(45, 150, 189, 0.35);
+        background: rgba(45, 150, 189, 0.06);
+      }
+      .workorder-legacy-banner {
+        margin-bottom: 0.75rem;
+        padding: 0.45rem 0.75rem;
+        border-radius: 8px;
+        border: 1px dashed rgba(107, 114, 128, 0.55);
+        background: rgba(107, 114, 128, 0.12);
+        font-size: 0.84rem;
+      }
+      .workorder-badges {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+        margin-bottom: 0.65rem;
+        font-size: 0.8rem;
+      }
+      .workorder-badge {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.18rem 0.58rem;
+        border-radius: 999px;
+        border: 1px solid rgba(128, 128, 128, 0.28);
+        background: rgba(128, 128, 128, 0.09);
+      }
+      .workorder-anchor {
+        margin: 0.35rem 0 0.7rem;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+      .workorder-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        align-items: center;
+        font-size: 0.84rem;
+      }
+      .workorder-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.25rem;
+        padding: 0.3rem 0.72rem;
+        border-radius: 8px;
+        border: 1px solid rgba(45, 150, 189, 0.45);
+        color: #2d96bd;
+        text-decoration: none;
+        background: transparent;
+        cursor: pointer;
+        font-size: 0.82rem;
+      }
+      .workorder-btn:hover {
+        background: rgba(45, 150, 189, 0.12);
+      }
+      .workorder-og {
+        margin-top: 0.85rem;
+        max-width: 100%;
+        border-radius: 10px;
+        border: 1px solid rgba(128, 128, 128, 0.2);
+        display: block;
+      }
+    </style>
+    <section class="workorder-card" aria-label="备课工单速览">
+      {{- if $p.archived_legacy -}}
+        <div class="workorder-legacy-banner">📦 本条目已归入「<strong>历史极客归档</strong>」，默认在首页主货架折叠，原链接永久保留可访问。</div>
+      {{- end -}}
+      <div class="workorder-badges">
+        {{- with .Params.collections -}}
+          <span class="workorder-badge">📚 {{ index . 0 }}</span>
+        {{- end -}}
+        {{- with $p.difficulty -}}
+          <span class="workorder-badge">🎯 {{ . }}{{- with $p.estimated_hours }} · {{ . }}{{- end -}}</span>
+        {{- end -}}
+        {{- with $p.course_fit -}}
+          <span class="workorder-badge">契合 {{ . }}/5</span>
+        {{- end -}}
+        {{- with $p.reproducibility -}}
+          <span class="workorder-badge">复刻 {{ . }}/5</span>
+        {{- end -}}
+        {{- with $p.cool_factor -}}
+          <span class="workorder-badge">创意 {{ . }}/5</span>
+        {{- end -}}
+        {{- with $p.teaching_value -}}
+          <span class="workorder-badge">教学 {{ . }}/5</span>
+        {{- end -}}
+        {{- range $p.capability_flags -}}
+          <span class="workorder-badge">{{ . }}</span>
+        {{- end -}}
+      </div>
+      {{- with $p.course_anchor -}}
+        <div class="workorder-anchor">🧭 建议入课锚点：{{ . }}</div>
+      {{- end -}}
+      <div class="workorder-actions">
+        {{- with $p.project_url -}}
+          <a class="workorder-btn" href="{{ . }}" target="_blank" rel="noopener">↗ 项目主页</a>
+        {{- end -}}
+        {{- with $p.github_repo -}}
+          <a class="workorder-btn" href="{{ . }}" target="_blank" rel="noopener">GitHub 仓库</a>
+        {{- end -}}
+        {{- with $p.hn_url -}}
+          <a class="workorder-btn" href="{{ . }}" target="_blank" rel="noopener">HN 讨论</a>
+        {{- end -}}
+        <button class="workorder-btn" type="button" id="wo-copy-citation">📋 复制备课引用</button>
+      </div>
+      {{- with $p.og_image -}}
+        <img class="workorder-og" src="{{ . }}" alt="{{ $.Title }}" loading="lazy" onerror="this.style.display='none'" />
+      {{- end -}}
+      <script>
+        (function () {
+          var btn = document.getElementById("wo-copy-citation");
+          if (!btn) return;
+          btn.addEventListener("click", async function () {
+            var line = {{ printf "- **[%s](%s)** — %s" $title .Permalink (.Description | default "") | jsonify | safeJS }};
+            try {
+              await navigator.clipboard.writeText(line);
+              btn.textContent = "已复制 ✓";
+              setTimeout(function () { btn.textContent = "📋 复制备课引用"; }, 1400);
+            } catch (_) {
+              window.prompt("复制以下 Markdown 备课引用：", line);
+            }
+          });
+        })();
+      </script>
+    </section>
+
     {{- /* Expiration Reminder */ -}}
     {{- partial "single/expiration-reminder.html" . -}}
 

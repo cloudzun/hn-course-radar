@@ -3,10 +3,13 @@ title: "Claymation：基于 Three.js 与 Coding Agent 的手绘定格黏土动�
 date: 2026-12-29T12:12:04+08:00
 draft: false
 description: "随手涂鸦即刻膨胀为生动的黏土模型，借助程序化动画与 Coding Agent 技能在浏览器中一键生成定格定格动画短片。"
-categories: ["项目案例", "创意可视化"]
+categories: ["项目案例", "创意仿真与交互课件"]
 tags: ["hacker-news", "Three.js", "Creative Coding", "Stop-motion", "Procedural Animation", "Claude Code", "Agent Skills", "JavaScript"]
-collections: ["创意可视化与仿真"]
+collections: ["创意仿真与交互课件"]
 params:
+  capability_flags: ["skill"]
+  course_fit: 5
+  archived_legacy: false
   item_id: "51090336"
   sources: ["Hacker News"]
   region: "global"

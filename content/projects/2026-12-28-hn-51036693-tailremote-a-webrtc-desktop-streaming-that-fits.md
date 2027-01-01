@@ -5,8 +5,11 @@ draft: false
 description: "抛弃庞大依赖，用纯 C 打造仅 0.5 MB、支持 120fps HEVC 硬解的跨平台 P2P 远程桌面引擎"
 categories: ["项目案例", "系统与架构"]
 tags: ["hacker-news", "WebRTC", "Tailscale", "HEVC", "C", "Low-Latency", "Remote-Desktop"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "51036693"
   sources: ["Hacker News"]
   region: "global"

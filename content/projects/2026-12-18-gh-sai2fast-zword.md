@@ -5,8 +5,11 @@ draft: false
 description: "用 Rust 构建的极速二进制反编译引擎，原生支持 MCP 协议让 Agent 数秒内透视整机程序与调用链路。"
 categories: ["项目案例", "系统与架构"]
 tags: ["GitHub", "Rust", "MCP", "Reverse Engineering", "Decompiler", "AI Agent", "Systems"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: ["mcp"]
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:sai2fast/zword"
   sources: ["GitHub"]
   region: "global"

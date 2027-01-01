@@ -5,8 +5,11 @@ draft: false
 description: "告别臃肿的 Electron，基于纯 Rust 原生 UI 引擎与 GPU 渲染打造的高性能多路复用终端工作区。"
 categories: ["项目案例", "开发工具与CLI"]
 tags: ["GitHub", "Rust", "Terminal", "GPU Rendering", "Developer Tools", "Systems Programming"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:stencil-hq/tern"
   sources: ["GitHub"]
   region: "global"

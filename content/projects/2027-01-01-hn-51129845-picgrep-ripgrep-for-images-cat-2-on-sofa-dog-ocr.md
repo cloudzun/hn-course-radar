@@ -3,10 +3,13 @@ title: "Picgrep：面向终端与 AI 智能体的图像级 ripgrep"
 date: 2027-01-01T10:41:12+08:00
 draft: false
 description: "使用 Rust 构建的本地离线图像多维检索工具，支持物体数量、空间排布、OCR 文本及 CLIP 语义过滤。"
-categories: ["项目案例", "开发与效率工具"]
+categories: ["项目案例", "Edge全栈微产品"]
 tags: ["hacker-news", "show-hn", "Rust", "CLIP", "MCP", "Computer Vision", "CLI", "AI Agents"]
 collections: ["Edge 全栈微产品"]
 params:
+  capability_flags: ["mcp"]
+  course_fit: 4
+  archived_legacy: false
   item_id: "51129845"
   sources: ["Hacker News"]
   region: "global"

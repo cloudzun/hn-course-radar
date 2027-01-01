@@ -5,8 +5,11 @@ draft: false
 description: "编排 Coding Agent 在真实异构硬件上自动化编写、编译、评测与迭代优化高性能 GPU Kernel 的开源框架"
 categories: ["项目案例", "AI与Agent"]
 tags: ["量子位", "AI Infra", "Coding Agent", "GPU Kernel", "Heterogeneous Computing", "Performance Optimization", "Python", "Hardware Optimization"]
-collections: ["前沿 Agent 范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: ["eval"]
+  course_fit: 2
+  archived_legacy: true
   item_id: "qb:753d01d1"
   sources: ["量子位"]
   region: "cn"

@@ -5,8 +5,11 @@ draft: false
 description: "用 Rust 实现的流式语音操控桌面 Agent，支持在执行任务中途随时打断与修正。"
 categories: ["项目案例", "AI与Agent应用"]
 tags: ["GitHub", "Rust", "Computer Use", "AI Agent", "Local-First", "UI Automation", "Speech Recognition", "Computer Vision"]
-collections: ["Agent/MCP 实战范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:AliSharjeell/BUADive"
   sources: ["GitHub"]
   region: "global"

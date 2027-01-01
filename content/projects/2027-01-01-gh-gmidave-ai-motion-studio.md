@@ -3,10 +3,13 @@ title: "AI Motion Studio: 面向 Coding Agent 的开源动效与 3D 工作室套
 date: 2027-01-01T10:41:12+08:00
 draft: false
 description: "为 Coding Agent 量身打造的 38 项开源动效、3D 与音画管线调度控制面板"
-categories: ["项目案例", "AI与Agent应用"]
+categories: ["项目案例", "AI Coding与Skill工程"]
 tags: ["GitHub", "Coding Agent", "Remotion", "Three.js", "Manim", "MCP", "Motion Graphics", "Python"]
-collections: ["Agent/MCP 实战范式"]
+collections: ["AI Coding 工程实战"]
 params:
+  capability_flags: ["mcp"]
+  course_fit: 4
+  archived_legacy: false
   item_id: "gh:gmidave/ai-motion-studio"
   sources: ["GitHub"]
   region: "global"

@@ -5,8 +5,11 @@ draft: false
 description: "基于 WebAssembly 与真实 Linux 内核，在纯浏览器端零安装运行 LineageOS"
 categories: ["项目案例", "Web交互应用"]
 tags: ["GitHub", "WebAssembly", "Android", "LineageOS", "Linux Kernel", "ARM64", "Emulator", "JavaScript"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:Aditya1404Sal/wasmdroid"
   sources: ["GitHub"]
   region: "global"

@@ -3,10 +3,13 @@ title: "Swarmholler: 离线书籍与学术论文全文检索引擎"
 date: 2026-12-19T09:14:05+08:00
 draft: false
 description: "利用 SQLite FTS5 与 BitTorrent 精准切片实现的完全离线学术书籍索引与按需拉取系统"
-categories: ["项目案例", "数据与仿真"]
+categories: ["项目案例", "Edge全栈微产品"]
 tags: ["hacker-news", "Python", "SQLite", "DuckDB", "BitTorrent", "Information Retrieval", "Open Access"]
-collections: ["创意可视化与仿真"]
+collections: ["Edge 全栈微产品"]
 params:
+  capability_flags: ["eval"]
+  course_fit: 4
+  archived_legacy: false
   item_id: "50954980"
   sources: ["Hacker News"]
   region: "global"

@@ -3,10 +3,13 @@ title: "ACE Music V1 Flash: 本地超实时端到端流式全曲音乐生成系�
 date: 2026-12-18T08:22:48+08:00
 draft: false
 description: "基于循环Transformer与DiT架构，在本地设备实现快于播放速度的全曲流式音乐生成"
-categories: ["项目案例", "创意可视化"]
+categories: ["项目案例", "创意仿真与交互课件"]
 tags: ["GitHub", "Text-to-Music", "DiT", "MLX", "vLLM", "Local AI", "C++", "Python"]
-collections: ["创意可视化与仿真"]
+collections: ["创意仿真与交互课件"]
 params:
+  capability_flags: []
+  course_fit: 5
+  archived_legacy: false
   item_id: "gh:ACE-Music/ACE-Music-V1-Flash"
   sources: ["GitHub"]
   region: "global"

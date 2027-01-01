@@ -3,10 +3,13 @@ title: "Opensky：开源跨平台桌面级 AI 控制 Agent"
 date: 2026-12-17T09:33:33+08:00
 draft: false
 description: "支持语音与文本操控桌面的开源自动化 Agent，兼容云端与本地大模型"
-categories: ["项目案例", "AI与Agent"]
+categories: ["项目案例", "WorkBuddy与办公提效"]
 tags: ["hacker-news", "ai-agent", "electron", "computer-use", "automation", "ollama", "whisper", "JavaScript"]
-collections: ["AI Agent 工程"]
+collections: ["WorkBuddy 办公提效"]
 params:
+  capability_flags: []
+  course_fit: 5
+  archived_legacy: false
   hn_id: 50920909
   hn_url: "https://news.ycombinator.com/item?id=50920909"
   project_url: "https://github.com/saadkamal/opensky"

@@ -5,8 +5,11 @@ draft: false
 description: "首个针对多轮需求增删改场景、自动化评测代码 Agent 构建浏览器 3D 游戏能力的动态基准"
 categories: ["项目案例", "AI与Agent"]
 tags: ["HF Papers", "AgentBench", "CodeGeneration", "GameDev", "LLM", "AutomatedTesting", "Python", "3D Engine"]
-collections: ["前沿 Agent 范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: ["eval"]
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:suyoumo/3DGameAgentBench"
   sources: ["HF Papers"]
   region: "global"

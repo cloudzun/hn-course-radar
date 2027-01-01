@@ -5,8 +5,11 @@ draft: false
 description: "无需 C++ 与 ggml，用纯 Rust 与 CPU/GPU 并行卸载在消费级显卡上榨干超显存 MoE 模型性能"
 categories: ["项目案例", "系统与架构"]
 tags: ["hacker-news", "Rust", "CUDA", "Vulkan", "GGUF", "MoE", "Inference Engine"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "50991550"
   sources: ["Hacker News"]
   region: "global"

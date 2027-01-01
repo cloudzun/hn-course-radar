@@ -3,10 +3,13 @@ title: "代码生成解说视频：纯前端零成本复刻百大爆款 YouTube 
 date: 2026-12-18T08:22:48+08:00
 draft: false
 description: "告别视频生成模型的文字乱码与高昂抽卡成本，基于纯 Three.js 与 Canvas 确定性渲染 1080p 动态解说视频。"
-categories: ["项目案例", "创意可视化"]
+categories: ["项目案例", "创意仿真与交互课件"]
 tags: ["GitHub", "Three.js", "Canvas", "Claude Code", "Agent Skill", "Data Visualization", "Generative Code", "HTML"]
-collections: ["创意可视化与仿真"]
+collections: ["创意仿真与交互课件"]
 params:
+  capability_flags: ["skill"]
+  course_fit: 5
+  archived_legacy: false
   item_id: "gh:doorlessai/explainer-video"
   sources: ["GitHub"]
   region: "global"

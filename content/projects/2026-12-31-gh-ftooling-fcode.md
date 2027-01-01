@@ -5,8 +5,11 @@ draft: false
 description: "集成 CLI、Ratatui 终端 UI、Tauri v2 桌面端及操作系统沙盒的全功能 Rust 编码智能体运行底座"
 categories: ["项目案例", "AI与Agent应用"]
 tags: ["GitHub", "Rust", "CodingAgent", "MCP", "Tauri", "Ratatui", "Sandbox", "TUI"]
-collections: ["Agent/MCP 实战范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: ["mcp", "eval"]
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:ftooling/fcode"
   sources: ["GitHub"]
   region: "global"

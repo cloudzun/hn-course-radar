@@ -5,8 +5,11 @@ draft: false
 description: "将ARC抽象推理带入具身三维世界，测试多模态Agent从模糊指令到物理交互的执行力"
 categories: ["项目案例", "数据与仿真"]
 tags: ["HF Papers", "Embodied AI", "3D Simulation", "ARC-AGI", "Robotics", "Multimodal Agent", "Physics Engine", "Python"]
-collections: ["创意可视化与仿真"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: ["eval"]
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:Tulirous/ARC-AGI-3D"
   sources: ["HF Papers"]
   region: "global"

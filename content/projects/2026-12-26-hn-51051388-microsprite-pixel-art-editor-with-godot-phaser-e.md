@@ -3,10 +3,13 @@ title: "Microsprite: 结合 MCP 协议的浏览器像素动画编辑器"
 date: 2026-12-26T10:16:50+08:00
 draft: false
 description: "免安装的现代 Web 像素画创作工具，原生支持洋葱皮动画与 MCP 驱动的 AI 协作绘制"
-categories: ["项目案例", "创意可视化"]
+categories: ["项目案例", "创意仿真与交互课件"]
 tags: ["hacker-news", "show-hn", "Canvas", "MCP", "PixelArt", "GameDev", "Phaser", "Agent"]
-collections: ["创意可视化与仿真"]
+collections: ["创意仿真与交互课件"]
 params:
+  capability_flags: ["mcp"]
+  course_fit: 4
+  archived_legacy: false
   item_id: "51051388"
   sources: ["Hacker News"]
   region: "global"

@@ -5,8 +5,11 @@ draft: false
 description: "让智能体编写可执行代码构建世界，并通过自监督闭环迭代训练专属视频扩散渲染器"
 categories: ["项目案例", "AI与Agent"]
 tags: ["HF Papers", "World Models", "AI Agent", "Diffusion Model", "LoRA", "Code Generation", "Computer Vision", "Python"]
-collections: ["前沿 Agent 范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:NoizAI/AuraWorld"
   sources: ["HF Papers"]
   region: "global"

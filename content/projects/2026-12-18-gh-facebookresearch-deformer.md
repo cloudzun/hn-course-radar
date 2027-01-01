@@ -5,8 +5,11 @@ draft: false
 description: "Meta 开源的潜空间音乐源分离模型，将立体声混音精准解构为吉他、管乐等12轨独立乐器分轨"
 categories: ["项目案例", "创意可视化"]
 tags: ["HF Papers", "PyTorch", "Music Separation", "Audio Deep Learning", "Latent Model", "Source Separation", "Latent-Based Audio", "Music Source Separation"]
-collections: ["创意可视化与仿真"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:facebookresearch/DeFormer"
   sources: ["HF Papers"]
   region: "global"

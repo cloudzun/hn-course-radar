@@ -5,8 +5,11 @@ draft: false
 description: "Meta 开源的下一代 SOTA 音乐分轨模型，在盲听评测中人声分离保真度比肩原始多轨母带"
 categories: ["项目案例", "AI与Agent"]
 tags: ["hacker-news", "show-hn", "Audio Processing", "Source Separation", "PyTorch", "Music AI", "Open Source", "Meta AI"]
-collections: ["创意可视化与仿真"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: ["eval"]
+  course_fit: 2
+  archived_legacy: true
   item_id: "51094636"
   sources: ["Hacker News"]
   region: "global"

@@ -7,6 +7,9 @@ categories: ["项目案例", "Edge全栈微产品"]
 tags: ["GitHub", "Cloudflare Workers", "Serverless", "WARP", "Edge Computing", "JavaScript", "YAML"]
 collections: ["Edge 全栈微产品"]
 params:
+  capability_flags: ["cf-edge"]
+  course_fit: 5
+  archived_legacy: false
   item_id: "gh:CMToolbox/WARP.yaml"
   sources: ["GitHub"]
   region: "global"

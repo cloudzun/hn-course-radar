@@ -5,8 +5,11 @@ draft: false
 description: "单主干原生生成 90 秒 2K 超长视频的全模态扩散与编辑系统"
 categories: ["项目案例", "创意可视化"]
 tags: ["HF Papers", "PixVerse", "Video Diffusion", "Sparse Attention", "MoE", "NVFP4", "PyTorch", "Omni-Modal Backbone"]
-collections: ["创意可视化与仿真"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:DAGroup-PKU/PixVerse-Omni"
   sources: ["HF Papers"]
   region: "global"

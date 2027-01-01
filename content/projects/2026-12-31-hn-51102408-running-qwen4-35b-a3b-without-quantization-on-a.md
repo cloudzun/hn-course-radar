@@ -5,8 +5,11 @@ draft: false
 description: "利用 Huffman 熵编码实现 33% 无损显存压缩，在消费级轻薄本上实现超高吞吐的 BF16 LLM 推理。"
 categories: ["项目案例", "系统与架构"]
 tags: ["hacker-news", "show-hn", "Rust", "CUDA", "Huffman Coding", "LLM Inference", "BF16", "Lossless Compression"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "51102408"
   sources: ["Hacker News"]
   region: "global"

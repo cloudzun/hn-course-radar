@@ -3,10 +3,13 @@ title: "wobble-fx：基于 Three.js 的游戏特效交互式解构实验室"
 date: 2026-12-31T14:53:55+08:00
 draft: false
 description: "用可交互的 WebGL 场景与着色器，一步步拆解逼真水体、烟花与雪地轨迹等高阶游戏特效。"
-categories: ["项目案例", "微缩仿真与可视化"]
+categories: ["项目案例", "创意仿真与交互课件"]
 tags: ["GitHub", "Three.js", "WebGL", "Shader", "GLSL", "GameFX", "CreativeCoding", "JavaScript"]
-collections: ["创意仿真与可视化"]
+collections: ["创意仿真与交互课件"]
 params:
+  capability_flags: []
+  course_fit: 5
+  archived_legacy: false
   item_id: "gh:dxu/wobble-fx"
   sources: ["GitHub"]
   region: "global"

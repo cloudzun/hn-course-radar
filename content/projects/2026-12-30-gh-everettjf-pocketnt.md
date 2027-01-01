@@ -5,8 +5,11 @@ draft: false
 description: "通过用户态 NT 内核实现系统调用拦截与映射，让 ARM64/x64 Windows 应用在 Android 上免虚拟机原生运行。"
 categories: ["项目案例", "系统与架构"]
 tags: ["GitHub", "C++", "NT-Kernel", "ARM64", "Android", "Vulkan", "System-Architecture"]
-collections: ["硬核系统与编译器"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:everettjf/PocketNT"
   sources: ["GitHub"]
   region: "global"

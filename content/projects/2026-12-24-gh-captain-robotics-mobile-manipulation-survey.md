@@ -5,8 +5,11 @@ draft: false
 description: "解构轮式与足式机器人全身协同控制，重塑 PAC 规划-执行-控制分工架构"
 categories: ["项目案例", "数据与仿真"]
 tags: ["HF Papers", "Mobile Manipulation", "Whole-Body Control", "Robotics", "Embodied AI", "Simulation", "Control Theory"]
-collections: ["前沿 Agent 范式"]
+collections: ["历史极客归档"]
 params:
+  capability_flags: []
+  course_fit: 2
+  archived_legacy: true
   item_id: "gh:captain-robotics/mobile-manipulation-survey"
   sources: ["HF Papers"]
   region: "global"
