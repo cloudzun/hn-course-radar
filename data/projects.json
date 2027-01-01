@@ -56,6 +56,66 @@
     ]
   },
   {
+    "item_id": "gh:gogoymh/ontology-anything",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-gh-gogoymh-ontology-anything",
+    "permalink": "/projects/2027-01-01-gh-gogoymh-ontology-anything/",
+    "title": "gogoymh/ontology-anything — Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-groun",
+    "title_cn": "Ontology Anything：多模态本体提取与可追溯知识图谱微服务",
+    "one_liner": "基于 Rust 的高性能无状态多模态本体提取引擎，将任意文本、影音与文档沉淀为具备源事实追溯的知识图谱与 MCP 协议资产。",
+    "category": "FDE与企业交付",
+    "collection": "FDE 企业智能体交付",
+    "archetype": "企业本体与知识图谱引擎",
+    "course_fit": 5,
+    "course_anchor": "FDE Ch12 真 HITL 中断恢复与评测沙盒",
+    "capability_flags": [
+      "mcp"
+    ],
+    "og_image": "",
+    "archived_legacy": false,
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "2-4 小时",
+    "tech_stack": [
+      "Rust",
+      "gRPC",
+      "HTTP",
+      "MCP",
+      "LLM",
+      "JSON-LD"
+    ],
+    "tags": [
+      "KnowledgeGraph",
+      "MCP",
+      "Rust",
+      "EntityExtraction",
+      "InformationExtraction",
+      "JSON-LD"
+    ],
+    "remix_ideas": [
+      "企业合规审查图谱：基于审计底稿与合同 PDF 自动构建具备行级证据链的可解释合规审查 Agent",
+      "软件工程架构资产地图：通过解析 Git 提交日志、代码与架构文档，沉淀微服务调用依赖的 GraphML 并导入 Neo4j",
+      "基于 Cloudflare D1 的轻量个人第二大脑：通过 MCP 读取碎片化便签并自动化生成可视化双链实体卡片"
+    ],
+    "learning_outcomes": [
+      "掌握将多模态数据转化为结构化本体与强事实溯源图谱的工程方法",
+      "理解如何利用 Rust 高性能引擎与 MCP 协议低延迟赋能 Agent 上下文检索",
+      "掌握企业非结构化数据抽取中的幻觉校验、PII 脱敏与离线确定性降级设计"
+    ],
+    "hn_score": 1989,
+    "hn_comments": 4,
+    "hn_url": null,
+    "project_url": "https://github.com/gogoymh/ontology-anything",
+    "github_repo": "gogoymh/ontology-anything",
+    "github_stars": 1989
+  },
+  {
     "item_id": "gh:AgentlyLabs/OpenFactory",
     "sources": [
       "GitHub"
@@ -164,6 +224,62 @@
     "capability_flags": []
   },
   {
+    "item_id": "gh:adaptyteam/paywall-expert",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-gh-adaptyteam-paywall-expert",
+    "permalink": "/projects/2027-01-01-gh-adaptyteam-paywall-expert/",
+    "title": "adaptyteam/paywall-expert — Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the mon",
+    "title_cn": "Adapty Paywall Expert：基于硬核脚本计算与规则门禁的付费墙定价决策 Skill",
+    "one_liner": "为 Claude Code 打造的订阅付费墙决策 Skill，以确定性数学脚本驱动上线、暂停或回滚判断。",
+    "category": "AI Coding与Skill工程",
+    "collection": "AI Coding 工程实战",
+    "archetype": "业务决策类 Claude Code Skill",
+    "course_fit": 5,
+    "course_anchor": "AI Coding 阶段二 SPEC + 质量门禁",
+    "capability_flags": [
+      "skill"
+    ],
+    "og_image": "",
+    "archived_legacy": false,
+    "cool_factor": 4,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "2-4 小时",
+    "tech_stack": [
+      "Python",
+      "Claude Code",
+      "AI Skills"
+    ],
+    "tags": [
+      "Claude Code",
+      "AI Skills",
+      "Pricing Strategy",
+      "Python",
+      "Prompt Engineering"
+    ],
+    "remix_ideas": [
+      "本土化应用商店适配器：引入微信小程序与国内 Android 渠道扣点率与开票成本参数模型。",
+      "付费墙视觉合规审查器：结合多模态模型批量审计付费页面截图，识别误导扣费与违规文案风险。",
+      "实时投放 ROI 联动熔断助手：打通广告消耗 API，当 A/B 测试变现不及预期自动触发报警与流量回滚。"
+    ],
+    "learning_outcomes": [
+      "掌握将确定性数学脚本与大模型 Skill 架构解耦调用的工程范式",
+      "学会设计防幻觉的量化决策门禁（以每用户净收益胜出而非单一转化率）",
+      "理解如何通过 rules.md 规范领域专家系统与自定义业务准则"
+    ],
+    "hn_score": 1286,
+    "hn_comments": 2,
+    "hn_url": null,
+    "project_url": "https://github.com/adaptyteam/paywall-expert",
+    "github_repo": "adaptyteam/paywall-expert",
+    "github_stars": 1286
+  },
+  {
     "item_id": "gh:realMatthewhsu/folkbench-mcp",
     "sources": [
       "GitHub"
@@ -220,6 +336,60 @@
       "mcp",
       "eval"
     ]
+  },
+  {
+    "item_id": "hf:harness-hub/harness-leaderboard",
+    "sources": [
+      "HF Spaces"
+    ],
+    "region": "global",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-hf-harness-hub-harness-leaderboard",
+    "permalink": "/projects/2027-01-01-hf-harness-hub-harness-leaderboard/",
+    "title": "harness-hub/harness-leaderboard (Hugging Face docker)",
+    "title_cn": "代码智能体 Harness 基准评测看板",
+    "one_liner": "统一基准下横评主流 Coding Agent 运行框架与模型的效能评测看板",
+    "category": "FDE与企业交付",
+    "collection": "FDE 企业智能体交付",
+    "archetype": "Coding-Agent Harness Evaluation Leaderboard",
+    "course_fit": 5,
+    "course_anchor": "FDE Ch12 真 HITL 中断恢复与评测沙盒",
+    "capability_flags": [],
+    "og_image": "",
+    "archived_legacy": false,
+    "cool_factor": 4,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "Python",
+      "Docker",
+      "Hugging Face Spaces"
+    ],
+    "tags": [
+      "FDE",
+      "Agent评测",
+      "Docker",
+      "Harness",
+      "AI-Coding"
+    ],
+    "remix_ideas": [
+      "构建适配国内企业内网与私有化模型的 Harness 选型沙盘，加入国产模型专属评测维度",
+      "扩展出低代码评测工作流，自动在 GitHub Actions 中抓取 PR 并在多个 Harness 之间跑对比验证",
+      "打造基于 MCP 协议的动态 Harness 性能采集器，实时上报编码智能体运行中的断言失败率"
+    ],
+    "learning_outcomes": [
+      "掌握控制变量评测 Coding Agent Harness 框架与模型的科学方法论",
+      "学会基于 Harbor 与 Docker 沙盒搭建企业级基准自动化测试流水线",
+      "理解不同智能体交互协议（Tool Calling / CLI / SDK）在执行真实任务时的效能边界与损耗"
+    ],
+    "hn_score": 1204,
+    "hn_comments": 0,
+    "hn_url": null,
+    "project_url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+    "github_repo": null,
+    "github_stars": null
   },
   {
     "item_id": "gh:corpdock-ai/corpdock",
@@ -280,6 +450,64 @@
     ]
   },
   {
+    "item_id": "gh:spytensor/muster",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-gh-spytensor-muster",
+    "permalink": "/projects/2027-01-01-gh-spytensor-muster/",
+    "title": "spytensor/muster — Open-source alternative to Tencent WorkBuddy and Microsoft Agent 365. An enterprise agent ",
+    "title_cn": "Muster 点兵：企业级 Agent 治理管控台与办公工作空间",
+    "one_liner": "对标腾讯 WorkBuddy 与微软 Agent 365 的开源企业级 AI 智能体治理与协同平台",
+    "category": "WorkBuddy与办公提效",
+    "collection": "WorkBuddy 办公提效",
+    "archetype": "开源企业级 Agent Workspace 控平面",
+    "course_fit": 5,
+    "course_anchor": "WorkBuddy Track C / 选修 E2 三单对账 Skill",
+    "capability_flags": [],
+    "og_image": "",
+    "archived_legacy": false,
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "TypeScript",
+      "OpenClaw",
+      "Feishu",
+      "WeCom",
+      "DingTalk"
+    ],
+    "tags": [
+      "Agent治理",
+      "WorkBuddy",
+      "ControlPlane",
+      "HITL审批",
+      "飞书企微钉钉",
+      "OpenClaw"
+    ],
+    "remix_ideas": [
+      "基于飞书卡片构建互动式 HITL 中断确认节点，将网关审批直接推送至审批人移动端一键授权",
+      "为财务/法务等严控场景定制基于 D1 审计日志的合规追溯与成本消耗看板",
+      "结合本地轻量大模型与本地沙盒容器，打造零外网穿透的离线金融级安全办公 Agent 体验舱"
+    ],
+    "learning_outcomes": [
+      "掌握对标微软 Agent 365 的企业级 Agent 控制平面（Control Plane）架构设计与权限治理模型",
+      "掌握基于策略网关（Policy Gateway）实现运行时 Tool Call 拦截、HITL 人工审批与沙盒隔离的落地方案",
+      "学会统一集成钉钉、企业微信、飞书三大主流协同办公平台的组织架构与免密鉴权流程",
+      "理解企业级智能体不可篡改审计日志与全链路 Trace 的安全合规标准"
+    ],
+    "hn_score": 823,
+    "hn_comments": 0,
+    "hn_url": null,
+    "project_url": "https://github.com/spytensor/muster",
+    "github_repo": "spytensor/muster",
+    "github_stars": 823
+  },
+  {
     "item_id": "gh:gmidave/ai-motion-studio",
     "sources": [
       "GitHub"
@@ -335,6 +563,64 @@
     "capability_flags": [
       "mcp"
     ]
+  },
+  {
+    "item_id": "gh:HarukiExplorer/TsubuNova",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-gh-harukiexplorer-tsubunova",
+    "permalink": "/projects/2027-01-01-gh-harukiexplorer-tsubunova/",
+    "title": "HarukiExplorer/TsubuNova — An open-source 3D VFX editor that runs offline in your browser. Combine particles and shad",
+    "title_cn": "TsubuNova: 离线浏览器3D特效编辑器与MCP智能体集成",
+    "one_liner": "支持离线运行的浏览器端 3D 粒子与着色器特效编辑器，打通 MCP 协议实现 AI 生成与导出。",
+    "category": "创意仿真与交互课件",
+    "collection": "创意仿真与交互课件",
+    "archetype": "Browser-based 3D VFX Editor & MCP",
+    "course_fit": 4,
+    "course_anchor": "创意仿真与交互课件（数字孪生选修）",
+    "capability_flags": [
+      "mcp"
+    ],
+    "og_image": "",
+    "archived_legacy": false,
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "2-4 小时",
+    "tech_stack": [
+      "JavaScript",
+      "MCP",
+      "Shaders",
+      "Particles"
+    ],
+    "tags": [
+      "VFX",
+      "WebGL",
+      "MCP",
+      "ParticleSystem",
+      "Shader",
+      "GameDev"
+    ],
+    "remix_ideas": [
+      "为游戏运营课开发一个 'AI 一键生成技能击打序列帧' 的 Web 演示台，通过 MCP 指令实时驱动特效形态并下载 Unity 预制体。",
+      "基于 Cloudflare Workers KV 搭建轻量级特效预设共享广场，支持创作者一键生成分享短链与嵌入式 iframe 预览卡片。",
+      "结合 Web Audio API 与特效时间轴，实现根据粒子碰撞阶段自动合成 8-bit 复古游戏音效的音画同步工作流。"
+    ],
+    "learning_outcomes": [
+      "掌握 WebGL 2 粒子系统与着色器（Shader）在浏览器环境下的离线渲染原理",
+      "掌握 Model Context Protocol (MCP) 在图形生成与无头渲染场景下的工具绑定与 Agent 编排实战",
+      "学会透明 PNG 序列图集（Flipbooks）的自动化导出以及面向 Unity/Godot 引擎的资产互通规范"
+    ],
+    "hn_score": 540,
+    "hn_comments": 1,
+    "hn_url": null,
+    "project_url": "https://github.com/HarukiExplorer/TsubuNova",
+    "github_repo": "HarukiExplorer/TsubuNova",
+    "github_stars": 540
   },
   {
     "item_id": "gh:priyankavergadia/fde-cookbook",
@@ -445,6 +731,65 @@
     "capability_flags": [
       "skill"
     ]
+  },
+  {
+    "item_id": "gh:KinGao294/voicedive",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-01",
+    "slug": "2027-01-01-gh-kingao294-voicedive",
+    "permalink": "/projects/2027-01-01-gh-kingao294-voicedive/",
+    "title": "KinGao294/voicedive — 🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pr",
+    "title_cn": "VoiceDive：轻量级纯 Swift 语音驱动桌面自动化智能体",
+    "one_liner": "基于纯 Swift 与原生无障碍 API，无需高昂订阅实现低延迟语音驱动 Mac 软件与 AI Agent。",
+    "category": "WorkBuddy与办公提效",
+    "collection": "WorkBuddy 办公提效",
+    "archetype": "macOS 语音操控所有 AI Agent 工具",
+    "course_fit": 5,
+    "course_anchor": "WorkBuddy Track C / 选修 E2 桌面自动化与语音交互 Skill",
+    "capability_flags": [
+      "skill"
+    ],
+    "og_image": "",
+    "archived_legacy": false,
+    "cool_factor": 5,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "2-4 小时",
+    "tech_stack": [
+      "Swift",
+      "macOS Accessibility",
+      "OpenRouter",
+      "Claude Code",
+      "Cursor"
+    ],
+    "tags": [
+      "Swift",
+      "macOS",
+      "Accessibility",
+      "Computer-Use",
+      "VoiceAgent",
+      "WorkBuddy"
+    ],
+    "remix_ideas": [
+      "在飞书与企业微信中挂载 HITL 确认卡片，当 VoiceDive 触发高风险操作时转入移动端一键授权审批",
+      "结合 Cursor / Claude Code CLI，开发专用于编程结对的免打字语音交互 Skill，仅凭口述完成 Git 操作与代码重构测试",
+      "基于 Cloudflare Workers 扩展多设备控制路由，实现用手机语音直接广播并编排多台 Mac 运行自动化测试"
+    ],
+    "learning_outcomes": [
+      "掌握 macOS Accessibility API 在 AI Agent 中的驱动原理与权限机制",
+      "学会用纯 Swift 接入大模型 API 并实现低延迟 TTS 与记忆增强交互闭环",
+      "理解桌面控制场景下的 PII/DLP 数据防泄露与 HITL 人机协同安全门禁设计"
+    ],
+    "hn_score": 318,
+    "hn_comments": 0,
+    "hn_url": null,
+    "project_url": "https://github.com/KinGao294/voicedive",
+    "github_repo": "KinGao294/voicedive",
+    "github_stars": 318
   },
   {
     "item_id": "gh:Ade-Adeleke/judge-checker",

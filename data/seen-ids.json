@@ -862,1320 +862,416 @@
     },
     "url:https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd": {
       "date": "2026-12-17"
+    },
+    "gh:gogoymh/ontology-anything": {
+      "date": "2027-01-01",
+      "url": "https://github.com/gogoymh/ontology-anything"
+    },
+    "repo:gogoymh/ontology-anything": {
+      "date": "2027-01-01"
+    },
+    "url:https://github.com/gogoymh/ontology-anything": {
+      "date": "2027-01-01"
+    },
+    "gh:adaptyteam/paywall-expert": {
+      "date": "2027-01-01",
+      "url": "https://github.com/adaptyteam/paywall-expert"
+    },
+    "repo:adaptyteam/paywall-expert": {
+      "date": "2027-01-01"
+    },
+    "url:https://github.com/adaptyteam/paywall-expert": {
+      "date": "2027-01-01"
+    },
+    "hf:harness-hub/harness-leaderboard": {
+      "date": "2027-01-01",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+    },
+    "url:https://huggingface.co/spaces/harness-hub/harness-leaderboard": {
+      "date": "2027-01-01"
+    },
+    "gh:spytensor/muster": {
+      "date": "2027-01-01",
+      "url": "https://github.com/spytensor/muster"
+    },
+    "repo:spytensor/muster": {
+      "date": "2027-01-01"
+    },
+    "url:https://github.com/spytensor/muster": {
+      "date": "2027-01-01"
+    },
+    "gh:HarukiExplorer/TsubuNova": {
+      "date": "2027-01-01",
+      "url": "https://github.com/HarukiExplorer/TsubuNova"
+    },
+    "repo:harukiexplorer/tsubunova": {
+      "date": "2027-01-01"
+    },
+    "url:https://github.com/HarukiExplorer/TsubuNova": {
+      "date": "2027-01-01"
+    },
+    "gh:KinGao294/voicedive": {
+      "date": "2027-01-01",
+      "url": "https://github.com/KinGao294/voicedive"
+    },
+    "repo:kingao294/voicedive": {
+      "date": "2027-01-01"
+    },
+    "url:https://github.com/KinGao294/voicedive": {
+      "date": "2027-01-01"
+    },
+    "repo:harness-hub/harness-leaderboard": {
+      "date": "2027-01-01"
     }
   },
   "scanned": {
-    "50905886": {
-      "date": "2026-12-17",
-      "policy_version": "legacy-v2"
-    },
-    "50906026": {
-      "date": "2026-12-17",
-      "policy_version": "legacy-v2"
-    },
-    "50918178": {
-      "date": "2026-12-20",
-      "policy_version": "legacy-v2",
-      "url": "https://straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html"
-    },
-    "50927560": {
-      "date": "2026-12-17",
-      "policy_version": "legacy-v2"
-    },
-    "50936130": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "50939404": {
-      "date": "2026-12-21",
-      "policy_version": "legacy-v2",
-      "url": "https://mightycamera.com/pro"
-    },
-    "50941287": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "50944081": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/FedNazar/KittenRed"
-    },
-    "50948678": {
-      "date": "2026-12-19",
-      "policy_version": "legacy-v2",
-      "url": "https://fredrin.com/"
-    },
-    "50951802": {
-      "date": "2026-12-19",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959"
-    },
-    "50952125": {
-      "date": "2026-12-21",
-      "policy_version": "legacy-v2",
-      "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html"
-    },
-    "50952429": {
-      "date": "2026-12-20",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/drcode/lisperati-1000-diy"
-    },
-    "50957838": {
-      "date": "2026-12-20",
-      "policy_version": "legacy-v2",
-      "url": "https://news.ycombinator.com/item?id=50957838"
-    },
-    "50962553": {
-      "date": "2026-12-20",
-      "policy_version": "legacy-v2",
-      "url": "https://mlnews.fyi/"
-    },
-    "50964416": {
-      "date": "2026-12-21",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/ktataa/patchbay"
-    },
-    "50966598": {
-      "date": "2026-12-20",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/the-shop/mitnc"
-    },
-    "50972864": {
-      "date": "2026-12-21",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/gianklug/esp-dect"
-    },
-    "50976255": {
-      "date": "2026-12-21",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/LEXUGE/robotic"
-    },
-    "50977377": {
-      "date": "2026-12-21",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/hitxueliang/cancel-without-pain"
-    },
-    "50983680": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2",
-      "url": "https://abixb.github.io/hindsight"
-    },
-    "50987780": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2",
-      "url": "https://sparcero.com/apis/eu-uk-exchanges"
-    },
-    "50992330": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer"
-    },
-    "50997088": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2",
-      "url": "https://jonat.li/writing/share-your-traces"
-    },
-    "50999318": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/apple/container"
-    },
-    "51001491": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/day50-dev/unrefuse"
-    },
-    "51003559": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2",
-      "url": "https://news.ycombinator.com/item?id=51003559"
-    },
-    "51008513": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2",
-      "url": "https://random.earth/"
-    },
-    "51008514": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2",
-      "url": "https://semblense.ricobeck.de/"
-    },
-    "51010356": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2",
-      "url": "https://designshippers.com/apple"
-    },
-    "51011192": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/manurueda/dardo"
-    },
-    "51020168": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2",
-      "url": "https://pzlgames.com/games/rarewords"
-    },
-    "51021826": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2",
-      "url": "https://karimmaassen.com/cubicles"
-    },
-    "51023882": {
-      "date": "2026-12-28",
-      "policy_version": "legacy-v2",
-      "url": "https://youtube.com/watch?v=C0heNYbhG3s"
-    },
-    "51026332": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2",
-      "url": "https://adriankrebs.ch/hn-lab-sentiment"
-    },
-    "51027595": {
-      "date": "2026-12-25",
-      "policy_version": "legacy-v2",
-      "url": "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
-    },
-    "51028540": {
-      "date": "2026-12-25",
-      "policy_version": "legacy-v2",
-      "url": "https://adam.am/saysans"
-    },
-    "51034656": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2",
-      "url": "https://wikimile.com/"
-    },
-    "51035998": {
-      "date": "2026-12-25",
-      "policy_version": "legacy-v2",
-      "url": "https://mackgrenfell.com/berlin-wall"
-    },
-    "51048456": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2",
-      "url": "https://pixelart.studio/"
-    },
-    "51049676": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/cl3m/swift-native"
-    },
-    "51051252": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2",
-      "url": "https://rejigged.app/"
-    },
-    "51051509": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/ErikHellman/kiri"
-    },
-    "51051890": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/italianconcerto/roguelm"
-    },
-    "51052051": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2",
-      "url": "https://freenet.org/about/news/freenet-1-0"
-    },
-    "51055323": {
-      "date": "2026-12-29",
-      "policy_version": "legacy-v2",
-      "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones"
-    },
-    "51061284": {
-      "date": "2026-12-27",
-      "policy_version": "legacy-v2",
-      "url": "https://last-page-game.vercel.app/"
-    },
-    "51073734": {
-      "date": "2026-12-28",
-      "policy_version": "legacy-v2",
-      "url": "https://tinyapps.org/"
-    },
-    "51079151": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/kklemon/gpucc"
-    },
-    "51093827": {
-      "date": "2026-12-29",
-      "policy_version": "legacy-v2",
-      "url": "https://yacht-simulator.up.railway.app/"
-    },
-    "51093851": {
-      "date": "2026-12-29",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check"
-    },
-    "51098368": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2",
-      "url": "https://buildwithchorus.com/review"
-    },
-    "51099219": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2",
-      "url": "https://melb.now/"
-    },
     "51102057": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2",
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
       "url": "https://starposure.com/"
     },
-    "51102137": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/colombo-77/trapman"
-    },
-    "51102377": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/constantterm/gln"
-    },
-    "51104864": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2",
-      "url": "https://john-leitch.github.io/win31.html"
-    },
     "51115721": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2",
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
       "url": "https://trexgamestudio.com/games/immortal-rex-chess"
     },
     "51119028": {
       "date": "2027-01-01",
-      "policy_version": "legacy-v2",
+      "policy_version": "v3-course-tracks",
       "url": "https://github.com/pgmesa/raxis"
-    },
-    "51120843": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/xraymemory/shrooms.md"
     },
     "51121230": {
       "date": "2027-01-01",
-      "policy_version": "legacy-v2",
+      "policy_version": "v3-course-tracks",
       "url": "https://github.com/eisbaw/rustc-brr"
     },
     "51134890": {
       "date": "2027-01-01",
-      "policy_version": "legacy-v2",
+      "policy_version": "v3-course-tracks",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
-    },
-    "gh:walidboulanouar/freefall": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/walidboulanouar/freefall"
-    },
-    "url:https://github.com/walidboulanouar/freefall": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "gh:lymvista/DeskDive": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/lymvista/DeskDive"
-    },
-    "url:https://github.com/lymvista/DeskDive": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "gh:future-agi/omega": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/future-agi/omega"
-    },
-    "url:https://github.com/future-agi/omega": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "gh:mikutyan4/P-Accept": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/mikutyan4/P-Accept"
-    },
-    "url:https://github.com/mikutyan4/P-Accept": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "gh:QwinkleTee/fastsh": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/QwinkleTee/fastsh"
-    },
-    "url:https://github.com/QwinkleTee/fastsh": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "gh:gogoymh/ontology-anything": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/gogoymh/ontology-anything"
-    },
-    "url:https://github.com/gogoymh/ontology-anything": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "gh:Covex-Code/covex-neuron": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/Covex-Code/covex-neuron"
-    },
-    "url:https://github.com/Covex-Code/covex-neuron": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "gh:anomalyco/blood": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/anomalyco/blood"
-    },
-    "url:https://github.com/anomalyco/blood": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "gh:erkamyaman/sleepytoken": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/erkamyaman/sleepytoken"
-    },
-    "url:https://github.com/erkamyaman/sleepytoken": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "hf:harness-hub/harness-leaderboard": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
-    },
-    "url:https://huggingface.co/spaces/harness-hub/harness-leaderboard": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "hf:hugging-apps/bfs-best-face-swap": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap"
-    },
-    "url:https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "hf:MiniMaxAI/minimax-h3-image": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
-    },
-    "url:https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "hf:Lakonik/pi-H3": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://huggingface.co/spaces/Lakonik/pi-H3"
-    },
-    "url:https://huggingface.co/spaces/Lakonik/pi-H3": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "hf:ACE-Music/ACE-Music-V1-Flash": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
-    },
-    "url:https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "lb:w4kxiz": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://quin.fyi/posts/how-winhelp-files-work.html"
-    },
-    "url:https://quin.fyi/posts/how-winhelp-files-work.html": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "lb:nn74rz": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://lyra-website.avrame.workers.dev/blog/termina"
-    },
-    "url:https://lyra-website.avrame.workers.dev/blog/termina": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "lb:exmgsj": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://aoeu.us/advent-of-kludge"
-    },
-    "url:https://aoeu.us/advent-of-kludge": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "qb:20a6bcfd": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://qbitai.com/2026/12/517821.html"
-    },
-    "url:https://qbitai.com/2026/12/517821.html": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "gh:choiszt/context-for-vla": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/choiszt/context-for-vla"
-    },
-    "url:https://github.com/choiszt/context-for-vla": {
-      "date": "2026-12-18",
-      "policy_version": "legacy-v2"
-    },
-    "gh:nexu-io/opentv": {
-      "date": "2026-12-19",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/nexu-io/opentv"
-    },
-    "url:https://github.com/nexu-io/opentv": {
-      "date": "2026-12-19",
-      "policy_version": "legacy-v2"
-    },
-    "gh:lab260ai/AASIST4": {
-      "date": "2026-12-19",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/lab260ai/AASIST4"
-    },
-    "url:https://github.com/lab260ai/AASIST4": {
-      "date": "2026-12-19",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959": {
-      "date": "2026-12-19",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://fredrin.com/": {
-      "date": "2026-12-19",
-      "policy_version": "legacy-v2"
-    },
-    "gh:Visionary-Laboratory/SceneCompiler": {
-      "date": "2026-12-19",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/Visionary-Laboratory/SceneCompiler"
-    },
-    "url:https://github.com/Visionary-Laboratory/SceneCompiler": {
-      "date": "2026-12-19",
-      "policy_version": "legacy-v2"
-    },
-    "gh:IsraelBenDavid/StereoGraft": {
-      "date": "2026-12-19",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/IsraelBenDavid/StereoGraft"
-    },
-    "url:https://github.com/IsraelBenDavid/StereoGraft": {
-      "date": "2026-12-19",
-      "policy_version": "legacy-v2"
-    },
-    "gh:Lydia-yang/ActAlign": {
-      "date": "2026-12-19",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/Lydia-yang/ActAlign"
-    },
-    "url:https://github.com/Lydia-yang/ActAlign": {
-      "date": "2026-12-19",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/the-shop/mitnc": {
-      "date": "2026-12-20",
-      "policy_version": "legacy-v2"
-    },
-    "gh:anomalyco/baku": {
-      "date": "2026-12-20",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/anomalyco/baku"
-    },
-    "url:https://github.com/anomalyco/baku": {
-      "date": "2026-12-20",
-      "policy_version": "legacy-v2"
-    },
-    "gh:O2eg/prompt-and-agent-engineering": {
-      "date": "2026-12-20",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/O2eg/prompt-and-agent-engineering"
-    },
-    "url:https://github.com/O2eg/prompt-and-agent-engineering": {
-      "date": "2026-12-20",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://mlnews.fyi/": {
-      "date": "2026-12-20",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://news.ycombinator.com/item?id=50957838": {
-      "date": "2026-12-20",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html": {
-      "date": "2026-12-20",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/drcode/lisperati-1000-diy": {
-      "date": "2026-12-20",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/LEXUGE/robotic": {
-      "date": "2026-12-21",
-      "policy_version": "legacy-v2"
-    },
-    "gh:rustyardorg/rustyard": {
-      "date": "2026-12-21",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/rustyardorg/rustyard"
-    },
-    "url:https://github.com/rustyardorg/rustyard": {
-      "date": "2026-12-21",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://mightycamera.com/pro": {
-      "date": "2026-12-21",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/gianklug/esp-dect": {
-      "date": "2026-12-21",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/hitxueliang/cancel-without-pain": {
-      "date": "2026-12-21",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html": {
-      "date": "2026-12-21",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/ktataa/patchbay": {
-      "date": "2026-12-21",
-      "policy_version": "legacy-v2"
-    },
-    "hf:Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora": {
-      "date": "2026-12-21",
-      "policy_version": "legacy-v2",
-      "url": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora"
-    },
-    "url:https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora": {
-      "date": "2026-12-21",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://jonat.li/writing/share-your-traces": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2"
-    },
-    "gh:Sudhendra/pretrain-index": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/Sudhendra/pretrain-index"
-    },
-    "url:https://github.com/Sudhendra/pretrain-index": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2"
-    },
-    "gh:aliumutidiz/frame-rust": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/aliumutidiz/frame-rust"
-    },
-    "url:https://github.com/aliumutidiz/frame-rust": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2"
-    },
-    "hf:HuggingFaceTB/smol-training-playbook": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2",
-      "url": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook"
-    },
-    "url:https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2"
-    },
-    "gh:Irisicy4/DemystifyingTWI": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/Irisicy4/DemystifyingTWI"
-    },
-    "url:https://github.com/Irisicy4/DemystifyingTWI": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/apple/container": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2"
-    },
-    "hf:facebook/ActionMeshV2": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2",
-      "url": "https://huggingface.co/spaces/facebook/ActionMeshV2"
-    },
-    "url:https://huggingface.co/spaces/facebook/ActionMeshV2": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2"
-    },
-    "gh:WZDTHU/NativeRUA": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/WZDTHU/NativeRUA"
-    },
-    "url:https://github.com/WZDTHU/NativeRUA": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2"
-    },
-    "gh:yizhangagi/PITA": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/yizhangagi/PITA"
-    },
-    "url:https://github.com/yizhangagi/PITA": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2"
-    },
-    "lb:eed84d": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2",
-      "url": "https://addons.mozilla.org/en-US/firefox/addon/certchecker"
-    },
-    "url:https://addons.mozilla.org/en-US/firefox/addon/certchecker": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2"
-    },
-    "lb:25dapz": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2",
-      "url": "https://var0xyz.github.io/syrinx"
-    },
-    "url:https://var0xyz.github.io/syrinx": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2"
-    },
-    "qb:9f992566": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2",
-      "url": "https://qbitai.com/2026/12/518393.html"
-    },
-    "url:https://qbitai.com/2026/12/518393.html": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2"
-    },
-    "qb:0312abd8": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2",
-      "url": "https://qbitai.com/2026/12/518311.html"
-    },
-    "url:https://qbitai.com/2026/12/518311.html": {
-      "date": "2026-12-22",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://sparcero.com/apis/eu-uk-exchanges": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2"
-    },
-    "hf:OpenEvals/local-llm-leaderboard": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2",
-      "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-    },
-    "url:https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/day50-dev/unrefuse": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://semblense.ricobeck.de/": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://designshippers.com/apple": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://news.ycombinator.com/item?id=51003559": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://abixb.github.io/hindsight": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2"
-    },
-    "gh:GigaCode-AI/MegaCode-Embeddings": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/GigaCode-AI/MegaCode-Embeddings"
-    },
-    "url:https://github.com/GigaCode-AI/MegaCode-Embeddings": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2"
-    },
-    "gh:spatial-agi/awesome-spatial-intelligence": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/spatial-agi/awesome-spatial-intelligence"
-    },
-    "url:https://github.com/spatial-agi/awesome-spatial-intelligence": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2"
-    },
-    "gh:Einsia/ProgramBench-Pro": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/Einsia/ProgramBench-Pro"
-    },
-    "url:https://github.com/Einsia/ProgramBench-Pro": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2"
-    },
-    "gh:bennidict23/Datum-4B": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/bennidict23/Datum-4B"
-    },
-    "url:https://github.com/bennidict23/Datum-4B": {
-      "date": "2026-12-23",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://adriankrebs.ch/hn-lab-sentiment": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2"
-    },
-    "gh:qybaihe/skyphone": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/qybaihe/skyphone"
-    },
-    "url:https://github.com/qybaihe/skyphone": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://random.earth/": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/manurueda/dardo": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://pzlgames.com/games/rarewords": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://karimmaassen.com/cubicles": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2"
-    },
-    "gh:2minkyulee/RwR": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/2minkyulee/RwR"
-    },
-    "url:https://github.com/2minkyulee/RwR": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2"
-    },
-    "gh:PolyU-VCLab/VOVR": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/PolyU-VCLab/VOVR"
-    },
-    "url:https://github.com/PolyU-VCLab/VOVR": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2"
-    },
-    "gh:yuhengliu02/scene-to-scene": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/yuhengliu02/scene-to-scene"
-    },
-    "url:https://github.com/yuhengliu02/scene-to-scene": {
-      "date": "2026-12-24",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight": {
-      "date": "2026-12-25",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://mackgrenfell.com/berlin-wall": {
-      "date": "2026-12-25",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://adam.am/saysans": {
-      "date": "2026-12-25",
-      "policy_version": "legacy-v2"
-    },
-    "hf:Poij3012/Myspace": {
-      "date": "2026-12-25",
-      "policy_version": "legacy-v2",
-      "url": "https://huggingface.co/spaces/Poij3012/Myspace"
-    },
-    "url:https://huggingface.co/spaces/Poij3012/Myspace": {
-      "date": "2026-12-25",
-      "policy_version": "legacy-v2"
-    },
-    "gh:AMAP-ML/DiGPro": {
-      "date": "2026-12-25",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/AMAP-ML/DiGPro"
-    },
-    "url:https://github.com/AMAP-ML/DiGPro": {
-      "date": "2026-12-25",
-      "policy_version": "legacy-v2"
-    },
-    "gh:meituan-longcat/EmbodiGrade": {
-      "date": "2026-12-25",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/meituan-longcat/EmbodiGrade"
-    },
-    "url:https://github.com/meituan-longcat/EmbodiGrade": {
-      "date": "2026-12-25",
-      "policy_version": "legacy-v2"
-    },
-    "gh:CostaliyA/See2Work": {
-      "date": "2026-12-25",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/CostaliyA/See2Work"
-    },
-    "url:https://github.com/CostaliyA/See2Work": {
-      "date": "2026-12-25",
-      "policy_version": "legacy-v2"
-    },
-    "gh:tdemin16/Measuring-Factual-Knowledge-Forgetting": {
-      "date": "2026-12-25",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/tdemin16/Measuring-Factual-Knowledge-Forgetting"
-    },
-    "url:https://github.com/tdemin16/Measuring-Factual-Knowledge-Forgetting": {
-      "date": "2026-12-25",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://freenet.org/about/news/freenet-1-0": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2"
-    },
-    "gh:yetone/alma": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/yetone/alma"
-    },
-    "url:https://github.com/yetone/alma": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://wikimile.com/": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://pixelart.studio/": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://rejigged.app/": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/italianconcerto/roguelm": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/ErikHellman/kiri": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/cl3m/swift-native": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2"
-    },
-    "gh:biuboomc/Multivac-RSI": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/biuboomc/Multivac-RSI"
-    },
-    "url:https://github.com/biuboomc/Multivac-RSI": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2"
-    },
-    "gh:Enderfga/PixRenderer": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/Enderfga/PixRenderer"
-    },
-    "url:https://github.com/Enderfga/PixRenderer": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2"
-    },
-    "gh:VVeiCao/RetakeBench": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/VVeiCao/RetakeBench"
-    },
-    "url:https://github.com/VVeiCao/RetakeBench": {
-      "date": "2026-12-26",
-      "policy_version": "legacy-v2"
-    },
-    "gh:vunokfertoas/codex-jailbreak": {
-      "date": "2026-12-27",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/vunokfertoas/codex-jailbreak"
-    },
-    "url:https://github.com/vunokfertoas/codex-jailbreak": {
-      "date": "2026-12-27",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://last-page-game.vercel.app/": {
-      "date": "2026-12-27",
-      "policy_version": "legacy-v2"
-    },
-    "gh:superdesk-one/superdesk": {
-      "date": "2026-12-28",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/superdesk-one/superdesk"
-    },
-    "url:https://github.com/superdesk-one/superdesk": {
-      "date": "2026-12-28",
-      "policy_version": "legacy-v2"
-    },
-    "gh:rysana-os/ftlc": {
-      "date": "2026-12-28",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/rysana-os/ftlc"
-    },
-    "url:https://github.com/rysana-os/ftlc": {
-      "date": "2026-12-28",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://tinyapps.org/": {
-      "date": "2026-12-28",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://youtube.com/watch?v=C0heNYbhG3s": {
-      "date": "2026-12-28",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/LayoutXML/Umber-Finch-check": {
-      "date": "2026-12-29",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://yacht-simulator.up.railway.app/": {
-      "date": "2026-12-29",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones": {
-      "date": "2026-12-29",
-      "policy_version": "legacy-v2"
-    },
-    "gh:AMAP-ML/ASM": {
-      "date": "2026-12-29",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/AMAP-ML/ASM"
-    },
-    "url:https://github.com/AMAP-ML/ASM": {
-      "date": "2026-12-29",
-      "policy_version": "legacy-v2"
-    },
-    "gh:uiuc-focal-lab/steergen": {
-      "date": "2026-12-29",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/uiuc-focal-lab/steergen"
-    },
-    "url:https://github.com/uiuc-focal-lab/steergen": {
-      "date": "2026-12-29",
-      "policy_version": "legacy-v2"
-    },
-    "gh:FreedomIntelligence/NumericBridge": {
-      "date": "2026-12-29",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/FreedomIntelligence/NumericBridge"
-    },
-    "url:https://github.com/FreedomIntelligence/NumericBridge": {
-      "date": "2026-12-29",
-      "policy_version": "legacy-v2"
-    },
-    "gh:andrew-babo/gflow4ai": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/andrew-babo/gflow4ai"
-    },
-    "url:https://github.com/andrew-babo/gflow4ai": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2"
-    },
-    "gh:thom-heinrich/piratecontextprotocol": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/thom-heinrich/piratecontextprotocol"
-    },
-    "url:https://github.com/thom-heinrich/piratecontextprotocol": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2"
-    },
-    "gh:zhinea/tinydroid": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/zhinea/tinydroid"
-    },
-    "url:https://github.com/zhinea/tinydroid": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/constantterm/gln": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/kklemon/gpucc": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://john-leitch.github.io/win31.html": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://melb.now/": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/colombo-77/trapman": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://buildwithchorus.com/review": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2"
-    },
-    "hf:gabrielpor/pi-H3ROS": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2",
-      "url": "https://huggingface.co/spaces/gabrielpor/pi-H3ROS"
-    },
-    "url:https://huggingface.co/spaces/gabrielpor/pi-H3ROS": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2"
-    },
-    "gh:inclusionAI/LLaDA3.0-Live": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/inclusionAI/LLaDA3.0-Live"
-    },
-    "url:https://github.com/inclusionAI/LLaDA3.0-Live": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2"
-    },
-    "gh:y-y-sheng/Look-Ahead-Together-Act-Locally": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally"
-    },
-    "url:https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2"
-    },
-    "gh:synvo-ai/FileMem": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/synvo-ai/FileMem"
-    },
-    "url:https://github.com/synvo-ai/FileMem": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2"
-    },
-    "gh:TinyTigerPan/C2A-Kernel-Bench": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/TinyTigerPan/C2A-Kernel-Bench"
-    },
-    "url:https://github.com/TinyTigerPan/C2A-Kernel-Bench": {
-      "date": "2026-12-30",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/xraymemory/shrooms.md": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://trexgamestudio.com/games/immortal-rex-chess": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://starposure.com/": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2"
-    },
-    "gh:Aixio-AI/DesignX": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/Aixio-AI/DesignX"
-    },
-    "url:https://github.com/Aixio-AI/DesignX": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2"
-    },
-    "gh:ACEEE-1222/LossSlice": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/ACEEE-1222/LossSlice"
-    },
-    "url:https://github.com/ACEEE-1222/LossSlice": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2"
-    },
-    "gh:KainingLiu/MemGist": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/KainingLiu/MemGist"
-    },
-    "url:https://github.com/KainingLiu/MemGist": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2"
-    },
-    "lb:qhmynj": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2",
-      "url": "https://kol-ot.org/en"
-    },
-    "url:https://kol-ot.org/en": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2"
-    },
-    "gh:udaytran6/vir2-world-impact": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/udaytran6/vir2-world-impact"
-    },
-    "url:https://github.com/udaytran6/vir2-world-impact": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2"
-    },
-    "gh:jidouqie/goldcage": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/jidouqie/goldcage"
-    },
-    "url:https://github.com/jidouqie/goldcage": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2"
-    },
-    "gh:LiteLoaderCC/LiteloaderCC": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC"
-    },
-    "url:https://github.com/LiteLoaderCC/LiteloaderCC": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2"
-    },
-    "gh:RitOnchain/opentick": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/RitOnchain/opentick"
-    },
-    "url:https://github.com/RitOnchain/opentick": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2"
-    },
-    "gh:Itskorrah/system-lens": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/Itskorrah/system-lens"
-    },
-    "url:https://github.com/Itskorrah/system-lens": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2"
-    },
-    "gh:Motionsites-AI/walk-in-skill": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/Motionsites-AI/walk-in-skill"
-    },
-    "url:https://github.com/Motionsites-AI/walk-in-skill": {
-      "date": "2026-12-31",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/DavidBellamy/claude-sift-beacon-evidence": {
-      "date": "2027-01-01",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/pgmesa/raxis": {
-      "date": "2027-01-01",
-      "policy_version": "legacy-v2"
-    },
-    "url:https://github.com/eisbaw/rustc-brr": {
-      "date": "2027-01-01",
-      "policy_version": "legacy-v2"
     },
     "gh:future-agi/trajectdb": {
       "date": "2027-01-01",
-      "policy_version": "legacy-v2",
+      "policy_version": "v3-course-tracks",
       "url": "https://github.com/future-agi/trajectdb"
     },
     "url:https://github.com/future-agi/trajectdb": {
       "date": "2027-01-01",
-      "policy_version": "legacy-v2"
+      "policy_version": "v3-course-tracks"
     },
-    "gh:adaptyteam/paywall-expert": {
+    "repo:future-agi/trajectdb": {
       "date": "2027-01-01",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/adaptyteam/paywall-expert"
-    },
-    "url:https://github.com/adaptyteam/paywall-expert": {
-      "date": "2027-01-01",
-      "policy_version": "legacy-v2"
-    },
-    "gh:spytensor/muster": {
-      "date": "2027-01-01",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/spytensor/muster"
-    },
-    "url:https://github.com/spytensor/muster": {
-      "date": "2027-01-01",
-      "policy_version": "legacy-v2"
+      "policy_version": "v3-course-tracks"
     },
     "gh:bigww41/xiaogit": {
       "date": "2027-01-01",
-      "policy_version": "legacy-v2",
+      "policy_version": "v3-course-tracks",
       "url": "https://github.com/bigww41/xiaogit"
     },
     "url:https://github.com/bigww41/xiaogit": {
       "date": "2027-01-01",
-      "policy_version": "legacy-v2"
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:bigww41/xiaogit": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
     },
     "gh:corpdock-ai/tencent-fde-tccp-prep": {
       "date": "2027-01-01",
-      "policy_version": "legacy-v2",
+      "policy_version": "v3-course-tracks",
       "url": "https://github.com/corpdock-ai/tencent-fde-tccp-prep"
     },
     "url:https://github.com/corpdock-ai/tencent-fde-tccp-prep": {
       "date": "2027-01-01",
-      "policy_version": "legacy-v2"
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:corpdock-ai/tencent-fde-tccp-prep": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "gh:M87shaonv/WorkBabby": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://github.com/M87shaonv/WorkBabby"
+    },
+    "url:https://github.com/M87shaonv/WorkBabby": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:m87shaonv/workbabby": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "gh:xraymemory/shrooms.md": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://github.com/xraymemory/shrooms.md"
+    },
+    "url:https://github.com/xraymemory/shrooms.md": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:xraymemory/shrooms.md": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "gh:piomin/ai-software-factory": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://github.com/piomin/ai-software-factory"
+    },
+    "url:https://github.com/piomin/ai-software-factory": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:piomin/ai-software-factory": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "gh:Blinks44/hearth": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://github.com/Blinks44/hearth"
+    },
+    "url:https://github.com/Blinks44/hearth": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:blinks44/hearth": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "gh:piomin/ai-software-factory-showcase": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://github.com/piomin/ai-software-factory-showcase"
+    },
+    "url:https://github.com/piomin/ai-software-factory-showcase": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:piomin/ai-software-factory-showcase": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
     },
     "gh:felixpy/tailfin": {
       "date": "2027-01-01",
-      "policy_version": "legacy-v2",
+      "policy_version": "v3-course-tracks",
       "url": "https://github.com/felixpy/tailfin"
     },
     "url:https://github.com/felixpy/tailfin": {
       "date": "2027-01-01",
-      "policy_version": "legacy-v2"
+      "policy_version": "v3-course-tracks"
     },
-    "gh:XHToken/spark-ace-harness": {
+    "repo:felixpy/tailfin": {
       "date": "2027-01-01",
-      "policy_version": "legacy-v2",
-      "url": "https://github.com/XHToken/spark-ace-harness"
+      "policy_version": "v3-course-tracks"
     },
-    "url:https://github.com/XHToken/spark-ace-harness": {
+    "gh:nexu-io/opentv": {
       "date": "2027-01-01",
-      "policy_version": "legacy-v2"
+      "policy_version": "v3-course-tracks",
+      "url": "https://github.com/nexu-io/opentv"
+    },
+    "url:https://github.com/nexu-io/opentv": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:nexu-io/opentv": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "gh:rustyardorg/rustyard": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://github.com/rustyardorg/rustyard"
+    },
+    "url:https://github.com/rustyardorg/rustyard": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:rustyardorg/rustyard": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "gh:andrew-babo/gflow4ai": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    "url:https://github.com/andrew-babo/gflow4ai": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:andrew-babo/gflow4ai": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "gh:superdesk-one/superdesk": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://github.com/superdesk-one/superdesk"
+    },
+    "url:https://github.com/superdesk-one/superdesk": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:superdesk-one/superdesk": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "gh:Sudhendra/pretrain-index": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://github.com/Sudhendra/pretrain-index"
+    },
+    "url:https://github.com/Sudhendra/pretrain-index": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:sudhendra/pretrain-index": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "url:https://github.com/DavidBellamy/claude-sift-beacon-evidence": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:davidbellamy/claude-sift-beacon-evidence": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "hf:OpenEvals/local-llm-leaderboard": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
+    },
+    "url:https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:openevals/local-llm-leaderboard": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "hf:Poij3012/Myspace": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://huggingface.co/spaces/Poij3012/Myspace"
+    },
+    "url:https://huggingface.co/spaces/Poij3012/Myspace": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:poij3012/myspace": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "hf:Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora"
+    },
+    "url:https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:ridinthatjawn/wan_2.2_i2v_14b_custom_lora": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "hf:hugging-apps/bfs-best-face-swap": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap"
+    },
+    "url:https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:hugging-apps/bfs-best-face-swap": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "url:https://github.com/pgmesa/raxis": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:pgmesa/raxis": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "url:https://starposure.com/": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "url:https://trexgamestudio.com/games/immortal-rex-chess": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "url:https://github.com/eisbaw/rustc-brr": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:eisbaw/rustc-brr": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "lb:w4kxiz": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://quin.fyi/posts/how-winhelp-files-work.html"
+    },
+    "url:https://quin.fyi/posts/how-winhelp-files-work.html": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:accessware/libhlp": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "lb:nn74rz": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://lyra-website.avrame.workers.dev/blog/termina"
+    },
+    "url:https://lyra-website.avrame.workers.dev/blog/termina": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:lyra-language/lyra": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "lb:exmgsj": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://aoeu.us/advent-of-kludge"
+    },
+    "url:https://aoeu.us/advent-of-kludge": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "lb:qhmynj": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://kol-ot.org/en"
+    },
+    "url:https://kol-ot.org/en": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:sagi/kol-ot": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "lb:eed84d": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks",
+      "url": "https://addons.mozilla.org/en-US/firefox/addon/certchecker"
+    },
+    "url:https://addons.mozilla.org/en-US/firefox/addon/certchecker": {
+      "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
     }
   }
 }

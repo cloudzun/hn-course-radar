@@ -1,105 +1,124 @@
 ---
 title: "AI 与课程项目雷达: 2027-01-01"
-date: 2027-01-01T12:15:23+08:00
+date: 2027-01-01T12:35:39+08:00
 draft: false
-description: "今日精选前沿聚焦多智能体流水线协同与企业级轻量化交付范式"
+description: "今日前沿实践展现了端侧轻量化与 Agent 协议化生态的深度融合"
 categories: ["每日雷达"]
-tags: ["TypeScript", "Python", "Agents", "MCP", "Claude Code", "project-radar"]
+tags: ["MCP", "Claude Code", "Python", "Rust", "JSON-LD", "project-radar"]
 ---
 
-**生成时间**: 2027-01-01 12:15:23 (UTC+8)  
-**信息源覆盖**: GitHub (FDE / AI Coding / WorkBuddy / 创意仿真 / Edge) · Hacker News (Show HN) · Hugging Face Spaces · Lobste.rs · 量子位  
+**生成时间**: 2027-01-01 12:35:39 (UTC+8)  
+**信息源覆盖**: GitHub 5轨（FDE / WorkBuddy / AI Coding+AI-K8s / 创意仿真 / Edge） · Hacker News (Show HN) · Hugging Face Spaces · Lobste.rs  
 **AI 编排**: Gemini (初筛: gemini-3.5-flash-lite / 拆解: gemini-3.8-flash, thinking=LOW)
 
 ## 📝 今日看点
 
-今日精选前沿聚焦多智能体流水线协同与企业级轻量化交付范式。OpenFactory 与 Folkbench MCP 巧妙联动 Claude Code 等终端，不仅跑通多模型编写与审查的协同制造链，更借助 MCP 实现了实时中转比价与可用性感知；CorpDock 展现了 2C4G 单机秒级启动的轻量 Edge 交付水准，打通主流办公生态与本地沙箱审批流；同时，面向实操的 FDE 料理手册提供免 Key 教学沙盒，配合 judge-checker 的裁判可信度质检与 OpenWorkspace 的全栈图谱协同，勾勒出从开发、评测到办公落地的完备 Agentic 工程闭环。
+今日前沿实践展现了端侧轻量化与 Agent 协议化生态的深度融合。在创意交互与仿真领域，TsubuNova 将纯离线浏览器 3D 特效编辑器与 MCP 协议打通，让智能体能够直接控制着色器与粒子渲染；轻量 Edge 端则涌现出 VoiceDive 这种纯 Swift 构建的无障碍桌面自动化智能体，无需昂贵订阅即可实现超低延迟的本地语音交互。而在企业交付与协同主线上，Ontology Anything 依托高性能 Rust 引擎将多模态数据转化为可追溯知识图谱微服务并接入 MCP，配合 Muster 开源点兵工作台与 Adapty 规则决策 Skill，推动智能体由零散实验全面迈向工程可控与原生化落地。
 
 <!--more-->
 
 ## 🎯 FDE、AI Coding 与 WorkBuddy 办公提效
 
-### 1. [OpenFactory：多Agent软件制造工厂与多模型协同终端](/projects/2027-01-01-gh-agentlylabs-openfactory/)
+### 1. [Ontology Anything：多模态本体提取与可追溯知识图谱微服务](/projects/2027-01-01-gh-gogoymh-ontology-anything/)
 
-**来源**: `GitHub` · **合集**: 「AI Coding 工程实战」 · **评分**: 酷炫 5/5 · 可复刻 5/5 · 教学 5/5 · 进阶（1-2 天）  
-**链接**: [完整拆解 →](/projects/2027-01-01-gh-agentlylabs-openfactory/) · [项目主页 (github.com)](https://github.com/AgentlyLabs/OpenFactory)
+**来源**: `GitHub` · **合集**: 「FDE 企业智能体交付」 · **评分**: 酷炫 5/5 · 可复刻 4/5 · 教学 5/5 · 进阶（2-4 小时）  
+**链接**: [完整拆解 →](/projects/2027-01-01-gh-gogoymh-ontology-anything/) · [项目主页 (github.com)](https://github.com/gogoymh/ontology-anything)
 
-OpenFactory 是由 AgentlyLabs 开源的 AI 软件工厂开放标准工具。它能够整合开发者已经付费的各种 AI 订阅计划（如 Claude Code、Codex、Grok 等），在单一终端中统一管理用量配额、调度多个 Coding Agent。项目提出标准流水线理念：将研发拆分为 Find、Build、Check 与 Ship 模块，让一个 AI 专注开发，另一个 AI 进行 Code Review，并运行自动化测试，最后交由人类开发者决策裁决。
+Ontology Anything 是一个采用 Rust 开发的高性能、无状态实体关系抽取微服务，支持 CLI、HTTP、gRPC 与 MCP 接入。它能解析文本、PDF、Office、音视频与代码，优先通过确定性规则零模型消耗解析，剩余内容由 LLM 提炼并基于源文档进行严格的事实溯源（Provenance）。系统支持输出 JSON-LD、Turtle、Neo4j Cypher 及 Mermaid 等多种标准格式，彻底杜绝无源幻觉事实。
 
-**核心技术栈**：`JavaScript` · `Claude Code` · `Codex` · `Agents`  
-**实验拓展灵感**：FDE / AI Coding / WorkBuddy 课程案例化：将其流水线规范拆解为教学实验，引导学员基于 SKILL.md 编写多智能体规约，在终端演练'Claude Code 生成业务逻辑 + Codex 自动编写对抗性单元测试'的标准工单闭环。
-
----
-
-### 2. [Folkbench MCP：为编程助手植入实时 AI 中转比价与可用性评测](/projects/2027-01-01-gh-realmatthewhsu-folkbench-mcp/)
-
-**来源**: `GitHub` · **合集**: 「WorkBuddy 办公提效」 · **评分**: 酷炫 5/5 · 可复刻 5/5 · 教学 5/5 · 入门（2-4 小时）  
-**链接**: [完整拆解 →](/projects/2027-01-01-gh-realmatthewhsu-folkbench-mcp/) · [项目主页 (github.com)](https://github.com/realMatthewhsu/folkbench-mcp)
-
-Folkbench MCP 是一个为 Claude Code、Codex、Cursor、VS Code 等 AI 编程助手量身打造的 MCP Server。它解决了开发者在使用第三方大模型中转 API 时面临的**降智混淆、首字高延迟、可用率虚标以及计费不透明**等行业痛点。通过提供标准化 Streamable HTTP 与 stdio 接口，智能体在编写代码调用模型时可自主发起评测查询、可用性探测与成本测算，实现 API 供应商的动态决策与故障自愈。
-
-**核心技术栈**：`TypeScript` · `MCP` · `Claude API`  
-**实验拓展灵感**：**FDE / AI Coding 课程案例化**：将 Folkbench 作为《AI Agent 生产级集成与路由容灾》实验案例，指导学员编写 SKILL.md 规则，训练 Claude Code 在遇到 API 429 或高延迟时，自动通过 MCP 工具调用比价榜单，实现动态重试并热切换兜底 API。
+**核心技术栈**：`Rust` · `gRPC` · `HTTP` · `MCP` · `LLM`  
+**实验拓展灵感**：企业合规审查图谱：基于审计底稿与合同 PDF 自动构建具备行级证据链的可解释合规审查 Agent
 
 ---
 
-### 3. [CorpDock (企坞)：轻量开源企业级 AI Agent 交付工作台](/projects/2027-01-01-gh-corpdock-ai-corpdock/)
+### 2. [VoiceDive：轻量级纯 Swift 语音驱动桌面自动化智能体](/projects/2027-01-01-gh-kingao294-voicedive/)
 
-**来源**: `GitHub` · **合集**: 「FDE 企业智能体交付」 · **评分**: 酷炫 5/5 · 可复刻 5/5 · 教学 5/5 · 进阶（1-2 天）  
-**链接**: [完整拆解 →](/projects/2027-01-01-gh-corpdock-ai-corpdock/) · [项目主页 (github.com)](https://github.com/corpdock-ai/corpdock)
+**来源**: `GitHub` · **合集**: 「WorkBuddy 办公提效」 · **评分**: 酷炫 5/5 · 可复刻 5/5 · 教学 5/5 · 进阶（2-4 小时）  
+**链接**: [完整拆解 →](/projects/2027-01-01-gh-kingao294-voicedive/) · [项目主页 (github.com)](https://github.com/KinGao294/voicedive)
 
-CorpDock（企坞）是面向中小企业量身打造的开源自托管 AI Agent 工作台。针对企业落地大模型普遍面临的算力高门槛、多办公软件割裂和安全管控难题，项目采用 **极简轻量化容器设计**（6 容器静态内存仅 730 MiB），支持单机 2C4G 运行并可集成 Ollama 本地模型。平台原生接入 **飞书、钉钉、企业微信** 三端群聊生态，提供知识库检索、断网沙箱、通用 HITL（人机协同审批）以及 79% 高命中率的 KV 缓存优化，为私有化企业级 Agent 交付提供了开箱即用的工业级样板。
+VoiceDive 是对标 OpenAI SkyDive 的开源替代方案，仅约 2MB 纯 Swift 编写且零外部三方依赖。它深度绑定 macOS Accessibility 无障碍能力，结合 OpenRouter API 与原生语音合成回话，让用户无需昂贵的 ChatGPT 会员即可通过语音指令操控微信、飞书、Claude Code 等本地应用，并内置持久化个性记忆模块。
 
-**核心技术栈**：`TypeScript` · `Golang` · `Docker` · `Feishu` · `DingTalk`  
-**实验拓展灵感**：在 FDE / AI Coding 课程中，以 CorpDock 为基座开发'企业智能报销与审批 Agent'实战沙盒，学员通过编写自定义 SKILL.md 插件与 HITL 审批策略，练习在离线沙箱中调试真实的企业业务流程。
-
----
-
-### 4. [FDE 智能体实战料理手册：30 天工程落地与交付兵法](/projects/2027-01-01-gh-priyankavergadia-fde-cookbook/)
-
-**来源**: `GitHub` · **合集**: 「FDE 企业智能体交付」 · **评分**: 酷炫 5/5 · 可复刻 5/5 · 教学 5/5 · 进阶（1-2 天）  
-**链接**: [完整拆解 →](/projects/2027-01-01-gh-priyankavergadia-fde-cookbook/) · [项目主页 (github.com)](https://github.com/priyankavergadia/fde-cookbook)
-
-由前 GitHub Copilot 前瞻部署团队负责人 Priyanka Vergadia 打造的开源指南。项目提炼了成为前 1% **Forward Deployed Engineer (FDE)** 的核心能力模型，将技术交付拆解为**冰山之下的软技能**（CRAZY 方法论与客户沟通）与**冰山之上的系统架构工程**。仓库通过 30 天每日一例的结构，提供覆盖 AI 助手、评估闭环与智能体系统的 30 套系统设计标准答案与配套 Python 运行应用，学员甚至无需外部 API Key 即可本地跑通交付验证流程。
-
-**核心技术栈**：`Python` · `Agents` · `Claude`  
-**实验拓展灵感**：**FDE / AI Coding / WorkBuddy 课程案例化**：将 30 个系统设计案例转化为企业级实战实验包，提取其中的七步设计法作为每个教学模块的验收模板，编写统一的 SKILL.md 交付标准规范，使学员在沙盒中掌握从需求拆解到 Evals 评测闸门的完整落地流程。
+**核心技术栈**：`Swift` · `macOS Accessibility` · `OpenRouter` · `Claude Code` · `Cursor`  
+**实验拓展灵感**：在飞书与企业微信中挂载 HITL 确认卡片，当 VoiceDive 触发高风险操作时转入移动端一键授权审批
 
 ---
 
-### 5. [judge-checker: LLM 评测裁判的校准与可信度质检器](/projects/2027-01-01-gh-ade-adeleke-judge-checker/)
+### 3. [Adapty Paywall Expert：基于硬核脚本计算与规则门禁的付费墙定价决策 Skill](/projects/2027-01-01-gh-adaptyteam-paywall-expert/)
 
-**来源**: `GitHub` · **合集**: 「FDE 企业智能体交付」 · **评分**: 酷炫 5/5 · 可复刻 5/5 · 教学 5/5 · 进阶（2-4 小时）  
-**链接**: [完整拆解 →](/projects/2027-01-01-gh-ade-adeleke-judge-checker/) · [项目主页 (github.com)](https://github.com/Ade-Adeleke/judge-checker)
+**来源**: `GitHub` · **合集**: 「AI Coding 工程实战」 · **评分**: 酷炫 4/5 · 可复刻 5/5 · 教学 5/5 · 进阶（2-4 小时）  
+**链接**: [完整拆解 →](/projects/2027-01-01-gh-adaptyteam-paywall-expert/) · [项目主页 (github.com)](https://github.com/adaptyteam/paywall-expert)
 
-在 AI 智能体与应用交付中，行业普遍采用 **LLM-as-a-Judge**（大模型当裁判）进行自动化质量打分，但鲜有人核验裁判本身的可靠性。**judge-checker** 直击这一痛点，通过严谨的统计学方法（如 Wilson 区间与 Fleiss-Cohen-Everitt kappa 检验）对比大模型裁决与人工标注，覆盖二元判断、序数评分（1-5分）、名义分类与两两对比（A/B/Tie）。它不仅能够探查裁判是否存在位置偏差、长度偏见与自我偏好，还能自动校正误判率，输出标准化的 Judge Card 报告，并作为 CI/CD 质量门禁阻断不可信的 Agent 交付。
+Adapty Paywall Expert 是面向订阅类软件的 Claude Code 智能体 Skill 工具，专门用于付费墙与定价方案的科学决策（上线 Ship、观望 Hold 或回滚 Roll back）。该项目核心亮点在于杜绝大语言模型幻觉算账，将每用户净收入、显著性检验及样本量测算完全剥离至确定性 Python 脚本执行，并通过分级证据链与自定义规则文件指导 A/B 测试、过审风险排查与转化漏斗优化。
 
-**核心技术栈**：`Python` · `LLM` · `Evaluations` · `Agents`  
-**实验拓展灵感**：**FDE / AI Coding / WorkBuddy 课程案例化**：将 judge-checker 封装为评测阶段的核心实战 Lab。在 SKILL.md 中定义‘AI 裁判校准与纠偏工作流’，指导学员在使用 Claude/GPT 评估客服智能体对话质量时，先采集 50 条人工标注样本运行 validate，推导打分置信区间并纠偏，作为毕业项目交付的必备 Quality Gate。
+**核心技术栈**：`Python` · `Claude Code` · `AI Skills`  
+**实验拓展灵感**：本土化应用商店适配器：引入微信小程序与国内 Android 渠道扣点率与开票成本参数模型。
 
 ---
 
-### 6. [OpenWorkspace: 面向企业与 AI Agent 的全功能开源协同工作空间](/projects/2027-01-01-gh-dream-num-openworkspace/)
+### 4. [Muster 点兵：企业级 Agent 治理管控台与办公工作空间](/projects/2027-01-01-gh-spytensor-muster/)
 
 **来源**: `GitHub` · **合集**: 「WorkBuddy 办公提效」 · **评分**: 酷炫 5/5 · 可复刻 4/5 · 教学 5/5 · 进阶（1-2 天）  
-**链接**: [完整拆解 →](/projects/2027-01-01-gh-dream-num-openworkspace/) · [项目主页 (github.com)](https://github.com/dream-num/openworkspace)
+**链接**: [完整拆解 →](/projects/2027-01-01-gh-spytensor-muster/) · [项目主页 (github.com)](https://github.com/spytensor/muster)
 
-dream-num/openworkspace 是一个专为组织与 AI Agent 协同设计的开源工作空间平台。该项目将 Office 办公套件、Drive 文件网盘、Chat 即时通信、Meet 音视频会议、Mail 邮件与 Calendar 日历整合在同一界面下，使人类团队与 AI 智能体能够在自建基础设施上基于共享的上下文与统一权限模型共同协作。系统通过构建业务本体（Ontology）与知识图谱，打破多应用间的信息孤岛，让 AI 能够直接穿透跨模块业务实体完成协同调度与任务自动化。
+Muster（点兵）是基于 OpenClaw 运行时的开源企业级智能体工作台与管控平面（Control Plane），直接对标腾讯 WorkBuddy 与微软 Agent 365。项目集成了多端交互界面（Web、Desktop、iOS）、Agent 注册中心、策略网关（Policy Gateway）、HITL 人工审批流、调用链路 Trace 与不可篡改审计日志，并深度打通飞书、企微、钉钉及企业 SSO 目录同步，统一解决企业智能体落地的端侧交互、中心管控与合规安全三大核心痛点。
 
-**核心技术栈**：`TypeScript` · `AI Ops` · `Google Workspace` · `LLMOps`  
-**实验拓展灵感**：**FDE / AI Coding / WorkBuddy 课程案例化**：将 OpenWorkspace 的 MCP 与 A2A 协议层抽取为学员实战沙盒，编写 SKILL.md 指引学员开发一个可同时跨 Chat、Mail 与 Drive 调度的'虚拟项目经理 Agent'，演练 Agentic 办公系统的上下文权限控制与状态流转。
+**核心技术栈**：`TypeScript` · `OpenClaw` · `Feishu` · `WeCom` · `DingTalk`  
+**实验拓展灵感**：基于飞书卡片构建互动式 HITL 中断确认节点，将网关审批直接推送至审批人移动端一键授权
+
+---
+
+### 5. [代码智能体 Harness 基准评测看板](/projects/2027-01-01-hf-harness-hub-harness-leaderboard/)
+
+**来源**: `HF Spaces` · **合集**: 「FDE 企业智能体交付」 · **评分**: 酷炫 4/5 · 可复刻 4/5 · 教学 5/5 · 进阶（1-2 天）  
+**链接**: [完整拆解 →](/projects/2027-01-01-hf-harness-hub-harness-leaderboard/) · [项目主页 (huggingface.co)](https://huggingface.co/spaces/harness-hub/harness-leaderboard)
+
+该项目由 Joel Niklaus 创建，专门评估在固定开源模型及推理强度的控制变量场景下，不同 **Coding-Agent Harness**（如 Claude Code、OpenHands SDK、Cline、goose、mini-swe-agent 等）在真实编码基准上的效能差异。评测基于 Harbor 框架，并以 Terminal-Bench 与 DeepSWE 作为自动化验证测试集，帮助企业在落地智能体前量化选型 Harness 脚手架与模型协同效能。
+
+**核心技术栈**：`Python` · `Docker` · `Hugging Face Spaces`  
+**实验拓展灵感**：构建适配国内企业内网与私有化模型的 Harness 选型沙盘，加入国产模型专属评测维度
+
+---
+
+## 🎨 创意仿真、可视化与交互课件
+
+### 6. [TsubuNova: 离线浏览器3D特效编辑器与MCP智能体集成](/projects/2027-01-01-gh-harukiexplorer-tsubunova/)
+
+**来源**: `GitHub` · **合集**: 「创意仿真与交互课件」 · **评分**: 酷炫 5/5 · 可复刻 4/5 · 教学 4/5 · 进阶（2-4 小时）  
+**链接**: [完整拆解 →](/projects/2027-01-01-gh-harukiexplorer-tsubunova/) · [项目主页 (github.com)](https://github.com/HarukiExplorer/TsubuNova)
+
+TsubuNova 是一个开源的纯浏览器端 3D 游戏视觉特效（VFX）编辑器，无需依赖 Blender 或商用游戏引擎即可离线创作粒子和着色器动画。它内置 256 种粒子组件和 88 种预设组合，支持将特效导出为 Unreal Engine、Unity、Godot 资产包或透明 PNG 序列帧（Flipbook），并原生集成了 MCP（Model Context Protocol）工具协议，允许 Claude 或 Codex 等 AI Agent 自动化操控渲染、调整参数与生成音效。
+
+**核心技术栈**：`JavaScript` · `MCP` · `Shaders` · `Particles`  
+**实验拓展灵感**：为游戏运营课开发一个 'AI 一键生成技能击打序列帧' 的 Web 演示台，通过 MCP 指令实时驱动特效形态并下载 Unity 预制体。
 
 ---
 
 ## ⚡ 更多潜力项目速览
 
-- **future-agi/trajectdb — Petabyte-scale Rust database for AI agent trajectories, voice/multimodal telemetry, 2000-a**（`GitHub`）— Petabyte-scale Rust database for AI agent trajectories, voice/multimodal telemetry and evals.（教学 5/5 · 可复刻 4/5）· [github.com](https://github.com/future-agi/trajectdb)
-- **adaptyteam/paywall-expert — Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the mon**（`GitHub`）— Claude Code skill for making data-backed paywall and pricing decisions.（教学 4/5 · 可复刻 5/5）· [github.com](https://github.com/adaptyteam/paywall-expert)
-- **spytensor/muster — Open-source alternative to Tencent WorkBuddy and Microsoft Agent 365. An enterprise agent**（`GitHub`）— Open-source alternative to Tencent WorkBuddy and Microsoft Agent 365 with built-in control plane.（教学 5/5 · 可复刻 4/5）· [github.com](https://github.com/spytensor/muster)
-- **bigww41/xiaogit — 小Git书 · 发现开源项目 | GitHub Pages、DeepSeek Harness、WorkBuddy 与本地部署**（`GitHub`）— Open source project discovery handbook featuring GitHub Pages and local deployment guides.（教学 2/5 · 可复刻 3/5）· [github.com](https://github.com/bigww41/xiaogit)
-- **corpdock-ai/tencent-fde-tccp-prep — 腾讯云人工智能前沿部署工程师（FDE / TCCP）开源刷题与模拟考试系统｜615 题 · 10 套模拟卷 · WorkBuddy Code 新版考点 · 10 章速记 · Doc**（`GitHub`）— Tencent Cloud FDE/TCCP exam prep system with mock exams, flashcards, and Docker deployment.（教学 5/5 · 可复刻 5/5）· [github.com](https://github.com/corpdock-ai/tencent-fde-tccp-prep)
-- **felixpy/tailfin — An open-source flight simulator built with Three.js and WebGPU. Fly anywhere on Earth, jum**（`GitHub`）— Open-source flight simulator built with Three.js and WebGPU allowing global flight and exploration.（教学 4/5 · 可复刻 4/5）· [github.com](https://github.com/felixpy/tailfin)
-- **XHToken/spark-ace-harness — Edge models need edge-native agent harnesses — SparkACEHarness for 1.7B local models: deco**（`GitHub`）— 为 1.7B 等端侧本地大模型打造的边缘原生 Agent 运行时与办公基准测试框架（教学 5/5 · 可复刻 4/5）· [github.com](https://github.com/XHToken/spark-ace-harness)
+- **future-agi/trajectdb — Petabyte-scale Rust database for AI agent trajectories, voice/multimodal telemetry, 2000-a**（`GitHub`）— 面向 AI Agent 轨迹、多模态遥测与 RLVR 评测的 PB 级 Rust 专属数据库引擎（教学 5/5 · 可复刻 3/5）· [github.com](https://github.com/future-agi/trajectdb)
+- **bigww41/xiaogit — 小Git书 · 发现开源项目 | GitHub Pages、DeepSeek Harness、WorkBuddy 与本地部署**（`GitHub`）— 集成 GitHub Pages、DeepSeek Harness 与 WorkBuddy 插件的轻量开源导航面板（教学 3/5 · 可复刻 4/5）· [github.com](https://github.com/bigww41/xiaogit)
+- **corpdock-ai/tencent-fde-tccp-prep — 腾讯云人工智能前沿部署工程师（FDE / TCCP）开源刷题与模拟考试系统｜615 题 · 10 套模拟卷 · WorkBuddy Code 新版考点 · 10 章速记 · Doc**（`GitHub`）— 腾讯云 FDE (TCCP) 认证开源刷题系统，带 WorkBuddy Code 新版考点与一键 Docker 部署（教学 4/5 · 可复刻 5/5）· [github.com](https://github.com/corpdock-ai/tencent-fde-tccp-prep)
+- **M87shaonv/WorkBabby — WorkBuddy 与 CodeBuddy 系列桌面端的非官方开源增强工具，WorkBaddy 与 CodeBaddy 独立桌面应用面板，覆盖 WorkBuddy、WorkBudd**（`GitHub`）— WorkBuddy 与 CodeBuddy 桌面端的非官方开源独立增强面板，支持多账号与会话同步（教学 3/5 · 可复刻 4/5）· [github.com](https://github.com/M87shaonv/WorkBabby)
+- **xraymemory/shrooms.md — LOG IN, TURN ON, FREAK OUT**（`GitHub`）— 为陷入死循环或平庸输出的 AI Agent 注入跨界灵感的创意 Prompt 与 Skill 扩展包（教学 4/5 · 可复刻 5/5）· [github.com](https://github.com/xraymemory/shrooms.md)
+- **piomin/ai-software-factory — AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM**（`GitHub`）— 运行在 Kubernetes/OpenShift 上的 AI 软件工厂，结合 Tekton 与 vLLM 实现全自动 PR 生成（教学 5/5 · 可复刻 3/5）· [github.com](https://github.com/piomin/ai-software-factory)
+- **Blinks44/hearth — One calm home for your local dev environment: runtimes, PATH, projects, Docker, Kubernetes**（`GitHub`）— 零 Electron、原生 Go 编写的本地开发环境管理中心，内置 Docker、K8s 与 AI Coding 编码助手支持（教学 4/5 · 可复刻 4/5）· [github.com](https://github.com/Blinks44/hearth)
+- **piomin/ai-software-factory-showcase — AI Software Factory Showcase ilustrating changes made by OpenCode agents running in the Ku**（`GitHub`）— 展示 AI 软件工厂与 Kubernetes 内置智能体对全栈购票系统代码演进成果的示例仓库（教学 4/5 · 可复刻 4/5）· [github.com](https://github.com/piomin/ai-software-factory-showcase)
+- **felixpy/tailfin — An open-source flight simulator built with Three.js and WebGPU. Fly anywhere on Earth, jum**（`GitHub`）— An open-source flight simulator built with Three.js and WebGPU allowing global flight and space exploration.（教学 4/5 · 可复刻 3/5）· [github.com](https://github.com/felixpy/tailfin)
+- **nexu-io/opentv — 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic temp**（`GitHub`）— Open-source alternative for 200+ viral short drama templates integrated with coding agents.（教学 3/5 · 可复刻 3/5）· [github.com](https://github.com/nexu-io/opentv)
+- **rustyardorg/rustyard — Free, open-source app store and package manager for Rust apps. Includes an MCP server for**（`GitHub`）— Free, open-source app store and package manager for Rust applications with MCP server support.（教学 3/5 · 可复刻 4/5）· [github.com](https://github.com/rustyardorg/rustyard)
+- **andrew-babo/gflow4ai — GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor**（`GitHub`）— An open-source Windows studio that lets Claude, ChatGPT, or Cursor generate media via Google Flow accounts.（教学 4/5 · 可复刻 4/5）· [github.com](https://github.com/andrew-babo/gflow4ai)
+- **superdesk-one/superdesk — Tokenized stocks next to the real share price, and 22 market radars for crypto and stocks.**（`GitHub`）— Compares tokenized stocks to real share prices and provides market radars with an MCP server.（教学 3/5 · 可复刻 4/5）· [github.com](https://github.com/superdesk-one/superdesk)
+- **Sudhendra/pretrain-index — Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 fronti**（`GitHub`）— Markdown-first pre-training knowledge base with lite-graph, REST API, and remote MCP support.（教学 5/5 · 可复刻 5/5）· [github.com](https://github.com/Sudhendra/pretrain-index)
+- **Poij3012/Myspace (Hugging Face gradio)**（`HF Spaces`）— Gradio demo showcasing Qwen-Image-2.1 Uncensored model weights on Hugging Face Spaces.（教学 2/5 · 可复刻 3/5）· [huggingface.co](https://huggingface.co/spaces/Poij3012/Myspace)
+- **Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora (Hugging Face gradio)**（`HF Spaces`）— Hugging Face Gradio space for Wan2.2 14B Custom Lora video generation.（教学 2/5 · 可复刻 3/5）· [huggingface.co](https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora)
+- **hugging-apps/bfs-best-face-swap (Hugging Face gradio)**（`HF Spaces`）— Head and face swap demo utilizing the BFS LoRA on Qwen-Image-2.1.（教学 2/5 · 可复刻 3/5）· [huggingface.co](https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap)
+- **Show HN: Raxis – I rebuilt PyTorch's core to understand how it works**（`Hacker News`）— A readable educational re-implementation of PyTorch core ATen tensors and autograd in C++20.（教学 3/5 · 可复刻 2/5）· [github.com](https://github.com/pgmesa/raxis) · [HN](https://news.ycombinator.com/item?id=51119028)
+- **Show HN: Night Photography Planner**（`Hacker News`）— An interactive web explorer for night sky, moon phases, and visibility.（教学 3/5 · 可复刻 3/5）· [starposure.com](https://starposure.com/) · [HN](https://news.ycombinator.com/item?id=51102057)
+- **Show HN: Immortal Rex Chess**（`Hacker News`）— A browser chess variant featuring a T-Rex hunting each king every few moves.（教学 3/5 · 可复刻 4/5）· [trexgamestudio.com](https://trexgamestudio.com/games/immortal-rex-chess) · [HN](https://news.ycombinator.com/item?id=51115721)
+- **Show HN: Much Faster Rust Compiles**（`Hacker News`）— Patched rustc and Cargo utilizing Cranelift for faster development builds.（教学 3/5 · 可复刻 2/5）· [github.com](https://github.com/eisbaw/rustc-brr) · [HN](https://news.ycombinator.com/item?id=51121230)
+- **How WinHelp files work**（`Lobste.rs`）— A pure-Rust reader and decompressor for legacy WinHelp (.hlp) files.（教学 3/5 · 可复刻 4/5）· [quin.fyi](https://quin.fyi/posts/how-winhelp-files-work.html)
+- **Termina: a lightweight Warp-style terminal**（`Lobste.rs`）— A lightweight Warp-style terminal written in a custom statically-typed language (Lyra).（教学 3/5 · 可复刻 2/5）· [lyra-website.avrame.workers.dev](https://lyra-website.avrame.workers.dev/blog/termina/)
+- **Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline**（`Lobste.rs`）— An open-source Hebrew variable font and browser extension that embeds font-level logic to render vowels.（教学 4/5 · 可复刻 4/5）· [kol-ot.org](https://kol-ot.org/en/)
 
 ---
 
@@ -107,11 +126,11 @@ dream-num/openworkspace 是一个专为组织与 AI Agent 协同设计的开源�
 
 | 指标 | 数值 |
 |------|------|
-| 多源有效候选（去重后） | 13 项 |
-| 识别为具体项目 | 13 项 |
+| 多源有效候选（去重后） | 34 项 |
+| 识别为具体项目 | 30 项 |
 | 深度拆解入库 | 6 项 |
-| 采集通道概况 | HN:8 · GitHub:26 · HF Spaces:5 · Lobste.rs:5 · 量子位:0 |
+| 采集通道概况 | HN:8 · GitHub:32 · HF Spaces:5 · Lobste.rs:5 |
 | 驱动模型 | Gemini (初筛: gemini-3.5-flash-lite / 拆解: gemini-3.8-flash, thinking=LOW) |
-| Gemini Token 与成本 | 总计 24,689 tokens (输入 16784 / 输出 7905 / 思考 0) · 预估 $0.0369 |
+| Gemini Token 与成本 | 总计 43,812 tokens (输入 30399 / 输出 13413 / 思考 0) · 预估 $0.0555 |
 
 *本报告由 HuaQloud AI 与课程项目雷达自动跨源扫描、拆解并生成 (Gemini (初筛: gemini-3.5-flash-lite / 拆解: gemini-3.8-flash, thinking=LOW))*
