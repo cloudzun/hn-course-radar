@@ -770,32 +770,39 @@ async function collectGitHubSearchCandidates() {
 
   const specs = [
     {
-      label: "GitHub 创意仿真与可视化",
+      label: "GitHub FDE与企业智能体交付",
       sourceName: "GitHub",
       region: "global",
-      q: `threejs OR webgl OR maplibre OR simulator OR visualizer in:name,description,topics created:>${daysAgo(21)} stars:>=30 archived:false`,
+      q: `agent-eval OR llm-eval OR evals OR guardrail OR ontology in:name,description,topics created:>${daysAgo(30)} stars:>=20 archived:false`,
+      limit: 5,
+    },
+    {
+      label: "GitHub AI Coding与Skill工程",
+      sourceName: "GitHub",
+      region: "global",
+      q: `claude-code OR codex OR cursor-rules OR agent-skill OR spec-driven OR vibe-coding in:name,description,topics created:>${daysAgo(14)} stars:>=50 archived:false`,
       limit: 6,
     },
     {
-      label: "GitHub 交互教程与沙盒",
+      label: "GitHub WorkBuddy与办公提效",
       sourceName: "GitHub",
       region: "global",
-      q: `interactive OR explainer OR playground OR sandbox in:name,description,topics created:>${daysAgo(21)} stars:>=40 archived:false`,
-      limit: 6,
+      q: `workbuddy OR cowork OR feishu OR lark OR office-automation OR meeting-notes in:name,description,topics created:>${daysAgo(45)} stars:>=15 archived:false`,
+      limit: 5,
     },
     {
-      label: "GitHub Agent/MCP/Skill 应用",
+      label: "GitHub 创意仿真与交互课件",
       sourceName: "GitHub",
       region: "global",
-      q: `mcp OR claude-code OR agent-skill OR vibe-coding in:name,description,topics created:>${daysAgo(14)} stars:>=60 archived:false`,
-      limit: 6,
+      q: `threejs OR webgl OR maplibre OR explainer OR interactive OR playground in:name,description,topics created:>${daysAgo(21)} stars:>=40 archived:false`,
+      limit: 5,
     },
     {
-      label: "GitHub Edge全栈与微应用",
+      label: "GitHub Edge全栈与MCP微应用",
       sourceName: "GitHub",
       region: "global",
-      q: `cloudflare-workers OR hono OR local-first OR self-hosted in:name,description,topics created:>${daysAgo(21)} stars:>=40 archived:false`,
-      limit: 6,
+      q: `cloudflare-workers OR hono OR mcp-server OR local-first in:name,description,topics created:>${daysAgo(21)} stars:>=45 archived:false`,
+      limit: 5,
     },
   ];
 
@@ -807,9 +814,26 @@ async function collectGitHubSearchCandidates() {
     // 跳过纯合集清单类 awesome- 仓库以及无简介的空仓库
     if (/^awesome[-_]/i.test(name)) return true;
     if (!desc || desc.trim().length < 8) return true;
+    // Rust 刷星投毒农场精准指纹（不误杀带真实 Fork/开源协议的项目如 ontology-anything）
+    if (
+      lang === "Rust" &&
+      Number(r.stargazers_count || 0) >= 300 &&
+      Number(r.forks_count || 0) <= 2 &&
+      (!r.license || r.license.spdx_id === "NOASSERTION")
+    ) {
+      return true;
+    }
+    // 过滤越狱/破甲/反检测灰产工具（不适合企业与课程案例）
+    if (
+      /\b(jailbreak|bypass[-_ ]?jailbreak|prompt[-_ ]?injection[-_ ]?tool)\b|破甲|反检测|过检测/i.test(
+        `${name} ${fullName} ${desc}`
+      )
+    ) {
+      return true;
+    }
     // 反刷星 / 商业桌面软件破解引流及仿冒垃圾库过滤
     if (
-      /\b(snapgene|altair-hyperview|autodesk-|chaos-phoenix|chaos-vray|chaos-cosmos|jmp-pro|solidworks|ansys|comsol|catia|cinema-4d|keyshot|crack|keygen|activator|license[-_ ]?key)\b/i.test(
+      /\b(snapgene|altair-hyperview|autodesk-|chaos-phoenix|chaos-vray|chaos-cosmos|steinberg-|eve-ng|multi-on|jmp-pro|solidworks|ansys|comsol|catia|cinema-4d|keyshot|crack|keygen|activator|license[-_ ]?key)\b/i.test(
         `${name} ${fullName} ${desc}`
       )
     ) {
@@ -832,7 +856,13 @@ async function collectGitHubSearchCandidates() {
     if (
       (lowerName === "smolagents" && owner !== "huggingface") ||
       (lowerName === "plandex" && owner !== "plandex-ai") ||
-      (lowerName === "opendevin" && !["all-hands-ai", "opendevin"].includes(owner))
+      (lowerName === "opendevin" && !["all-hands-ai", "opendevin"].includes(owner)) ||
+      (lowerName === "autogen" && owner !== "microsoft") ||
+      (lowerName === "deepeval" && owner !== "confident-ai") ||
+      (lowerName === "promptfoo" && owner !== "promptfoo") ||
+      (lowerName === "agentops" && owner !== "agentops-ai") ||
+      (lowerName === "langfuse-evals" && owner !== "langfuse") ||
+      (lowerName === "llama-stack" && owner !== "meta-llama")
     ) {
       return true;
     }
@@ -1022,7 +1052,7 @@ async function collectDomesticRssCandidates() {
   const xml = await fetchTextDirect("https://www.qbitai.com/feed", { timeoutMs: 10000 });
   if (!xml) return { items: [], counts: ["量子位:0"] };
 
-  const filterRe = /开源|GitHub|Agent|智能体|MCP|Skill|可视化|工作流|交互|应用/i;
+  const filterRe = /开源|GitHub|FDE|前沿部署|前线部署|WorkBuddy|Cowork|Claude Code|Codex|Cursor|Vibe Coding|Agent|智能体|MCP|Skill|飞书|钉钉|办公自动化|评测|本体|可视化|工作流|交互|应用/i;
   const parsed = parseFeedXml(xml);
   const out = [];
   for (const item of parsed) {
@@ -1565,24 +1595,25 @@ const DEEP_CARD_SCHEMA = {
 };
 
 async function screenCandidates(enriched) {
-  const systemPrompt = `你是一位面向 AI-Native 独立产品架构师与企业交互式课程设计师的前沿开源项目策展人。你的任务是从多源候选中甄选出"视觉与交互惊艳、应用范式前瞻、且适合用 Web/TS/Python + Cloudflare + Vibe Coding 快速复刻魔改或拆进互动课程"的开源项目、交互 Demo 或轻量工具。
+  const systemPrompt = `你是一位面向 AI-Native 独立产品架构师与企业课程主理人（主打 FDE、AI Coding、WorkBuddy 办公提效）的前沿开源项目策展人。你的任务是从多源候选中甄选出"能直接转化为课程金案例、代表前沿 AI 工程与办公范式、或极具视觉交互创意且可用 Vibe Coding 快速魔改"的开源项目、交互 Demo 或轻量工具。
 
-品味与打分准则（国内外项目一视同仁，聚焦产品力、交互美学与可复刻性）：
-- **cool_factor (1-5) — 创意前瞻与契合度（最核心指标）**：
-  - **5 分（惊艳前瞻 × 高度契合）**：
-    1. **微缩仿真 / 空间地图 / 创意可视化**：Three.js / WebGL / Canvas / SVG / 实时公共数据驱动的数字孪生、交通/气象/金融可视化（如 TinySFO、melb.now、Claymation、Cloud Lab）；
-    2. **交互式教程 / 概念可视化解释器 / 教学沙盒**：浏览器内可拖拽可闯关的互动课程与模拟演练（如 Yacht Simulator、OpenSurgery、explainer-video）；
-    3. **前沿可落地的 AI Agent / MCP / \`SKILL.md\` 工作流与多 Agent 协作范式**（如 OpenFactory、Superdesk MCP）；
-    4. **有灵魂的单人 Edge / Serverless 全栈微产品**：Cloudflare Workers / D1 / 本地优先即可复刻的垂类生活工具、量化终端或有传播感的小网站（如 A7s Builder、Starposure）。
-  - **4 分（优质可复刻）**：架构干净、交互或工作流有巧思，适合用 Web/TS/Python + Vibe Coding 在周末复刻或改造进企业 AI/云原生课程。
+品味与打分准则（国内外项目一视同仁，三大主打课程主线优先）：
+- **cool_factor (1-5) — 创意前瞻与课程契合度（最核心指标）**：
+  - **5 分（高度契合 × 优先入选）**：
+    1. **FDE（前沿部署工程师 / 企业 AI 智能体交付）**：Agent 评测与轨迹诊断（Evals/Trace）、影子模式与漂移监控、人机审批闸门、企业本体（Ontology）/知识工程落地、多行业交付沙盒与企业级 AI Agent 工作台（如 ontology-anything、corpdock、FDE 演练沙盒）；
+    2. **AI Coding（AI 编程与 Vibe Coding 工程实战）**：Claude Code / Codex / Cursor / OpenCode 工程化实践、\`SKILL.md\` / \`AGENTS.md\` / Spec 驱动开发、多 Agent 协同评审（Builder + Reviewer）、团队协作防冲突插件（如 OpenFactory、co-op、Cinematic Scroll）；
+    3. **WorkBuddy 与 AI 办公提效（桌面/企业数字员工）**：WorkBuddy / Claude Cowork / 飞书/钉钉/企业微信办公自动化、文档/表格/PPT/邮件/会议纪要/知识库 Skill 与 Connector、MCP 办公连接器与开放 Agentic Workspace（如 openworkspace、muster、mirabase、openboard）；
+    4. **标志性审美加分项**：微缩仿真与空间可视化（如 melb.now、tailfin、Claymation）、交互式课件沙盒（如 Yacht Simulator）、Cloudflare Workers/D1 Edge 轻量微产品（如 A7s Builder）。
+  - **4 分（优质可复刻）**：架构干净、交互或工作流有巧思，适合用 Web/TS/Python + Vibe Coding 在周末复刻或改造进企业内训课程。
   - **1-2 分（严厉淘汰）**：
+    - **灰产/越狱/外挂工具**：越狱/破甲/反检测灰产工具（jailbreak / bypass / 注入外挂）；
     - **底层系统内核与重算力学术论文**：OS 内核/移植、编译器/汇编、C/C++/CUDA 算子与量化压缩（如 BF16/KV-Cache）、需多卡 GPU/RDMA 的大模型预训练或纯顶会论文 benchmark、ESP32/嵌入式硬件驱动、纯系统底层工具、盗版/商业软件破解引流库；
     - **低品味壳子与噱头**：传统企业低代码/CRUD 后台、短剧/流量变现噱头模板包（如“$100K drama”）、纯 Prompt 合集清单、纯资讯软文。
-- **is_project**：只有真正是开源仓库、可运行系统、交互 Demo 或轻量工具才为 true；纯新闻、融资、软文、商业软件破解/引流库设为 false。
-- **archetype**：用 1 个简洁英文短词标识技术赛道原型，用于同类去重（例如 "3d-sim"、"map-viz"、"interactive-course"、"agent-skill"、"mcp-app"、"multi-agent-workflow"、"edge-starter"、"solo-micro-app"、"creative-coding"）。
-- **category**（必须选其一）："微缩仿真与可视化"、"交互课件与沙盒"、"AI与Agent应用"、"Edge全栈微产品"、"开发与效率工具"、"其他"。
-- **collection**：推荐归入的课程合集名称，如 "创意仿真与可视化"、"交互式课件与沙盒"、"Agent/MCP 实战范式"、"Edge 全栈微产品"。
-- **reproducibility (1-5)** & **teaching_value (1-5)**：Web/Vibe Coding 可复刻性（1-5）与交互课程/企业内训启发价值（1-5）。
+- **is_project**：只有真正是开源仓库、可运行系统、交互 Demo 或轻量工具才为 true；纯新闻、融资、软文、越狱/破甲或商业软件破解/引流库设为 false。
+- **archetype**：用 1 个简洁英文短词标识技术赛道原型，用于同类去重（例如 "fde-eval"、"ontology-platform"、"ai-coding-workflow"、"agent-skill"、"office-automation"、"workspace-mcp"、"3d-sim"、"interactive-course"、"edge-starter"）。
+- **category**（必须选其一）："FDE与企业交付"、"AI Coding工程"、"WorkBuddy与办公提效"、"微缩仿真与交互课件"、"Edge全栈微产品"、"其他"。
+- **collection**：推荐归入的课程合集名称，如 "FDE 企业智能体交付"、"AI Coding 工程实战"、"WorkBuddy 办公提效"、"创意仿真与交互课件"、"Edge 全栈微产品"。
+- **reproducibility (1-5)** & **teaching_value (1-5)**：Web/Vibe Coding 可复刻性（1-5）与 FDE / AI Coding / WorkBuddy 课程启发价值（1-5）。
 - **严格只依据给定上下文，原样保留 item_id 字符串**。返回合法 JSON 对象 { "items": [...] }。`;
 
   const allScreened = [];
@@ -1617,9 +1648,9 @@ async function generateDeepCard(candidate, screening) {
 2. 严禁输出 Markdown 标题 (# ## ###) 或 HTML 标签，在段落中用 **粗体** 强调关键点即可。
 3. 严禁编造上下文未提及的数字、作者名或技术细节；严格基于给定的 GitHub/HF/HN/官网上下文分析。
 4. remix_ideas 必须给出 3 个自然贴切、符合独立产品与课程研发场景的拓展方向：
-   - 第 1 条（**CF + Vibe Coding 极简复刻**）：如何用 Cloudflare Workers/Pages + D1 / 现代 Web（Vite/TS/Canvas/Three.js）在 2–6 小时内做出中文/本土化魔改版；
-   - 第 2 条（**企业 AI / 技术课程案例化**）：如何拆解成 FDE / AI 智能体 / 云原生企业内训的互动实验关、沙盒演练或方法论案例；
-   - 第 3 条（**前沿跨界叠加**）：如何结合 MCP / SKILL.md / 实时公共 API / 多模态能力延展成有传播力的个人微产品。
+   - 第 1 条（**FDE / AI Coding / WorkBuddy 课程案例化**）：如何直接融入对应课程的实战实验、学员沙盒或 SKILL.md 教学案例；
+   - 第 2 条（**CF + Vibe Coding 轻量复刻**）：如何用 Cloudflare Workers/Pages + D1 / 现代 Web 在周末做出中文/本土化魔改版；
+   - 第 3 条（**办公/企业场景工作流叠加**）：如何结合 MCP / 飞书/企微 / WorkBuddy Connector / 评测闸门落地到真实工作流。
 5. difficulty 只能是 "入门"、"进阶" 或 "挑战"；estimated_hours 例如 "2-4 小时" 或 "1-2 天"。
 6. tags 给出 3-6 个简洁英文或中文标签（不含 # 号）。
 返回合法 JSON 对象。`;
@@ -1833,6 +1864,16 @@ function buildProjectMarkdown({ candidate, screening, card, timeInfo, slug }) {
 function classifyDigestSection(entry) {
   const cat = entry.screening.category || "";
   if (
+    cat === "FDE与企业交付" ||
+    cat === "AI Coding工程" ||
+    cat === "WorkBuddy与办公提效" ||
+    cat === "AI与Agent应用" ||
+    cat === "AI与Agent"
+  ) {
+    return "course_core";
+  }
+  if (
+    cat === "微缩仿真与交互课件" ||
     cat === "微缩仿真与可视化" ||
     cat === "交互课件与沙盒" ||
     cat === "创意可视化" ||
@@ -1840,9 +1881,6 @@ function classifyDigestSection(entry) {
     cat === "Web交互应用"
   ) {
     return "creative_labs";
-  }
-  if (cat === "AI与Agent应用" || cat === "AI与Agent") {
-    return "frontier_agents";
   }
   return "edge_tools";
 }
@@ -1956,7 +1994,7 @@ function buildDigestMarkdown({
   const lines = [
     frontmatter,
     `**生成时间**: ${displayTime}  `,
-    `**信息源覆盖**: GitHub 创意与AI应用 · Hacker News (Show HN) · Hugging Face Spaces · Lobste.rs · 量子位  `,
+    `**信息源覆盖**: GitHub (FDE / AI Coding / WorkBuddy / 创意仿真 / Edge) · Hacker News (Show HN) · Hugging Face Spaces · Lobste.rs · 量子位  `,
     `**AI 编排**: ${modelLabel}`,
     "",
     "## 📝 今日看点",
@@ -1968,8 +2006,8 @@ function buildDigestMarkdown({
   ];
 
   const grouped = {
+    course_core: [],
     creative_labs: [],
-    frontier_agents: [],
     edge_tools: [],
   };
   for (const entry of deepEntries) {
@@ -1978,8 +2016,8 @@ function buildDigestMarkdown({
 
   let nextNum = 1;
   for (const [heading, list] of [
+    ["🎯 FDE、AI Coding 与 WorkBuddy 办公提效", grouped.course_core],
     ["🎨 创意仿真、可视化与交互课件", grouped.creative_labs],
-    ["⚡ 前沿 Agent、MCP 与 AI 应用范式", grouped.frontier_agents],
     ["🚀 轻量 Edge 全栈与个人微产品", grouped.edge_tools],
   ]) {
     const rendered = renderDigestSection(heading, list, nextNum);
@@ -2310,7 +2348,7 @@ function runMockTest() {
     const digestFile = path.join(tmpDir, "content", "digests", `${timeInfo.dateStr}-course-radar.md`);
     const digestText = fs.readFileSync(digestFile, "utf8");
     const moreIdx = digestText.indexOf("<!--more-->");
-    const secIdx = digestText.indexOf("## ⚡ 前沿 Agent");
+    const secIdx = digestText.indexOf("## 🎯 FDE、AI Coding 与 WorkBuddy 办公提效");
     if (moreIdx < 0 || secIdx < 0 || moreIdx > secIdx || !digestText.includes("酷炫 5/5")) {
       throw new Error("<!--more--> 摘要截断位置或新版字段异常");
     }
