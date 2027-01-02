@@ -131,6 +131,10 @@
     "51129845": {
       "date": "2027-01-01"
     },
+    "51146566": {
+      "date": "2027-01-02",
+      "url": "https://ooopsie.dev/"
+    },
     "gh:sai2fast/zword": {
       "date": "2026-12-18"
     },
@@ -864,8 +868,7 @@
       "date": "2026-12-17"
     },
     "gh:gogoymh/ontology-anything": {
-      "date": "2027-01-01",
-      "url": "https://github.com/gogoymh/ontology-anything"
+      "date": "2027-01-01"
     },
     "repo:gogoymh/ontology-anything": {
       "date": "2027-01-01"
@@ -874,8 +877,7 @@
       "date": "2027-01-01"
     },
     "gh:adaptyteam/paywall-expert": {
-      "date": "2027-01-01",
-      "url": "https://github.com/adaptyteam/paywall-expert"
+      "date": "2027-01-01"
     },
     "repo:adaptyteam/paywall-expert": {
       "date": "2027-01-01"
@@ -884,15 +886,13 @@
       "date": "2027-01-01"
     },
     "hf:harness-hub/harness-leaderboard": {
-      "date": "2027-01-01",
-      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+      "date": "2027-01-01"
     },
     "url:https://huggingface.co/spaces/harness-hub/harness-leaderboard": {
       "date": "2027-01-01"
     },
     "gh:spytensor/muster": {
-      "date": "2027-01-01",
-      "url": "https://github.com/spytensor/muster"
+      "date": "2027-01-01"
     },
     "repo:spytensor/muster": {
       "date": "2027-01-01"
@@ -901,8 +901,7 @@
       "date": "2027-01-01"
     },
     "gh:HarukiExplorer/TsubuNova": {
-      "date": "2027-01-01",
-      "url": "https://github.com/HarukiExplorer/TsubuNova"
+      "date": "2027-01-01"
     },
     "repo:harukiexplorer/tsubunova": {
       "date": "2027-01-01"
@@ -911,8 +910,7 @@
       "date": "2027-01-01"
     },
     "gh:KinGao294/voicedive": {
-      "date": "2027-01-01",
-      "url": "https://github.com/KinGao294/voicedive"
+      "date": "2027-01-01"
     },
     "repo:kingao294/voicedive": {
       "date": "2027-01-01"
@@ -922,13 +920,81 @@
     },
     "repo:harness-hub/harness-leaderboard": {
       "date": "2027-01-01"
+    },
+    "gh:anomalyco/bleed": {
+      "date": "2027-01-02",
+      "url": "https://github.com/anomalyco/bleed"
+    },
+    "repo:anomalyco/bleed": {
+      "date": "2027-01-02"
+    },
+    "url:https://github.com/anomalyco/bleed": {
+      "date": "2027-01-02"
+    },
+    "gh:Ajian-Motion/ajian-motion": {
+      "date": "2027-01-02",
+      "url": "https://github.com/Ajian-Motion/ajian-motion"
+    },
+    "repo:ajian-motion/ajian-motion": {
+      "date": "2027-01-02"
+    },
+    "url:https://github.com/Ajian-Motion/ajian-motion": {
+      "date": "2027-01-02"
+    },
+    "gh:moshood-adekunjo/judge-checker": {
+      "date": "2027-01-02",
+      "url": "https://github.com/moshood-adekunjo/judge-checker"
+    },
+    "repo:moshood-adekunjo/judge-checker": {
+      "date": "2027-01-02"
+    },
+    "url:https://github.com/moshood-adekunjo/judge-checker": {
+      "date": "2027-01-02"
+    },
+    "url:https://ooopsie.dev/": {
+      "date": "2027-01-02"
+    },
+    "hf:mrfakename/tinyasr": {
+      "date": "2027-01-02",
+      "url": "https://huggingface.co/spaces/mrfakename/tinyasr"
+    },
+    "url:https://huggingface.co/spaces/mrfakename/tinyasr": {
+      "date": "2027-01-02"
+    },
+    "gh:watchlog-light/watchlog": {
+      "date": "2027-01-02",
+      "url": "https://github.com/watchlog-light/watchlog"
+    },
+    "repo:watchlog-light/watchlog": {
+      "date": "2027-01-02"
+    },
+    "url:https://github.com/watchlog-light/watchlog": {
+      "date": "2027-01-02"
+    },
+    "repo:mrfakename/tinyasr": {
+      "date": "2027-01-02"
     }
   },
   "scanned": {
+    "51092557": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+    },
+    "51096951": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks",
+      "url": "https://omalled.com/projects/apps/uncraq"
+    },
     "51102057": {
       "date": "2027-01-01",
       "policy_version": "v3-course-tracks",
       "url": "https://starposure.com/"
+    },
+    "51111830": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks",
+      "url": "https://github.com/idlehandsdev/the-bell"
     },
     "51115721": {
       "date": "2027-01-01",
@@ -949,6 +1015,36 @@
       "date": "2027-01-01",
       "policy_version": "v3-course-tracks",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    },
+    "51135410": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks",
+      "url": "https://bigwide.net/"
+    },
+    "51143447": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks",
+      "url": "https://henrygetz.github.io/PhotoBomb3D"
+    },
+    "51145206": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks",
+      "url": "https://github.com/ianchitdas/Cadence"
+    },
+    "51145721": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks",
+      "url": "https://vnymay.github.io/Manicule"
+    },
+    "51147905": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks",
+      "url": "https://timjansen.id/p/feed/post/21"
+    },
+    "51148106": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks",
+      "url": "https://playbigdill.com/"
     },
     "gh:future-agi/trajectdb": {
       "date": "2027-01-01",
@@ -1271,6 +1367,75 @@
     },
     "url:https://addons.mozilla.org/en-US/firefox/addon/certchecker": {
       "date": "2027-01-01",
+      "policy_version": "v3-course-tracks"
+    },
+    "gh:bikinmotion/bloodmotion": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks",
+      "url": "https://github.com/bikinmotion/bloodmotion"
+    },
+    "url:https://github.com/bikinmotion/bloodmotion": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:bikinmotion/bloodmotion": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks"
+    },
+    "url:https://timjansen.id/p/feed/post/21": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks"
+    },
+    "url:https://bigwide.net/": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks"
+    },
+    "url:https://github.com/ianchitdas/Cadence": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:ianchitdas/cadence": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks"
+    },
+    "url:https://henrygetz.github.io/PhotoBomb3D": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks"
+    },
+    "url:https://playbigdill.com/": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks"
+    },
+    "url:https://github.com/idlehandsdev/the-bell": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:idlehandsdev/the-bell": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks"
+    },
+    "url:https://omalled.com/projects/apps/uncraq": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:megvii-research/nafnet": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks"
+    },
+    "url:https://vnymay.github.io/Manicule": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:vnymay/manicule": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks"
+    },
+    "url:https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh": {
+      "date": "2027-01-02",
+      "policy_version": "v3-course-tracks"
+    },
+    "repo:vim/vim": {
+      "date": "2027-01-02",
       "policy_version": "v3-course-tracks"
     }
   }

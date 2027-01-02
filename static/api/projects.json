@@ -1,5 +1,344 @@
 [
   {
+    "item_id": "gh:anomalyco/bleed",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-02",
+    "slug": "2027-01-02-gh-anomalyco-bleed",
+    "permalink": "/projects/2027-01-02-gh-anomalyco-bleed/",
+    "title": "anomalyco/bleed — A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas",
+    "title_cn": "Bleed: 面向人机协同的 Local-First 浏览器端图形与着色器设计工具",
+    "one_liner": "整合排版、修图、实时着色器与代码的全能 Canvas，支持人类与 AI 智能体通过 MCP 协同创作。",
+    "category": "Edge全栈微产品",
+    "collection": "Edge 全栈微产品",
+    "archetype": "Local-First Graphics Design Tool",
+    "course_fit": 4,
+    "course_anchor": "AI Coding 阶段二 SPEC + 质量门禁",
+    "capability_flags": [
+      "mcp"
+    ],
+    "og_image": "",
+    "archived_legacy": false,
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "WebAssembly",
+      "WebGPU",
+      "MCP",
+      "Local-First"
+    ],
+    "tags": [
+      "WebAssembly",
+      "WebGPU",
+      "MCP",
+      "Local-First",
+      "Design-Tool",
+      "Agent-Collaboration"
+    ],
+    "remix_ideas": [
+      "基于 MCP 的电商海报自动化批处理流水线：Agent 结合文案生成批量调整画布布局与图片滤镜并自动化导出",
+      "实时 WGSL 着色器教学课件：通过代码与画布同屏，为图形学课程打造免配置的 GPU Shader 互动实训环境",
+      "Local-First 团队设计云同步套件：结合 Cloudflare Workers KV/D1 实现基于加密差异包的点对点团队同步插件"
+    ],
+    "learning_outcomes": [
+      "掌握 WebAssembly 与 WebGPU 在现代高性能前端工具中的结合与工程落地",
+      "理解 Local-First 架构下设计工具的数据存储、文件格式与状态管理机制",
+      "掌握通过 MCP (Model Context Protocol) 让 AI Agent 介入复杂图形画布的编排范式"
+    ],
+    "hn_score": 2136,
+    "hn_comments": 22,
+    "hn_url": null,
+    "project_url": "https://github.com/anomalyco/bleed",
+    "github_repo": "anomalyco/bleed",
+    "github_stars": 2136
+  },
+  {
+    "item_id": "gh:Ajian-Motion/ajian-motion",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-02",
+    "slug": "2027-01-02-gh-ajian-motion-ajian-motion",
+    "permalink": "/projects/2027-01-02-gh-ajian-motion-ajian-motion/",
+    "title": "Ajian-Motion/ajian-motion — Procedural human animation with editable gestures, pose reconstruction, an offline viewer ",
+    "title_cn": "Ajian Motion 程序化人体动作生成与 Codex Skill 驱动实战",
+    "one_liner": "结合 Codex Skill 与 Python/WebGL 的程序化人体动作合成与 BVH 离线可视化引擎",
+    "category": "AI Coding与Skill工程",
+    "collection": "AI Coding 工程实战",
+    "archetype": "AI Coding Skill & Procedural 3D",
+    "course_fit": 4,
+    "course_anchor": "创意仿真与交互课件（数字孪生选修）",
+    "capability_flags": [
+      "skill"
+    ],
+    "og_image": "",
+    "archived_legacy": false,
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "2-4 小时",
+    "tech_stack": [
+      "Python",
+      "HTML",
+      "WebGL",
+      "Codex Skill"
+    ],
+    "tags": [
+      "Codex Skill",
+      "WebGL",
+      "BVH",
+      "Motion Synthesis",
+      "Python"
+    ],
+    "remix_ideas": [
+      "为 AI 虚拟讲师或 WorkBuddy 助手构建基于自然语言调用的手势与肢体反应动画库",
+      "基于 WebGL 查看器与 D1 搭建轻量化动作检索与中文姿态调试 Web 前端",
+      "编写 Blender 自动化导入 MCP 工具，实现从 Agent 生成 BVH 到渲染管线的端到端串联"
+    ],
+    "learning_outcomes": [
+      "掌握如何将 3D 程序化动画合成算法封装为 Agent 可调用的 Codex Skill",
+      "理解 BVH 骨骼动画数据流与 WebGL 前端轻量渲染引擎的集成机制",
+      "掌握基于 AGENTS.md 规范约束大模型生成结构化 3D 动作参数的最佳实践"
+    ],
+    "hn_score": 1018,
+    "hn_comments": 11,
+    "hn_url": null,
+    "project_url": "https://github.com/Ajian-Motion/ajian-motion",
+    "github_repo": "Ajian-Motion/ajian-motion",
+    "github_stars": 1018
+  },
+  {
+    "item_id": "gh:moshood-adekunjo/judge-checker",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-02",
+    "slug": "2027-01-02-gh-moshood-adekunjo-judge-checker",
+    "permalink": "/projects/2027-01-02-gh-moshood-adekunjo-judge-checker/",
+    "title": "moshood-adekunjo/judge-checker — Every eval tool asks an LLM for a score. judge-checker tells you whether to believe it, an",
+    "title_cn": "judge-checker: LLM 裁判可信度度量与偏差校准框架",
+    "one_liner": "评估 LLM 裁判与人工标注的一致性并校正评分偏差，构筑评测沙盒可信门禁。",
+    "category": "FDE与企业交付",
+    "collection": "FDE 企业智能体交付",
+    "archetype": "Eval & Verification Tool",
+    "course_fit": 5,
+    "course_anchor": "FDE Ch12 真 HITL 中断恢复与评测沙盒",
+    "capability_flags": [
+      "eval"
+    ],
+    "og_image": "",
+    "archived_legacy": false,
+    "cool_factor": 4,
+    "reproducibility": 5,
+    "teaching_value": 5,
+    "difficulty": "进阶",
+    "estimated_hours": "2-4 小时",
+    "tech_stack": [
+      "Python",
+      "LLM",
+      "Evaluation Framework"
+    ],
+    "tags": [
+      "LLM-as-a-Judge",
+      "Model Evaluation",
+      "Quality Gate",
+      "Bias Detection",
+      "CI/CD"
+    ],
+    "remix_ideas": [
+      "构建基于 GitHub Action 的 LLM Judge 自动化防退化门禁，在 PR 合并前校验评测模型 Kappa 指标",
+      "研发面向客服智能体的偏见检测探针 Skill，自动化审查评分提示词中的长度倾向与自评偏好",
+      "接入 Promptfoo 与 DeepEval 评测管线，实现企业级多智能体竞技场自动校准报告流水线"
+    ],
+    "learning_outcomes": [
+      "掌握 LLM-as-a-Judge 评估偏见（位置偏好、长度偏见、自偏好）的探测原理与度量方法",
+      "学会计算 Cohen/Fleiss Kappa 统计一致性与 Wilson 置信区间以量化裁判可信度",
+      "具备在 CI/CD 与 FDE 交付流中集成 Judge Card 门禁与 HITL 纠偏沙盒的设计能力"
+    ],
+    "hn_score": 396,
+    "hn_comments": 8,
+    "hn_url": null,
+    "project_url": "https://github.com/moshood-adekunjo/judge-checker",
+    "github_repo": "moshood-adekunjo/judge-checker",
+    "github_stars": 396
+  },
+  {
+    "item_id": "51146566",
+    "hn_id": 51146566,
+    "sources": [
+      "Hacker News"
+    ],
+    "region": "global",
+    "date": "2027-01-02",
+    "slug": "2027-01-02-hn-51146566-ooopsie-out-of-order-pipeline-simulator-and-inte",
+    "permalink": "/projects/2027-01-02-hn-51146566-ooopsie-out-of-order-pipeline-simulator-and-inte/",
+    "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+    "title_cn": "OoOpsie：3D 乱序执行 CPU 流水线交互式仿真沙盒",
+    "one_liner": "基于 WebGL 与 3D 渲染单步可视化 CPU 乱序执行、分支预测与侧信道漏洞的教学仿真器",
+    "category": "创意仿真与交互课件",
+    "collection": "创意仿真与交互课件",
+    "archetype": "Interactive Educational Simulator",
+    "course_fit": 5,
+    "course_anchor": "创意仿真与交互课件（数字孪生选修）",
+    "capability_flags": [],
+    "og_image": "https://ooopsie.dev/preview.png",
+    "archived_legacy": false,
+    "cool_factor": 5,
+    "reproducibility": 4,
+    "teaching_value": 5,
+    "difficulty": "挑战",
+    "estimated_hours": "1-2 天",
+    "tech_stack": [
+      "WebGL",
+      "TypeScript",
+      "3D Graphics"
+    ],
+    "tags": [
+      "体系结构仿真",
+      "WebGL",
+      "TypeScript",
+      "3D可视化",
+      "乱序执行",
+      "交互课件"
+    ],
+    "remix_ideas": [
+      "开发针对国内高校计算机体系结构教学的纯 2D/轻量化 RISC-V 教学仿真模式，支持移动端流畅交互",
+      "基于 Cloudflare Workers 接入 llvm-mca 命令行后端，将实际物理 CPU 评测与仿真动画同屏对比",
+      "结合 LLM 构建交互式 CPU 硬件调试助教，引导学员一步步触发并修复分支预测与缓存侧信道风险"
+    ],
+    "learning_outcomes": [
+      "掌握将 CPU 乱序执行与流水线停顿等抽象机制转化为可视化图形状态机的设计方法",
+      "理解 Spectre 与 Meltdown 漏洞在微架构推测执行层面的底层运行机制",
+      "掌握基于 WebGL 与 TypeScript 搭建高信息密度教育仿真交互界面的工程技巧"
+    ],
+    "hn_score": 173,
+    "hn_comments": 99,
+    "hn_url": "https://news.ycombinator.com/item?id=51146566",
+    "project_url": "https://ooopsie.dev/",
+    "github_repo": null,
+    "github_stars": null
+  },
+  {
+    "item_id": "hf:mrfakename/tinyasr",
+    "sources": [
+      "HF Spaces"
+    ],
+    "region": "global",
+    "date": "2027-01-02",
+    "slug": "2027-01-02-hf-mrfakename-tinyasr",
+    "permalink": "/projects/2027-01-02-hf-mrfakename-tinyasr/",
+    "title": "mrfakename/tinyasr (Hugging Face static)",
+    "title_cn": "TinyASR：纯前端 WebAssembly 离线语音实时转录系统",
+    "one_liner": "基于 4-bit 量化模型在浏览器端完全离线运行的 70+ 语种实时语音识别",
+    "category": "Edge全栈微产品",
+    "collection": "Edge 全栈微产品",
+    "archetype": "浏览器端轻量语音转文字静态应用",
+    "course_fit": 4,
+    "course_anchor": "Edge 全栈微产品 / 边缘轻量端侧推断实战",
+    "capability_flags": [],
+    "og_image": "",
+    "archived_legacy": false,
+    "cool_factor": 4,
+    "reproducibility": 5,
+    "teaching_value": 4,
+    "difficulty": "入门",
+    "estimated_hours": "2-4 小时",
+    "tech_stack": [
+      "HTML5",
+      "WebAssembly",
+      "JavaScript"
+    ],
+    "tags": [
+      "WebAssembly",
+      "TinyASR",
+      "语音识别",
+      "EdgeAI",
+      "Cloudflare Pages"
+    ],
+    "remix_ideas": [
+      "结合 Cloudflare Workers AI 对前端转出的字幕流进行多语言实时翻译与摘要生成",
+      "改造为本地离线会议记录工具，转写结果本地导出 Markdown 并结合 D1 存储会议摘要元数据",
+      "为 WorkBuddy 打造纯前端零网络开销的语音交互输入法浮窗"
+    ],
+    "learning_outcomes": [
+      "掌握通过 WebAssembly 在浏览器端部署运行 4-bit 量化模型的技术要点",
+      "掌握 SharedArrayBuffer 与 COOP/COEP 安全响应头的工程化配置策略",
+      "掌握 Web Audio API 的音频流截取与端侧 ASR 实时渲染闭环"
+    ],
+    "hn_score": 113,
+    "hn_comments": 0,
+    "hn_url": null,
+    "project_url": "https://huggingface.co/spaces/mrfakename/tinyasr",
+    "github_repo": null,
+    "github_stars": null
+  },
+  {
+    "item_id": "gh:watchlog-light/watchlog",
+    "sources": [
+      "GitHub"
+    ],
+    "region": "global",
+    "date": "2027-01-02",
+    "slug": "2027-01-02-gh-watchlog-light-watchlog",
+    "permalink": "/projects/2027-01-02-gh-watchlog-light-watchlog/",
+    "title": "watchlog-light/watchlog — Open-source monitoring and security for Kubernetes, Docker and Linux servers. One agent sh",
+    "title_cn": "WatchLog：基于 eBPF 与 MCP 协议的云原生可观测与智能排障 Agent",
+    "one_liner": "集成 eBPF 服务拓扑与 MCP 协议的开源容器与主机智能监控安全平台",
+    "category": "AI Coding与Skill工程",
+    "collection": "AI Coding 工程实战",
+    "archetype": "Cloud-Native AI Agent Diagnostic",
+    "course_fit": 4,
+    "course_anchor": "FDE Ch12 真 HITL 中断恢复与评测沙盒",
+    "capability_flags": [
+      "mcp",
+      "k8s"
+    ],
+    "og_image": "",
+    "archived_legacy": false,
+    "cool_factor": 4,
+    "reproducibility": 3,
+    "teaching_value": 4,
+    "difficulty": "进阶",
+    "estimated_hours": "2-4 小时",
+    "tech_stack": [
+      "TypeScript",
+      "eBPF",
+      "Kubernetes",
+      "MCP"
+    ],
+    "tags": [
+      "Kubernetes",
+      "eBPF",
+      "MCP",
+      "DevOps",
+      "AI运维"
+    ],
+    "remix_ideas": [
+      "基于 MCP 的 CI/CD 蓝绿发布异常自动止血机器人",
+      "结合 Cloudflare Workers 收集轻量告警并由 AI 输出中文巡检日报",
+      "面向企业内网只读态的 eBPF 攻击面暴露即时审计 Skill"
+    ],
+    "learning_outcomes": [
+      "理解 eBPF 内核级可观测性与服务拓扑生成原理",
+      "掌握将基础设施监控数据封装为标准 MCP Server 的实践方法",
+      "掌握具备安全审计与 HITL 介入机制的 AI 辅助运维工作流"
+    ],
+    "hn_score": 44,
+    "hn_comments": 6,
+    "hn_url": null,
+    "project_url": "https://github.com/watchlog-light/watchlog",
+    "github_repo": "watchlog-light/watchlog",
+    "github_stars": 44
+  },
+  {
     "item_id": "gh:dream-num/openworkspace",
     "sources": [
       "GitHub"
